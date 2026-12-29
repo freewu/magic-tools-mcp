@@ -6,6 +6,7 @@
 #   just test      运行端到端冒烟测试
 #   just dev       以 tsx 直接启动 MCP 服务
 #   just start     运行已构建的 dist/index.js
+#   just website   本地预览 docs/ 介绍官网
 
 set windows-shell := ["cmd.exe", "/c"]
 set shell := ["bash", "-c"]
@@ -72,6 +73,14 @@ dev:
 # 运行构建产物 MCP 服务（stdio）
 start:
     {{npm}} start
+
+# 重新生成 docs/ 多语言介绍官网页面
+website-build:
+    node scripts/build-website.mjs
+
+# 本地预览 docs/ 介绍官网（用法：just website，或 just website 8080）
+website port="4173":
+    node scripts/serve-website.mjs {{port}}
 
 # 清理构建产物与临时文件
 clean:

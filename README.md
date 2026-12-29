@@ -112,6 +112,7 @@ just build          # 生成目录并构建 dist/index.js
 just test           # 端到端冒烟测试
 just examples       # 构建并运行 examples/ 下全部调用示例
 just example Hash__hashAll  # 运行单个工具示例
+just website        # 本地预览 docs/ 介绍官网（默认 http://127.0.0.1:4173）
 ```
 
 ### 调用示例
@@ -135,6 +136,9 @@ scripts/generate.ts       TypeScript AST 代码生成器
 scripts/smoke.ts          端到端冒烟测试
 scripts/generate-examples.ts  全量工具调用示例生成器
 examples/                 MCP 客户端调用示例与 tool-examples.json
+docs/                     多语言介绍官网（简/繁/英/日/西，支持深浅色）
+scripts/build-website.mjs 官网页面生成器
+scripts/serve-website.mjs 官网本地预览服务器
 ```
 
 ### 对 vendor 副本的 Node 兼容补丁

@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Expón 223 aplicaciones de Magic Tools (1978 herramientas) a Claude Desktop, Cursor, Windsurf, Cline y cualquier cliente MCP mediante stdio local.">
+  <meta property="og:title" content="Magic Tools MCP — 1978 utilidades de desarrollo para clientes de IA">
+  <meta property="og:description" content="Expón 223 aplicaciones de Magic Tools (1978 herramientas) a Claude Desktop, Cursor, Windsurf, Cline y cualquier cliente MCP mediante stdio local.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#5b5bd6">
+  <title>Magic Tools MCP — 1978 utilidades de desarrollo para clientes de IA</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./es.html">
+        <img class="brand-mark" src="./assets/logo.svg" alt="Magic Tools MCP">
+        <span>Magic Tools MCP</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#features">Funciones</a>
+        <a href="#workflow">Flujo</a>
+        <a href="#tools">Herramientas</a>
+        <a href="#quickstart">Inicio rápido</a>
+        <a href="#examples">Ejemplos</a>
+        <a href="#screenshots">Móvil</a>
+      </nav>
+      <div class="header-actions">
+        <select class="lang-select" id="lang-select" aria-label="Idioma">
+          <option value="./index.html">English</option>
+            <option value="./zh-CN.html">简体中文</option>
+            <option value="./zh-TW.html">繁體中文</option>
+            <option value="./ja.html">日本語</option>
+            <option value="./es.html" selected>Español</option>
+        </select>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema claro/oscuro">
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Abrir navegación" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge"><span class="badge-dot"></span>Servidor MCP stdio · Node + TypeScript</span>
+          <h1>Magic Tools,<br><span class="gradient-text">listo para tu cliente de IA.</span></h1>
+          <p class="hero-desc">Un servidor local de Model Context Protocol que expone 223 aplicaciones prácticas de Magic Tools — codificación, criptografía, redes, formateadores, generadores y más — a Claude Desktop, Cursor, Windsurf, Cline y cualquier cliente compatible con MCP.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quickstart">Inicio rápido <span class="arrow">→</span></a>
+            <a class="btn" href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">Ver en GitHub</a>
+          </div>
+          <div class="hero-stats"><span class="stat-chip"><strong>223</strong>aplicaciones</span><span class="stat-chip"><strong>1978</strong>herramientas MCP</span><span class="stat-chip"><strong>12</strong>categorías</span><span class="stat-chip"><strong>100%</strong>local y sin conexión</span></div>
+        </div>
+        <div class="hero-visual">
+          <div>
+            <div class="phone">
+              <div class="phone-glow"></div>
+              <div class="phone-screen">
+                <img src="./images/mobile-light.png" alt="Sitio capturado en un viewport móvil" width="780" height="1688">
+              </div>
+            </div>
+            <div class="phone-caption">Sitio capturado en un viewport móvil</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Por qué Magic Tools MCP</div>
+          <h2>Todo lo que necesitas, expuesto como herramientas MCP</h2>
+          <p class="section-desc">Un solo proceso local, sin servicios externos. Descubre, inspecciona y llama utilidades con una convención de nombres predecible.</p>
+        </div>
+        <div class="grid features-grid">
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
+          <h3>Extracción automática completa</h3>
+          <p>El AST de TypeScript analiza 226 aplicaciones upstream y genera 1938 operaciones con metadatos de parámetros y documentación.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/></svg></div>
+          <h3>Nombres predecibles</h3>
+          <p>Cada herramienta sigue <code class="code-inline">AppKey__operation</code>, como <code class="code-inline">Hash__hashAll</code> o <code class="code-inline">IpSubnetCalc__calcSubnet</code>.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v5"/><path d="M15 2v5"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7z"/><path d="M12 17v5"/></svg></div>
+          <h3>Adaptadores para Node</h3>
+          <p>Criptografía, códigos QR, códigos de barras, pinyin, formato SQL, conversión numérica, extracción ZIP y más adaptados a Node.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg></div>
+          <h3>Descubrimiento integrado</h3>
+          <p>Cuatro meta-herramientas — <code class="code-inline">search_tools</code>, <code class="code-inline">list_apps</code>, <code class="code-inline">list_categories</code>, <code class="code-inline">describe_app</code> — ayudan al modelo a encontrar la herramienta correcta.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Ejecución local</h3>
+          <p>Transporte stdio local, sin dependencia de red. Entradas y salidas binarias usan base64 o arreglos de bytes con convenciones claras.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9l3 3-3 3"/><path d="M13 15h4"/></svg></div>
+          <h3>Ejemplos para cada herramienta</h3>
+          <p>1978 ejemplos listos para inspeccionar, scripts ejecutables por función, demos JSON-RPC y un flujo con <code class="code-inline">just</code>.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Cómo funciona</div>
+          <h2>De la pregunta a la llamada en cuatro pasos</h2>
+          <p class="section-desc">El agente puede descubrir herramientas por sí mismo o puedes indicar directamente el nombre de la herramienta.</p>
+        </div>
+        <div class="grid steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Descubrir</h3>
+          <p>Llama a <code class="code-inline">search_tools</code> o <code class="code-inline">list_apps</code> para encontrar capacidades.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Inspeccionar</h3>
+          <p>Llama a <code class="code-inline">describe_app</code> para leer firmas de parámetros, valores por defecto y tipos de retorno.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Llamar</h3>
+          <p>Invoca <code class="code-inline">&lt;AppKey&gt;__operation</code> con argumentos JSON mediante MCP.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Componer</h3>
+          <p>Combina herramientas en flujos: codificar, hashear, cifrar, generar, transformar y validar.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="tools">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Meta-herramientas de descubrimiento</div>
+          <h2>Una pequeña capa de catálogo para una gran caja de herramientas</h2>
+          <p class="section-desc">Las meta-herramientas siempre están disponibles y facilitan recorrer las 1974 operaciones.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Herramienta</th><th>Propósito</th></tr></thead>
+            <tbody>
+            <tr><td><code>list_categories</code></td><td>Lista todas las categorías con el número de aplicaciones.</td></tr>
+            <tr><td><code>list_apps</code></td><td>Lista aplicaciones filtrando por categoría o palabra clave.</td></tr>
+            <tr><td><code>search_tools</code></td><td>Busca herramientas por palabra clave y devuelve firmas de parámetros.</td></tr>
+            <tr><td><code>describe_app</code></td><td>Muestra todas las operaciones, parámetros y tipos de retorno de una aplicación.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.5h.01"/></svg>
+          <div><strong>Nota: </strong>algunos módulos dependen del navegador (Canvas, WebGL, capturas DOM, emuladores) y no funcionan en Node. Sus partes en TypeScript puro y los adaptadores más usados están cubiertos cuando es posible.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quickstart">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Inicio rápido</div>
+          <h2>Ejecútalo en menos de un minuto</h2>
+          <p class="section-desc">Compila el paquete, conecta tu cliente MCP y empieza a llamar herramientas.</p>
+        </div>
+        <div class="quickstart-grid">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">Compilar y ejecutar en local</span>
+            <button class="copy-btn" type="button" data-copy="code-build" data-copied="Copiado">Copiar</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-build">npm install
+npm run build
+# o
+just build</code></pre></div>
+        </div>
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">Iniciar en modo desarrollo</span>
+            <button class="copy-btn" type="button" data-copy="code-run" data-copied="Copiado">Copiar</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-run">node dist/index.js
+# 开发运行 / dev run
+just dev</code></pre></div>
+        </div>
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">Configuración del cliente MCP</span>
+            <button class="copy-btn" type="button" data-copy="code-config" data-copied="Copiado">Copiar</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-config">{
+  &quot;mcpServers&quot;: {
+    &quot;magic-tools&quot;: {
+      &quot;command&quot;: &quot;node&quot;,
+      &quot;args&quot;: [&quot;/absolute/path/to/magic-tools-mcp/dist/index.js&quot;]
+    }
+  }
+}</code></pre></div>
+        </div>
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">Tareas just y ejemplos</span>
+            <button class="copy-btn" type="button" data-copy="code-cli" data-copied="Copiado">Copiar</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-cli">just build
+just test
+just examples
+just website
+npx tsx examples/run-tool-example.ts Hash__hashAll</code></pre></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="examples">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Ejemplos</div>
+          <h2>Copia, inspecciona y ejecuta llamadas reales</h2>
+          <p class="section-desc">El directorio examples contiene scripts ejecutables para cada grupo principal de funciones y un ejemplo generado para cada una de las 1978 herramientas.</p>
+        </div>
+        <div class="grid examples-grid">
+        <article class="card example-card">
+          <span class="example-tag">Descubrimiento</span>
+          <h3>Recorrido por meta-herramientas</h3>
+          <p>Lista categorías, filtra aplicaciones, busca herramientas y describe una aplicación.</p>
+          <code class="file">examples/01-discovery.ts</code>
+          <a class="link" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/01-discovery.ts" target="_blank" rel="noopener">Abrir en GitHub →</a>
+        </article>
+        <article class="card example-card">
+          <span class="example-tag">Criptografía</span>
+          <h3>AES, DES, 3DES, RC4, PBKDF2</h3>
+          <p>Ejemplos de ida y vuelta para cada cifrado adaptado.</p>
+          <code class="file">examples/03-crypto.ts</code>
+          <a class="link" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/03-crypto.ts" target="_blank" rel="noopener">Abrir en GitHub →</a>
+        </article>
+        <article class="card example-card">
+          <span class="example-tag">Stdio nativo</span>
+          <h3>Sin SDK</h3>
+          <p>Inicializa, lista herramientas y llama una herramienta con JSON-RPC puro.</p>
+          <code class="file">examples/raw-stdio.mjs</code>
+          <a class="link" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/raw-stdio.mjs" target="_blank" rel="noopener">Abrir en GitHub →</a>
+        </article>
+        <article class="card example-card">
+          <span class="example-tag">Todas las herramientas</span>
+          <h3>1978 ejemplos generados</h3>
+          <p>Cada herramienta tiene un objeto de argumentos de ejemplo en tool-examples.json.</p>
+          <code class="file">examples/tool-examples.json</code>
+          <a class="link" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples.json" target="_blank" rel="noopener">Abrir en GitHub →</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Vista móvil</div>
+          <h2>También pensado para pantallas pequeñas</h2>
+          <p class="section-desc">Estas capturas provienen de este sitio en un viewport móvil de 390×844, en tema claro y oscuro.</p>
+        </div>
+        <div class="screenshots-grid">
+          <div class="shot-card">
+            <div class="phone">
+              <div class="phone-screen"><img src="./images/mobile-light.png" alt="Modo claro" loading="lazy" width="780" height="1688"></div>
+            </div>
+            <div class="shot-caption">Modo claro</div>
+            <div class="shot-sub">Viewport móvil 390 × 844</div>
+          </div>
+          <div class="shot-card">
+            <div class="phone">
+              <div class="phone-screen"><img src="./images/mobile-dark.png" alt="Modo oscuro" loading="lazy" width="780" height="1688"></div>
+            </div>
+            <div class="shot-caption">Modo oscuro</div>
+            <div class="shot-sub">Viewport móvil 390 × 844</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Magic Tools MCP · Licencia MIT · Construido a partir del proyecto open source Magic Tools.</div>
+      <div class="footer-links">
+        <a href="https://github.com/freewu/magic-tools-mcp/blob/main/README.md" target="_blank" rel="noopener">README</a>
+        <a href="https://github.com/freewu/magic-tools-mcp/tree/main/examples" target="_blank" rel="noopener">Ejemplos</a>
+        <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/main.js"></script>
+</body>
+</html>
