@@ -1,0 +1,58 @@
+name: Release Build
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || github.ref }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Test
+        run: npm test
+
+      - name: Package release bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="${{ github.event.release.tag_name || github.ref_name }}"
+          mkdir -p release/magic-tools-mcp
+          cp -r dist package.json package-lock.json README.md LICENSE release/magic-tools-mcp/
+          cd release/magic-tools-mcp
+          npm ci --omit=dev --ignore-scripts
+          cd ..
+          tar -czf "magic-tools-mcp-${TAG}.tar.gz" magic-tools-mcp
+          ls -lh "magic-tools-mcp-${TAG}.tar.gz"
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: magic-tools-mcp-${{ github.event.release.tag_name || github.ref_name }}
+          path: release/*.tar.gz
+
+      - name: Attach assets to GitHub Release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${{ github.event.release.tag_name }}" release/*.tar.gz --clobber
