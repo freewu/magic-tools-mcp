@@ -1,0 +1,19 @@
+import { defineConfig } from 'tsup';
+
+export default defineConfig({
+  entry: ['src/index.ts'],
+  format: ['esm'],
+  platform: 'node',
+  target: 'node20',
+  outDir: 'dist',
+  clean: true,
+  splitting: false,
+  sourcemap: false,
+  banner: { js: '#!/usr/bin/env node' },
+  // Dependencies stay external; vendor TypeScript sources are bundled.
+  external: [
+    '@modelcontextprotocol/sdk',
+    'markmap-lib',
+    'markmap-view',
+  ],
+});

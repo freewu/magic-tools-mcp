@@ -1,0 +1,51 @@
+{
+  "name": "magic-tools-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing Magic Tools apps (Node + TypeScript)",
+  "type": "module",
+  "bin": {
+    "magic-tools-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "generate": "tsx scripts/generate.ts",
+    "build": "npm run generate && tsup",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "base-x": "^4.0.0",
+    "bcryptjs": "^3.0.2",
+    "bignumber.js": "^9.3.1",
+    "bwip-js": "^4.11.4",
+    "color-convert": "^2.0.1",
+    "crypto-js": "^4.1.1",
+    "deepmerge": "^4.3.1",
+    "fast-xml-parser": "^4.5.7",
+    "figlet": "^1.11.4",
+    "gifuct-js": "^2.1.2",
+    "js-base64": "^3.7.5",
+    "js-ini": "^1.6.0",
+    "jsbarcode": "^3.12.3",
+    "json5": "^2.2.3",
+    "jsqr": "^1.4.0",
+    "jszip": "^3.10.2",
+    "modern-gif": "^2.1.0",
+    "pele": "^1.6.0",
+    "pinyin-pro": "^3.15.2",
+    "qrcode": "^1.5.4",
+    "sql-formatter": "^15.6.6",
+    "svgo": "^4.1.0",
+    "toml-patch": "^0.2.3",
+    "yaml": "^2.3.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "@types/qrcode": "^1.5.6",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3"
+  }
+}
