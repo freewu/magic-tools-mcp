@@ -2,10 +2,10 @@
 
 ## 每次开发完成：提交并推送
 
+- 本项目使用 `just` 管理常用任务：`just install` / `just build` / `just test` / `just dev` / `just start` / `just push "提交信息"` / `just tag 版本号`。
 - 每完成一次用户要求的操作（功能实现、修复、文档更新等）后，执行：
-  1. `git add -A`
-  2. `git commit -m "<简洁中文提交信息>"`（建议使用 `feat:` / `fix:` / `docs:` / `chore:` 前缀）
-  3. 推送当前分支到远程：`git push origin main`
+  1. 提交并推送：`just push "<简洁中文提交信息>"`（等价于 `git add -A` + `git commit` + `git push origin main`）
+  2. 提交信息建议使用 `feat:` / `fix:` / `docs:` / `chore:` 前缀
 - 若推送需要代理，使用本机代理 `http://127.0.0.1:7897`：
 
       git -c http.proxy=http://127.0.0.1:7897 push origin main
@@ -25,7 +25,7 @@
        git commit -m "chore(release): vX.Y.Z"
        git -c http.proxy=http://127.0.0.1:7897 push origin main
 
-4. **打 tag 并推送**：
+4. **打 tag 并推送**（推荐使用 `just tag X.Y.Z`）：
 
        git tag -a vX.Y.Z -m "vX.Y.Z"
        git -c http.proxy=http://127.0.0.1:7897 push origin vX.Y.Z
@@ -37,7 +37,9 @@
 
 - 日常开发完成后至少运行：
 
-      npm run build
-      npm test
+      just build
+      just test
+
+- 类型检查：`just typecheck`（仅关注 `src/` 与 `scripts/`）
 
 - 涉及依赖变更时同步提交 `package-lock.json`。
