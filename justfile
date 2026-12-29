@@ -42,6 +42,25 @@ build:
 test:
     {{npm}} run test
 
+# 生成 examples/tool-examples.json（全部工具调用示例）
+generate-examples:
+    {{npx}} tsx scripts/generate-examples.ts
+
+# 运行 examples/ 下全部示例
+examples: build generate-examples
+    {{npx}} tsx examples/01-discovery.ts
+    {{npx}} tsx examples/02-encoding-hash.ts
+    {{npx}} tsx examples/03-crypto.ts
+    {{npx}} tsx examples/04-generators.ts
+    {{npx}} tsx examples/05-zip.ts
+    {{npx}} tsx examples/06-network.ts
+    {{npx}} tsx examples/07-errors.ts
+    node examples/raw-stdio.mjs
+
+# 运行单个工具示例（用法：just example Hash__hashAll）
+example tool:
+    {{npx}} tsx examples/run-tool-example.ts {{tool}}
+
 # 类型检查（只报告 src/ 与 scripts/ 的错误，忽略 vendor 中浏览器端依赖的类型缺失）
 typecheck:
     node scripts/typecheck.mjs

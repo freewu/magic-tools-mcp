@@ -102,7 +102,25 @@ npm run generate   # 重新扫描 vendor/magic-tools 生成 src/generated/{catal
 npm run build      # generate + tsup 打包到 dist/index.js
 npm run dev        # tsx 直接运行源码
 npm test           # tsx scripts/smoke.ts，通过内存 MCP 传输做端到端冒烟测试
+npm run generate:examples  # 生成 examples/tool-examples.json（全量工具调用示例）
 ```
+
+也可以使用 `just` 管理任务：
+
+```bash
+just build          # 生成目录并构建 dist/index.js
+just test           # 端到端冒烟测试
+just examples       # 构建并运行 examples/ 下全部调用示例
+just example Hash__hashAll  # 运行单个工具示例
+```
+
+### 调用示例
+
+完整示例见 [`examples/`](examples/README.md)：
+
+- `01-discovery.ts` ~ `07-errors.ts`：元工具、编码/哈希、加解密、二维码/条形码/拼音/SQL、ZIP、网络计算与错误处理
+- `raw-stdio.mjs`：不依赖 SDK 的原生 JSON-RPC 调用
+- `tool-examples.json`：全部 1978 个工具的调用示例（`{ tool, arguments }`），可用 `examples/run-tool-example.ts <工具名>` 直接调用
 
 ### 目录结构
 
@@ -115,6 +133,8 @@ src/index.ts              stdio 入口
 src/shim.ts               Node 下的 localStorage / window 最小 shim
 scripts/generate.ts       TypeScript AST 代码生成器
 scripts/smoke.ts          端到端冒烟测试
+scripts/generate-examples.ts  全量工具调用示例生成器
+examples/                 MCP 客户端调用示例与 tool-examples.json
 ```
 
 ### 对 vendor 副本的 Node 兼容补丁
