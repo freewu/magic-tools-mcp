@@ -7,17 +7,19 @@
 #   just dev       以 tsx 直接启动 MCP 服务
 #   just start     运行已构建的 dist/index.js
 
+set windows-shell := ["cmd.exe", "/c"]
 set shell := ["bash", "-c"]
 
-# Windows 上 npm/npx 是无扩展名的 shell 脚本，直接调用会命中 WSL 的 bash，因此统一使用 .cmd
+# Windows 上 npm/npx 是 .cmd 批处理脚本，不能通过 bash/WSL 执行，因此使用 .cmd
 npm := if os() == "windows" { "npm.cmd" } else { "npm" }
 npx := if os() == "windows" { "npx.cmd" } else { "npx" }
+clean_cmd := if os() == "windows" { "if exist dist rmdir /s /q dist & if exist release-notes.md del /q release-notes.md" } else { "rm -rf dist release-notes.md" }
 
 default: help
 
 # 显示可用命令
 help:
-    @echo "Magic Tools MCP"
+    @echo Magic Tools MCP
     @just --list
 
 # 安装依赖（严格按 package-lock.json）
@@ -42,7 +44,7 @@ test:
 
 # 类型检查（只报告 src/ 与 scripts/ 的错误，忽略 vendor 中浏览器端依赖的类型缺失）
 typecheck:
-    @{{npx}} tsc --noEmit 2>&1 | grep -E '^(src|scripts)/' && exit 1 || true
+    node scripts/typecheck.mjs
 
 # 直接以 TS 运行 MCP 服务（stdio）
 dev:
@@ -54,18 +56,15 @@ start:
 
 # 清理构建产物与临时文件
 clean:
-    rm -rf dist
-    rm -f release-notes.md
+    {{clean_cmd}}
 
 # 提交并推送当前分支（用法：just push "feat: 描述"）
-push message="":
-    @if [ -z "{{message}}" ]; then echo "用法: just push \"提交信息\""; exit 1; fi
+push message:
     git add -A
     git commit -m "{{message}}"
     git -c http.proxy=http://127.0.0.1:7897 push origin main
 
 # 打 tag 并推送，触发 GitHub Release 构建（用法：just tag 1.2.0）
 tag version:
-    @if git rev-parse -q --verify "refs/tags/v{{version}}" >/dev/null; then echo "tag v{{version}} 已存在"; exit 1; fi
     git tag -a "v{{version}}" -m "v{{version}}"
     git -c http.proxy=http://127.0.0.1:7897 push origin "v{{version}}"
