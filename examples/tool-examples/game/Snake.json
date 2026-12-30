@@ -1,0 +1,198 @@
+{
+  "app": "Snake",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 24,
+  "examples": [
+    {
+      "tool": "Snake__begin",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Snake__cellKey",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "Snake__clearBestScores",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Snake__createState",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Snake__createWalls",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    {
+      "tool": "Snake__expireFood",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "now": 1
+      }
+    },
+    {
+      "tool": "Snake__freeCells",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Snake__getBestScore",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Snake__isTypingTarget",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "el": {}
+      }
+    },
+    {
+      "tool": "Snake__isWall",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "tool": "Snake__keyToInput",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "Snake__normalizeOptions",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Snake__normalizeSize",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Snake__normalizeSpeed",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Snake__patchDefaultOptions",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "Snake__pause",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Snake__placeFood",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "rng": {}
+      }
+    },
+    {
+      "tool": "Snake__setBestScore",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "score": "test"
+      }
+    },
+    {
+      "tool": "Snake__snakeLength",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Snake__speedMs",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "speed": {}
+      }
+    },
+    {
+      "tool": "Snake__step",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Snake__swipeToDir",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "dx": 1,
+        "dy": 1
+      }
+    },
+    {
+      "tool": "Snake__togglePause",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Snake__turn",
+      "app": "Snake",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "dir": {}
+      }
+    }
+  ]
+}

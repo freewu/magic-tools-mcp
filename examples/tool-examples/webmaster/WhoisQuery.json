@@ -1,0 +1,129 @@
+{
+  "app": "WhoisQuery",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "WhoisQuery__allFields",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "汇总所有分段的字段 (跳数失败的分段文本为空)",
+      "arguments": {
+        "sections": []
+      }
+    },
+    {
+      "tool": "WhoisQuery__domainStatuses",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "域名状态列表 (去掉来源网址等多余空格)",
+      "arguments": {
+        "fields": []
+      }
+    },
+    {
+      "tool": "WhoisQuery__fieldValues",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "按键名取全部值 (忽略大小写, 保持出现顺序, 去重)",
+      "arguments": {
+        "fields": [],
+        "keys": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "WhoisQuery__guessKind",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "判断查询对象类型",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "WhoisQuery__isIpv4",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "宽松的 IPv4 判断 (每段 0-255)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "WhoisQuery__isIpv6",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "宽松的 IPv6 判断 (支持 :: 缩写与内嵌 IPv4)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "WhoisQuery__kindText",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "结果类型 -> 中文说明 (由调用方翻译)",
+      "arguments": {
+        "kind": "test"
+      }
+    },
+    {
+      "tool": "WhoisQuery__nameServers",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "名称服务器列表 (去掉结尾点并转大写去重)",
+      "arguments": {
+        "fields": []
+      }
+    },
+    {
+      "tool": "WhoisQuery__normalizeQuery",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "归一化查询输入: 去掉协议头 / 路径 / 端口 / 结尾点并转小写 (IP 地址原样返回, 不做小写处理以外的改动)",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "WhoisQuery__parseWhoisFields",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "解析 Whois 响应为字段列表 - 忽略注释行 (% = RIPE, # = ARIN, >>> = Verisign 声明) 与免责声明行 - 注册局输出普遍带缩进 (如 Verisign 三个空格), 因此只以「键: 值」形式判定字段; 无冒号的缩进续行 / 说明行会被自动忽略 (原文可在原始结果中查看) - 键名保留原样, 值做首尾裁剪",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "WhoisQuery__summarizeWhois",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "按关键字段表生成关键信息 (无值的字段跳过)",
+      "arguments": {
+        "fields": []
+      }
+    },
+    {
+      "tool": "WhoisQuery__summaryToText",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "关键信息 -> 文本 (供复制)",
+      "arguments": {
+        "items": []
+      }
+    },
+    {
+      "tool": "WhoisQuery__validateQuery",
+      "app": "WhoisQuery",
+      "category": "站长",
+      "description": "校验查询输入 (先归一化)",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

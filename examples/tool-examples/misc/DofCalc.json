@@ -1,0 +1,43 @@
+{
+  "app": "DofCalc",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "DofCalc__calcDof",
+      "app": "DofCalc",
+      "category": "其他",
+      "description": "计算景深; 输入非法返回 null",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "DofCalc__dofRangeText",
+      "app": "DofCalc",
+      "category": "其他",
+      "description": "总景深文案: 有限时给总长度, 无穷时给「近点 — 无穷远」",
+      "arguments": {
+        "res": {}
+      }
+    },
+    {
+      "tool": "DofCalc__formatDistance",
+      "app": "DofCalc",
+      "category": "其他",
+      "description": "距离格式化 (米): ≥1000 m 用 km, ≥1 m 用 m, ≥1 cm 用 cm, 更小用 mm; Infinity 返回 infText",
+      "arguments": {
+        "m": 1
+      }
+    },
+    {
+      "tool": "DofCalc__formatOf",
+      "app": "DofCalc",
+      "category": "其他",
+      "arguments": {
+        "id": "test"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "app": "DiskWatermark",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "DiskWatermark__addDays",
+      "app": "DiskWatermark",
+      "category": "运维",
+      "description": "日期加天数, 返回 yyyy-mm-dd; 无基准日期返回空串",
+      "arguments": {
+        "base": {},
+        "days": 1
+      }
+    },
+    {
+      "tool": "DiskWatermark__computeDiskWatermark",
+      "app": "DiskWatermark",
+      "category": "运维",
+      "description": "核心计算",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "DiskWatermark__formatCapacity",
+      "app": "DiskWatermark",
+      "category": "运维",
+      "description": "以 1024 进位格式化容量",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "DiskWatermark__parseDate",
+      "app": "DiskWatermark",
+      "category": "运维",
+      "description": "解析 yyyy-mm-dd; 非法返回 null",
+      "arguments": {}
+    },
+    {
+      "tool": "DiskWatermark__splitDuration",
+      "app": "DiskWatermark",
+      "category": "运维",
+      "description": "天数 -> 月/天描述变量 (月按 30 天)",
+      "arguments": {
+        "days": 1
+      }
+    }
+  ]
+}

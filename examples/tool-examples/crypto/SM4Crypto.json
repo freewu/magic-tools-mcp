@@ -1,0 +1,169 @@
+{
+  "app": "SM4Crypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 12,
+  "examples": [
+    {
+      "tool": "SM4Crypto__bytesToHex",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM4Crypto__cryptBlock",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "block": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "rk": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "SM4Crypto__expandKey",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM4Crypto__hexToBytes",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "SM4Crypto__parseSm4Iv",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    },
+    {
+      "tool": "SM4Crypto__parseSm4Key",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "SM4Crypto__sm4Decrypt",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "cipherText": "hello world",
+        "keyText": "secret-key",
+        "opts": {
+          "mode": "ECB",
+          "padding": "Pkcs7",
+          "code": {}
+        }
+      }
+    },
+    {
+      "tool": "SM4Crypto__sm4DecryptBytes",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "cipher": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "mode": "ECB",
+        "padding": "Pkcs7"
+      }
+    },
+    {
+      "tool": "SM4Crypto__sm4Encrypt",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "plainText": "hello world",
+        "keyText": "secret-key",
+        "opts": {
+          "mode": "ECB",
+          "padding": "Pkcs7",
+          "code": {}
+        }
+      }
+    },
+    {
+      "tool": "SM4Crypto__sm4EncryptBytes",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "mode": "ECB",
+        "padding": "Pkcs7"
+      }
+    },
+    {
+      "tool": "SM4Crypto__sm4IvValid",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    },
+    {
+      "tool": "SM4Crypto__sm4KeyValid",
+      "app": "SM4Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": "secret-key"
+      }
+    }
+  ]
+}

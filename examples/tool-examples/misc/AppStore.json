@@ -1,0 +1,25 @@
+{
+  "app": "AppStore",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "AppStore__matchQuery",
+      "app": "AppStore",
+      "category": "其他",
+      "arguments": {
+        "query": "hello world",
+        "texts": []
+      }
+    },
+    {
+      "tool": "AppStore__normalizeQuery",
+      "app": "AppStore",
+      "category": "其他",
+      "arguments": {
+        "q": "test"
+      }
+    }
+  ]
+}

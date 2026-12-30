@@ -1,0 +1,43 @@
+{
+  "app": "BarcodeGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "BarcodeGenerator__getFormatHint",
+      "app": "BarcodeGenerator",
+      "category": "生成",
+      "arguments": {
+        "format": "CODE128"
+      }
+    },
+    {
+      "tool": "BarcodeGenerator__validateBarcode",
+      "app": "BarcodeGenerator",
+      "category": "生成",
+      "arguments": {
+        "format": "CODE128",
+        "value": "1234567890"
+      }
+    },
+    {
+      "tool": "BarcodeGenerator__generateBarcodeSvg",
+      "app": "BarcodeGenerator",
+      "category": "生成",
+      "description": "生成条形码 SVG (format: CODE128/EAN13/EAN8/UPC/CODE39/ITF14/ITF/MSI/pharmacode)",
+      "arguments": {
+        "value": "1234567890"
+      }
+    },
+    {
+      "tool": "BarcodeGenerator__generateBarcodePng",
+      "app": "BarcodeGenerator",
+      "category": "生成",
+      "description": "生成条形码 PNG Data URL",
+      "arguments": {
+        "value": "1234567890"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "app": "NVRCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "NVRCalc__calcNvr",
+      "app": "NVRCalc",
+      "category": "运维",
+      "description": "估算所需存储容量",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "NVRCalc__diskCount",
+      "app": "NVRCalc",
+      "category": "运维",
+      "arguments": {
+        "gbNeeded": 1,
+        "diskTb": 1
+      }
+    },
+    {
+      "tool": "NVRCalc__formatCapacity",
+      "app": "NVRCalc",
+      "category": "运维",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "NVRCalc__formatInt",
+      "app": "NVRCalc",
+      "category": "运维",
+      "arguments": {
+        "n": 1
+      }
+    }
+  ]
+}

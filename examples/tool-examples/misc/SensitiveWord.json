@@ -1,0 +1,229 @@
+{
+  "app": "SensitiveWord",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 28,
+  "examples": [
+    {
+      "tool": "SensitiveWord__automatonOf",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "key": {}
+      }
+    },
+    {
+      "tool": "SensitiveWord__automatonOfWords",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "id": "test",
+        "bank": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__buildAutomaton",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "bank": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__fileStamp",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "SensitiveWord__fuseScans",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "base": {}
+      }
+    },
+    {
+      "tool": "SensitiveWord__getSettings",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "SensitiveWord__highlightParts",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "hits": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__lineCol",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "index": 0
+      }
+    },
+    {
+      "tool": "SensitiveWord__maskCharInput",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SensitiveWord__maskSpans",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "hits": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__maskStats",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "parts": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__maskText",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "hits": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__maskedFileName",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "SensitiveWord__maskedParts",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "hits": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__normalizeBank",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SensitiveWord__normalizeMaskChar",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SensitiveWord__normalizeSettings",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "SensitiveWord__normalizeText",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "SensitiveWord__patchSettings",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "SensitiveWord__positionLabel",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "index": 0
+      }
+    },
+    {
+      "tool": "SensitiveWord__readTime",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "SensitiveWord__reportFileName",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "SensitiveWord__reportText",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "scans": {},
+        "opts": {}
+      }
+    },
+    {
+      "tool": "SensitiveWord__scanBank",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "key": {}
+      }
+    },
+    {
+      "tool": "SensitiveWord__scanText",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "SensitiveWord__scanWords",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test",
+        "id": "test",
+        "bank": []
+      }
+    },
+    {
+      "tool": "SensitiveWord__setSettings",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "SensitiveWord__textLength",
+      "app": "SensitiveWord",
+      "category": "其他",
+      "arguments": {
+        "raw": "test"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "app": "BackupWindowCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "BackupWindowCalc__calcBackup",
+      "app": "BackupWindowCalc",
+      "category": "运维",
+      "description": "计算备份窗口、RPO/RTO、恢复链与保留容量",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "BackupWindowCalc__describeChain",
+      "app": "BackupWindowCalc",
+      "category": "运维",
+      "description": "把输入转成恢复链与保留策略的说明文案 (中文, 界面可再经 t 翻译)",
+      "arguments": {
+        "inp": {},
+        "r": {}
+      }
+    },
+    {
+      "tool": "BackupWindowCalc__formatGb",
+      "app": "BackupWindowCalc",
+      "category": "运维",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "BackupWindowCalc__formatHours",
+      "app": "BackupWindowCalc",
+      "category": "运维",
+      "arguments": {
+        "h": 1
+      }
+    },
+    {
+      "tool": "BackupWindowCalc__formatMinutes",
+      "app": "BackupWindowCalc",
+      "category": "运维",
+      "arguments": {
+        "min": 1
+      }
+    },
+    {
+      "tool": "BackupWindowCalc__validateBackup",
+      "app": "BackupWindowCalc",
+      "category": "运维",
+      "description": "校验输入, 返回错误文案列表 (空数组 = 合法)",
+      "arguments": {
+        "inp": {}
+      }
+    }
+  ]
+}

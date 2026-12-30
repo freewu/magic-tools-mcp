@@ -1,0 +1,226 @@
+{
+  "app": "PixelArt",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 23,
+  "examples": [
+    {
+      "tool": "PixelArt__buildGrid",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "width": 120,
+        "height": 80,
+        "block": 1
+      }
+    },
+    {
+      "tool": "PixelArt__clampByte",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "PixelArt__colorDistance2",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "r1": 1,
+        "g1": 1,
+        "b1": 1,
+        "r2": 1,
+        "g2": 1,
+        "b2": 1
+      }
+    },
+    {
+      "tool": "PixelArt__ditherAmplitude",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "colorCount": 5
+      }
+    },
+    {
+      "tool": "PixelArt__ditherOffset",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "gx": 1,
+        "gy": 1,
+        "amp": 1
+      }
+    },
+    {
+      "tool": "PixelArt__expandGrid",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "PixelArt__grayscaleGrid",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "PixelArt__gridColorAt",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "grid": {},
+        "gx": 1,
+        "gy": 1
+      }
+    },
+    {
+      "tool": "PixelArt__gridSize",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "block": 1
+      }
+    },
+    {
+      "tool": "PixelArt__hexToRgb",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "PixelArt__initialSettings",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {}
+    },
+    {
+      "tool": "PixelArt__medianCut",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "grid": {},
+        "maxColors": 1
+      }
+    },
+    {
+      "tool": "PixelArt__nearestColor",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "palette": [],
+        "r": 1,
+        "g": 1,
+        "b": 1
+      }
+    },
+    {
+      "tool": "PixelArt__normalizeBlock",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "PixelArt__normalizePalette",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "PixelArt__normalizePreset",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "PixelArt__parsePalette",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "key": {}
+      }
+    },
+    {
+      "tool": "PixelArt__pixelArt",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "width": 120,
+        "height": 80,
+        "opts": {}
+      }
+    },
+    {
+      "tool": "PixelArt__presetSettings",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "PixelArt__quantizeGrid",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "grid": {},
+        "palette": []
+      }
+    },
+    {
+      "tool": "PixelArt__quantizeGridBits",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "grid": {},
+        "bits": 1
+      }
+    },
+    {
+      "tool": "PixelArt__resolvePalette",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "key": {},
+        "grid": {}
+      }
+    },
+    {
+      "tool": "PixelArt__rgbToHex",
+      "app": "PixelArt",
+      "category": "图片",
+      "arguments": {
+        "c": {}
+      }
+    }
+  ]
+}

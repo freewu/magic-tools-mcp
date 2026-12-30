@@ -1,0 +1,42 @@
+{
+  "app": "Whiteboard",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "Whiteboard__autosaveDelay",
+      "app": "Whiteboard",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "Whiteboard__clearScene",
+      "app": "Whiteboard",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "Whiteboard__excalidrawLangOf",
+      "app": "Whiteboard",
+      "category": "生成",
+      "arguments": {
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "Whiteboard__readScene",
+      "app": "Whiteboard",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "Whiteboard__storeScene",
+      "app": "Whiteboard",
+      "category": "生成",
+      "arguments": {
+        "serializedScene": "test"
+      }
+    }
+  ]
+}

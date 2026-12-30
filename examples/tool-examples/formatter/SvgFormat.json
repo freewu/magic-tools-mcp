@@ -1,0 +1,26 @@
+{
+  "app": "SvgFormat",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "SvgFormat__optimizeSvgXml",
+      "app": "SvgFormat",
+      "category": "格式化",
+      "arguments": {
+        "source": "test",
+        "mode": {}
+      }
+    },
+    {
+      "tool": "SvgFormat__svgoConfigFor",
+      "app": "SvgFormat",
+      "category": "格式化",
+      "description": "依据模式构建 SVGO 配置",
+      "arguments": {
+        "mode": {}
+      }
+    }
+  ]
+}

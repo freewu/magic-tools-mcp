@@ -1,0 +1,52 @@
+{
+  "app": "TripleDESCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "TripleDESCrypto__genPassphraseLimitLength",
+      "app": "TripleDESCrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "TripleDESCrypto__getMode",
+      "app": "TripleDESCrypto",
+      "category": "加密",
+      "arguments": {
+        "mode": "CBC"
+      }
+    },
+    {
+      "tool": "TripleDESCrypto__getPadding",
+      "app": "TripleDESCrypto",
+      "category": "加密",
+      "arguments": {
+        "padding": "Pkcs7"
+      }
+    },
+    {
+      "tool": "TripleDESCrypto__encryptText",
+      "app": "TripleDESCrypto",
+      "category": "加密",
+      "description": "TripleDES 加密 (opts: mode/padding/code/iv)",
+      "arguments": {
+        "plainText": "hello world",
+        "passphrase": "password123"
+      }
+    },
+    {
+      "tool": "TripleDESCrypto__decryptText",
+      "app": "TripleDESCrypto",
+      "category": "加密",
+      "description": "TripleDES 解密 (opts: mode/padding/code/iv)",
+      "arguments": {
+        "cipherText": "hello world",
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

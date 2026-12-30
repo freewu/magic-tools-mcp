@@ -1,0 +1,129 @@
+{
+  "app": "HKDFCalc",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "HKDFCalc__bytesToHex",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "HKDFCalc__getHashLen",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "algo": "test"
+      }
+    },
+    {
+      "tool": "HKDFCalc__hexToBytes",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "HKDFCalc__hkdf",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "algo": "test",
+        "ikm": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "salt": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "info": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "outLen": 1
+      }
+    },
+    {
+      "tool": "HKDFCalc__hkdfExpand",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "algo": "test",
+        "prk": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "info": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "outLen": 1
+      }
+    },
+    {
+      "tool": "HKDFCalc__hkdfExtract",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "algo": "test",
+        "ikm": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "salt": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "HKDFCalc__isHashAlgo",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "algo": "test"
+      }
+    },
+    {
+      "tool": "HKDFCalc__utf8Bytes",
+      "app": "HKDFCalc",
+      "category": "计算",
+      "arguments": {
+        "s": "test"
+      }
+    }
+  ]
+}

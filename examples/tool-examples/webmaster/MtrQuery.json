@@ -1,0 +1,200 @@
+{
+  "app": "MtrQuery",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 21,
+  "examples": [
+    {
+      "tool": "MtrQuery__clampInterval",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "间隔裁剪到 100-10000ms",
+      "arguments": {
+        "v": {}
+      }
+    },
+    {
+      "tool": "MtrQuery__clampMaxHops",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "最大跳数裁剪到 1-64",
+      "arguments": {
+        "v": {}
+      }
+    },
+    {
+      "tool": "MtrQuery__clampRounds",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "轮次裁剪到 1-100",
+      "arguments": {
+        "v": {}
+      }
+    },
+    {
+      "tool": "MtrQuery__clampTimeout",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "超时裁剪到 100-10000ms (与后端 MIN/MAX_TIMEOUT_MS 一致)",
+      "arguments": {
+        "v": {}
+      }
+    },
+    {
+      "tool": "MtrQuery__computeRoundTtls",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "计算本轮需要探测的 TTL 列表 首轮从 1 探测到 maxHops (以便完整发现路径), 之后只探测到已知的到达跳",
+      "arguments": {
+        "round": 1,
+        "maxHops": 1,
+        "found": {}
+      }
+    },
+    {
+      "tool": "MtrQuery__formatLoss",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "丢包率展示",
+      "arguments": {
+        "loss": 1
+      }
+    },
+    {
+      "tool": "MtrQuery__formatRtt",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "RTT 展示: 无数据为 '-'",
+      "arguments": {
+        "v": {}
+      }
+    },
+    {
+      "tool": "MtrQuery__hopsToText",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "结果导出为制表符分隔文本",
+      "arguments": {
+        "hops": []
+      }
+    },
+    {
+      "tool": "MtrQuery__isIpv4",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "宽松的 IPv4 判断 (每段 0-255)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "MtrQuery__isIpv6",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "宽松的 IPv6 判断 (支持 :: 缩写与内嵌 IPv4)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "MtrQuery__kindText",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "目标类型 -> 中文文案",
+      "arguments": {
+        "kind": "test"
+      }
+    },
+    {
+      "tool": "MtrQuery__lossColor",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "丢包率 -> antd Tag 颜色",
+      "arguments": {
+        "loss": 1
+      }
+    },
+    {
+      "tool": "MtrQuery__lossyHops",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "存在丢包的跳 (用于汇总提示)",
+      "arguments": {
+        "hops": []
+      }
+    },
+    {
+      "tool": "MtrQuery__normalizeHost",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "归一化目标输入: 去掉协议头与路径",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "MtrQuery__reachedTtl",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "目标是否已在本轮/历史中被到达",
+      "arguments": {
+        "hops": []
+      }
+    },
+    {
+      "tool": "MtrQuery__round1",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "保留 1 位小数",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "MtrQuery__runMtrTrace",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "执行 MTR 探测: 每轮并发探测各跳, 统计后回调, 直到 - 轮次用尽, 或 - shouldStop() 返回 true, 或 - 到达目标且轮次用尽 (到达跳固定后不再扩大范围)",
+      "arguments": {
+        "options": {}
+      }
+    },
+    {
+      "tool": "MtrQuery__stateColor",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "跳状态 -> 颜色",
+      "arguments": {
+        "state": "test"
+      }
+    },
+    {
+      "tool": "MtrQuery__stateText",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "跳状态 -> 中文文案 (由调用方翻译)",
+      "arguments": {
+        "state": "test"
+      }
+    },
+    {
+      "tool": "MtrQuery__summarizeHop",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "汇总某一跳的全部探测记录",
+      "arguments": {
+        "ttl": 1,
+        "probes": []
+      }
+    },
+    {
+      "tool": "MtrQuery__validateHost",
+      "app": "MtrQuery",
+      "category": "站长",
+      "description": "校验目标输入",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

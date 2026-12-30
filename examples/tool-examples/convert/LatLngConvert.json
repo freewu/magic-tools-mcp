@@ -1,0 +1,105 @@
+{
+  "app": "LatLngConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 11,
+  "examples": [
+    {
+      "tool": "LatLngConvert__CoordError",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "LatLngConvert__convertCoordinate",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "input": "hello world",
+        "opts": {
+          "format": {},
+          "order": {}
+        }
+      }
+    },
+    {
+      "tool": "LatLngConvert__detectFormat",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "token": "test"
+      }
+    },
+    {
+      "tool": "LatLngConvert__formatCoord",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "v": 1,
+        "isLat": true,
+        "format": {}
+      }
+    },
+    {
+      "tool": "LatLngConvert__formatDD",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "LatLngConvert__formatDM",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "v": 1,
+        "isLat": true
+      }
+    },
+    {
+      "tool": "LatLngConvert__formatDMS",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "v": 1,
+        "isLat": true
+      }
+    },
+    {
+      "tool": "LatLngConvert__formatNMEA",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "v": 1,
+        "isLat": true
+      }
+    },
+    {
+      "tool": "LatLngConvert__hemiOf",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "v": 1,
+        "isLat": true
+      }
+    },
+    {
+      "tool": "LatLngConvert__parseCoord",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "token": "test",
+        "format": {}
+      }
+    },
+    {
+      "tool": "LatLngConvert__splitPair",
+      "app": "LatLngConvert",
+      "category": "转换",
+      "arguments": {
+        "raw": "test"
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "app": "FakeMeeting",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 11,
+  "examples": [
+    {
+      "tool": "FakeMeeting__chatLine",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "index": 0,
+        "locale": "test",
+        "members": []
+      }
+    },
+    {
+      "tool": "FakeMeeting__clampCount",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "count": 5
+      }
+    },
+    {
+      "tool": "FakeMeeting__clockText",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "skin": {},
+        "locale": "test",
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "FakeMeeting__formatClock",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "total": 1
+      }
+    },
+    {
+      "tool": "FakeMeeting__gridColumns",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "count": 5
+      }
+    },
+    {
+      "tool": "FakeMeeting__initialOf",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "FakeMeeting__lcg",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "seed": 1
+      }
+    },
+    {
+      "tool": "FakeMeeting__normalizeName",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "name": "test",
+        "fallback": "test"
+      }
+    },
+    {
+      "tool": "FakeMeeting__pickParticipants",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "count": 5,
+        "locale": "test",
+        "myName": "test"
+      }
+    },
+    {
+      "tool": "FakeMeeting__trio",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "v": {},
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "FakeMeeting__useEnglishNames",
+      "app": "FakeMeeting",
+      "category": "生成",
+      "arguments": {
+        "locale": "test"
+      }
+    }
+  ]
+}

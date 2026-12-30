@@ -1,0 +1,99 @@
+{
+  "app": "RC2Crypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "RC2Crypto__genCapacity",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "RC2Crypto__makeRc2Codec",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "RC2Crypto__parseRc2Iv",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    },
+    {
+      "tool": "RC2Crypto__rc2Decrypt",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "cipherText": "hello world",
+        "keyText": "secret-key",
+        "opts": {}
+      }
+    },
+    {
+      "tool": "RC2Crypto__rc2Encrypt",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "plainText": "hello world",
+        "keyText": "secret-key",
+        "opts": {}
+      }
+    },
+    {
+      "tool": "RC2Crypto__rc2IvValid",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    },
+    {
+      "tool": "RC2Crypto__rc2KeyBytes",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "keyText": "secret-key",
+        "capacity": 1
+      }
+    },
+    {
+      "tool": "RC2Crypto__rc2KeyValid",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "keyText": "secret-key",
+        "capacity": 1
+      }
+    },
+    {
+      "tool": "RC2Crypto__rc2Schedule",
+      "app": "RC2Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "effBits": 1
+      }
+    }
+  ]
+}

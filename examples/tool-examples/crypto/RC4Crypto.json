@@ -1,0 +1,28 @@
+{
+  "app": "RC4Crypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "RC4Crypto__encryptText",
+      "app": "RC4Crypto",
+      "category": "加密",
+      "description": "RC4 加密 (code: Base64/HEX)",
+      "arguments": {
+        "plainText": "hello world",
+        "passphrase": "password123"
+      }
+    },
+    {
+      "tool": "RC4Crypto__decryptText",
+      "app": "RC4Crypto",
+      "category": "加密",
+      "description": "RC4 解密 (code: Base64/HEX)",
+      "arguments": {
+        "cipherText": "hello world",
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

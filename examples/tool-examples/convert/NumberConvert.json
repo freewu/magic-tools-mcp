@@ -1,0 +1,26 @@
+{
+  "app": "NumberConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "NumberConvert__translateDecimal",
+      "app": "NumberConvert",
+      "category": "转换",
+      "arguments": {
+        "value": "255",
+        "numberType": "DEC"
+      }
+    },
+    {
+      "tool": "NumberConvert__numberConvert",
+      "app": "NumberConvert",
+      "category": "转换",
+      "description": "数字进制转换 (numberType: DEC/BIN/OCT/HEX; grouped=true 时分组输出)",
+      "arguments": {
+        "value": "255"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "app": "MtuFragment",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "MtuFragment__fragmentPacket",
+      "app": "MtuFragment",
+      "category": "网络",
+      "description": "计算 IPv4 分片结果",
+      "arguments": {
+        "packetSize": 16,
+        "mtu": 1,
+        "df": true
+      }
+    }
+  ]
+}

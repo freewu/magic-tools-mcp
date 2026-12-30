@@ -1,0 +1,129 @@
+{
+  "app": "GifSplit",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 14,
+  "examples": [
+    {
+      "tool": "GifSplit__allFrameIds",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "count": 5
+      }
+    },
+    {
+      "tool": "GifSplit__clampInt",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test",
+        "min": 1,
+        "max": 1,
+        "fallback": 1
+      }
+    },
+    {
+      "tool": "GifSplit__disposalKey",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "disposal": 1
+      }
+    },
+    {
+      "tool": "GifSplit__framePrefix",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "GifSplit__frameWait",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "delay": 1,
+        "speed": 1
+      }
+    },
+    {
+      "tool": "GifSplit__invertIds",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "ids": {},
+        "count": 5
+      }
+    },
+    {
+      "tool": "GifSplit__nextFrame",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "current": 1,
+        "count": 5
+      }
+    },
+    {
+      "tool": "GifSplit__parseErrorKey",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "GifSplit__prevFrame",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "current": 1,
+        "count": 5
+      }
+    },
+    {
+      "tool": "GifSplit__pruneIds",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "ids": {},
+        "count": 5
+      }
+    },
+    {
+      "tool": "GifSplit__sortedIds",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "ids": {}
+      }
+    },
+    {
+      "tool": "GifSplit__toCols",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifSplit__toGap",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifSplit__toggleId",
+      "app": "GifSplit",
+      "category": "图片",
+      "arguments": {
+        "ids": {},
+        "id": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "app": "SchulteGrid",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 18,
+  "examples": [
+    {
+      "tool": "SchulteGrid__bestKey",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {
+        "config": {}
+      }
+    },
+    {
+      "tool": "SchulteGrid__buildPrintCss",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {
+        "perPage": {}
+      }
+    },
+    {
+      "tool": "SchulteGrid__buildPrintHtml",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "生成一页 A4 练习纸 HTML: 每张表格独立随机排列, 带姓名 / 用时 / 错误与训练说明栏。 rng 可注入用于测试, 每次调用默认 Math.random。",
+      "arguments": {
+        "rawConfig": {},
+        "perPage": {},
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "SchulteGrid__cellCount",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {
+        "size": 16
+      }
+    },
+    {
+      "tool": "SchulteGrid__defaultGridConfig",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "SchulteGrid__formatTime",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SchulteGrid__generateGrid",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "生成随机排列的方格内容",
+      "arguments": {
+        "config": {}
+      }
+    },
+    {
+      "tool": "SchulteGrid__getBestScore",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "查询某配置组合的最佳成绩; 没有记录返回 null",
+      "arguments": {
+        "config": {}
+      }
+    },
+    {
+      "tool": "SchulteGrid__loadBestScores",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "读取全部最佳成绩 (损坏或不可用时返回空对象)",
+      "arguments": {}
+    },
+    {
+      "tool": "SchulteGrid__normalizeConfig",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "把任意输入整理成合法的方格配置 (字母模式超出 5×5 时回退数字)",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "SchulteGrid__normalizeContent",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {
+        "v": "test",
+        "size": {}
+      }
+    },
+    {
+      "tool": "SchulteGrid__normalizeOrder",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SchulteGrid__normalizeSize",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SchulteGrid__printDocumentTitle",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "打印任务名, 如「舒尔特方格练习纸 5×5」",
+      "arguments": {
+        "rawConfig": {},
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "SchulteGrid__saveBestScore",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "保存成绩: 仅当更快时更新; 返回更新后的完整成绩表",
+      "arguments": {
+        "config": {},
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SchulteGrid__shuffle",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "Fisher–Yates 洗牌: 返回新数组, 不修改输入; rng 可注入用于测试",
+      "arguments": {
+        "items": []
+      }
+    },
+    {
+      "tool": "SchulteGrid__symbolsFor",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "该规格可用的符号列表 (数字 1–N 或字母 A 起连续字母; 字母最大 5×5 = A–Y)",
+      "arguments": {
+        "config": {}
+      }
+    },
+    {
+      "tool": "SchulteGrid__targetSequence",
+      "app": "SchulteGrid",
+      "category": "生成",
+      "description": "需要依次点击的目标顺序 (正序: 1→N / A→Y; 倒序反向)",
+      "arguments": {
+        "config": {}
+      }
+    }
+  ]
+}

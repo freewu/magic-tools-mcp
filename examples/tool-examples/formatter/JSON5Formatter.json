@@ -1,0 +1,38 @@
+{
+  "app": "JSON5Formatter",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "JSON5Formatter__j5Compact",
+      "app": "JSON5Formatter",
+      "category": "格式化",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "JSON5Formatter__j5Parse",
+      "app": "JSON5Formatter",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "JSON5Formatter__j5ParseValue",
+      "app": "JSON5Formatter",
+      "category": "格式化",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "JSON5Formatter__j5Pretty",
+      "app": "JSON5Formatter",
+      "category": "格式化",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

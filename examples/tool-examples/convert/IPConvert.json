@@ -1,0 +1,120 @@
+{
+  "app": "IPConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "IPConvert__compressIpv6",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "groups": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "IPConvert__formatIpv6",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "groups": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "IPConvert__intTextValid",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "intText": "test"
+      }
+    },
+    {
+      "tool": "IPConvert__intToBin",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "intText": "test"
+      }
+    },
+    {
+      "tool": "IPConvert__intToHex",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "intText": "test"
+      }
+    },
+    {
+      "tool": "IPConvert__intToIpv4",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "intText": "test"
+      }
+    },
+    {
+      "tool": "IPConvert__intToIpv4Number",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "IPConvert__ipv4ToInt",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "ip": "192.168.1.10"
+      }
+    },
+    {
+      "tool": "IPConvert__ipv4ToIpv6Forms",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "ip": "192.168.1.10"
+      }
+    },
+    {
+      "tool": "IPConvert__ipv4ToIpv6FormsSafe",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "ip": "192.168.1.10"
+      }
+    },
+    {
+      "tool": "IPConvert__ipv4ToIpv6RowsSafe",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "ip": "192.168.1.10"
+      }
+    },
+    {
+      "tool": "IPConvert__ipv4Valid",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "ip": "192.168.1.10"
+      }
+    },
+    {
+      "tool": "IPConvert__parseIntText",
+      "app": "IPConvert",
+      "category": "转换",
+      "arguments": {
+        "intText": "test"
+      }
+    }
+  ]
+}

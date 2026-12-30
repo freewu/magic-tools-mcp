@@ -1,0 +1,55 @@
+{
+  "app": "UrlExtract",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "UrlExtract__dedupeByOrigin",
+      "app": "UrlExtract",
+      "category": "站长",
+      "description": "按 URL 主体去重 (忽略常见追踪参数, 可选用)",
+      "arguments": {
+        "urls": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "UrlExtract__extractUrls",
+      "app": "UrlExtract",
+      "category": "站长",
+      "description": "从文本中提取 URL 列表 (按出现顺序)",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "UrlExtract__getUrlDedupeDefault",
+      "app": "UrlExtract",
+      "category": "站长",
+      "arguments": {}
+    },
+    {
+      "tool": "UrlExtract__setUrlDedupeDefault",
+      "app": "UrlExtract",
+      "category": "站长",
+      "arguments": {
+        "v": true
+      }
+    },
+    {
+      "tool": "UrlExtract__urlsToText",
+      "app": "UrlExtract",
+      "category": "站长",
+      "description": "结果文本: 每行一条 URL",
+      "arguments": {
+        "urls": [
+          "a",
+          "b"
+        ]
+      }
+    }
+  ]
+}

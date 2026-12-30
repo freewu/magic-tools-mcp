@@ -1,0 +1,33 @@
+{
+  "app": "AclTool",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "AclTool__buildAclConfig",
+      "app": "AclTool",
+      "category": "网络",
+      "description": "生成 Cisco 与华为配置参考",
+      "arguments": {
+        "rules": [],
+        "vendor": "cisco"
+      }
+    },
+    {
+      "tool": "AclTool__intToIpv4",
+      "app": "AclTool",
+      "category": "网络",
+      "arguments": {}
+    },
+    {
+      "tool": "AclTool__parseAcl",
+      "app": "AclTool",
+      "category": "网络",
+      "description": "解析多行 ACL 规则 (Cisco 风格: permit|deny proto src dst [eq port])",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

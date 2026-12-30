@@ -1,0 +1,58 @@
+{
+  "app": "JSONLConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "JSONLConvert__ConvertError",
+      "app": "JSONLConvert",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "JSONLConvert__detectInput",
+      "app": "JSONLConvert",
+      "category": "转换",
+      "description": "识别输入内容形态 (仅用于界面提示, 不参与转换) 优先按整段 JSON 判断, 失败再逐行判断 (多行 JSON 数组 -> json; 多行独立对象 -> jsonl)",
+      "arguments": {
+        "src": "test"
+      }
+    },
+    {
+      "tool": "JSONLConvert__indentUnit",
+      "app": "JSONLConvert",
+      "category": "转换",
+      "description": "缩进字符串 ('2' -> 两个空格 / '4' -> 四个空格 / 'tab' -> 制表符)",
+      "arguments": {
+        "indent": {}
+      }
+    },
+    {
+      "tool": "JSONLConvert__jsonToJsonl",
+      "app": "JSONLConvert",
+      "category": "转换",
+      "description": "JSON 数组 (或单个 JSON 值) -> JSONL - 数组: 每个元素序列化为一行紧凑 JSON - 非数组: 整个值作为一行输出 (JSONL 允许任意 JSON 值作为一行)",
+      "arguments": {
+        "src": "test"
+      }
+    },
+    {
+      "tool": "JSONLConvert__jsonlToJson",
+      "app": "JSONLConvert",
+      "category": "转换",
+      "description": "JSONL -> JSON 数组 (格式化输出, 末尾带换行) - 每行独立解析, 报错时给出具体行号 - 整段可解析为 JSON 数组时提示用「JSON → JSONL」, 避免\"用错方向\"的困惑",
+      "arguments": {
+        "src": "test"
+      }
+    },
+    {
+      "tool": "JSONLConvert__stripBom",
+      "app": "JSONLConvert",
+      "category": "转换",
+      "arguments": {
+        "s": "test"
+      }
+    }
+  ]
+}

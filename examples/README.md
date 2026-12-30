@@ -3,7 +3,7 @@
 本目录提供 MCP 服务的完整调用示例：
 
 - **手写示例**：按功能分类，可直接运行并带断言验证。
-- **全量工具示例**：`tool-examples.json` 包含全部 1978 个工具（4 个元工具 + 1974 个应用操作）的调用示例，每个工具一条 `{ tool, arguments }`。
+- **全量工具示例**：`tool-examples/` 按分类目录拆分，包含全部 1978 个工具（4 个元工具 + 1974 个应用操作）的调用示例，每个工具一条 `{ tool, arguments }`。
 
 ## 前置条件
 
@@ -47,8 +47,8 @@ node examples/raw-stdio.mjs
 | `06-network.ts` | `IpSubnetCalc`、`CiscoType7`、`RomanNumeral`、`LineCount`、`IpSort` |
 | `07-errors.ts` | 工具执行失败返回 `isError: true`、调用不存在工具时的响应 |
 | `raw-stdio.mjs` | 不依赖 SDK，直接通过 stdin/stdout 发送 JSON-RPC（initialize / tools/list / tools/call） |
-| `run-tool-example.ts` | 按工具名从 `tool-examples.json` 取出示例参数并实际调用 |
-| `tool-examples.json` | 全量 1978 个工具的调用示例（自动生成） |
+| `run-tool-example.ts` | 按工具名从 `tool-examples/` 取出示例参数并实际调用 |
+| `tool-examples/` | 全量 1978 个工具的调用示例，按分类目录拆分（自动生成） |
 
 ## 全量工具示例
 
@@ -69,17 +69,54 @@ npx tsx examples/run-tool-example.ts Hash__hashAll
 npx tsx examples/run-tool-example.ts Hash__hashAll '{"value":"abc"}'
 ```
 
-`tool-examples.json` 结构：
+`tool-examples/` 结构：
+
+```
+examples/tool-examples/
+├── index.json              # 汇总说明、分类列表、应用文件索引
+├── meta/meta.json          # 4 个元工具
+├── value-calc/Hash.json    # 分类目录 / 应用名.json
+├── crypto/AESCrypto.json
+├── network/IpSubnetCalc.json
+├── ...
+└── <分类>/<App>.json
+```
+
+`index.json` 结构：
 
 ```json
 {
   "note": "arguments 为按参数名/类型推导的最小必填参数示例；可选参数已省略……",
   "toolCount": 1978,
+  "categoryCount": 13,
+  "categories": [
+    { "key": "codec", "label": "编码", "dir": "codec", "toolCount": 59, "appCount": 13 }
+  ],
+  "apps": [
+    {
+      "app": "Hash",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/Hash.json",
+      "toolCount": 4
+    }
+  ]
+}
+```
+
+单个应用文件结构（如 `value-calc/Hash.json`）：
+
+```json
+{
+  "app": "Hash",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 4,
   "examples": [
     {
       "tool": "Hash__hashAll",
       "app": "Hash",
-      "category": "编码/加密等分类",
+      "category": "计算",
       "description": "计算 MD5(32/16位)/SHA1/... 摘要",
       "arguments": { "value": "hello world" }
     }

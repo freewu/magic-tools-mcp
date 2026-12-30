@@ -1,0 +1,35 @@
+{
+  "app": "RomanNumeral",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "RomanNumeral__arabicToRoman",
+      "app": "RomanNumeral",
+      "category": "转换",
+      "description": "阿拉伯数字 → 罗马数字 (接受两侧空白, 以及 \"007\" 这类前导零写法)",
+      "arguments": {
+        "input": "42"
+      }
+    },
+    {
+      "tool": "RomanNumeral__isValidRoman",
+      "app": "RomanNumeral",
+      "category": "转换",
+      "description": "是否为标准写法的罗马数字 (1 - 3999)",
+      "arguments": {
+        "input": "42"
+      }
+    },
+    {
+      "tool": "RomanNumeral__romanToArabic",
+      "app": "RomanNumeral",
+      "category": "转换",
+      "description": "罗马数字 → 阿拉伯数字 (大小写均可, 但必须是标准写法, 如 IC / IIII 会被拒绝)",
+      "arguments": {
+        "input": "42"
+      }
+    }
+  ]
+}

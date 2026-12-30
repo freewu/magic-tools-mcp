@@ -1,0 +1,98 @@
+{
+  "app": "BlowfishCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "BlowfishCrypto__blowfishDecrypt",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "cipherText": "hello world",
+        "keyText": "secret-key",
+        "opts": {}
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__blowfishEncrypt",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "plainText": "hello world",
+        "keyText": "secret-key",
+        "opts": {}
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__blowfishIvValid",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__blowfishKeyBytes",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "keyText": "secret-key",
+        "capacity": 1
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__blowfishKeyValid",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "keyText": "secret-key",
+        "capacity": 1
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__blowfishSchedule",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__genCapacity",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__makeBlowfishCodec",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "BlowfishCrypto__parseBlowfishIv",
+      "app": "BlowfishCrypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    }
+  ]
+}

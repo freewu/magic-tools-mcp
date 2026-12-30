@@ -1,0 +1,18 @@
+{
+  "app": "HmacHash",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "HmacHash__hmacAll",
+      "app": "HmacHash",
+      "category": "计算",
+      "description": "计算 HMAC 摘要 (md5/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160)",
+      "arguments": {
+        "value": "hello world",
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

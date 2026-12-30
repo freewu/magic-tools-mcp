@@ -1,0 +1,25 @@
+{
+  "app": "VlanCheck",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "VlanCheck__checkVlan",
+      "app": "VlanCheck",
+      "category": "网络",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "VlanCheck__checkVlanBatch",
+      "app": "VlanCheck",
+      "category": "网络",
+      "description": "批量校验: 支持换行 / 逗号 / 空格分隔",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

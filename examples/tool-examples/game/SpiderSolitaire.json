@@ -1,0 +1,342 @@
+{
+  "app": "SpiderSolitaire",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 43,
+  "examples": [
+    {
+      "tool": "SpiderSolitaire__applyMove",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "move": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__canMove",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "move": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__canStackOn",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "card": {},
+        "target": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__cardId",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "card": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__cardText",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "card": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__clearRecords",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__cloneState",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__collectCompleted",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__collectedCount",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__dealFromSeed",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "seed": 1
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__dealStock",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__dealsLeft",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__emptyColumnCount",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__faceDownCount",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__faceUpCount",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__findHint",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__formatTime",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__getLastSeed",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__getRecords",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__hasAnyMove",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__isRedCard",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "card": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__isRun",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "cards": []
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__isSameOptions",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__isStuck",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__isTypingTarget",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__isWin",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__keyToAction",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__makeDeck",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__makeSeededRng",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "seed": 1
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__movableRun",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "col": 1
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__normalizeOptions",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__normalizeRecords",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__normalizeSeed",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__normalizeSuits",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__patchDefaultOptions",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__randomSeed",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__recordPlay",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__recordWin",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "timeMs": 1,
+        "moves": 1
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__runFrom",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "col": 1,
+        "start": 1
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__setLastSeed",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "seed": "test"
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__setRecords",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SpiderSolitaire__topCard",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "pile": []
+      }
+    },
+    {
+      "tool": "SpiderSolitaire__totalCards",
+      "app": "SpiderSolitaire",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    }
+  ]
+}

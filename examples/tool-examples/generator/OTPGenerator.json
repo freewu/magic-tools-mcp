@@ -1,0 +1,81 @@
+{
+  "app": "OTPGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "OTPGenerator__base32ToBytes",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {
+        "secret": "secret-key"
+      }
+    },
+    {
+      "tool": "OTPGenerator__buildOtpUri",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {
+        "p": {}
+      }
+    },
+    {
+      "tool": "OTPGenerator__bytesToBase32",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "OTPGenerator__bytesToWordArray",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "OTPGenerator__hotp",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {
+        "secret": "secret-key",
+        "counter": 5
+      }
+    },
+    {
+      "tool": "OTPGenerator__randomBase32Secret",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "OTPGenerator__totp",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {
+        "secret": "secret-key"
+      }
+    },
+    {
+      "tool": "OTPGenerator__totpRemaining",
+      "app": "OTPGenerator",
+      "category": "生成",
+      "arguments": {}
+    }
+  ]
+}

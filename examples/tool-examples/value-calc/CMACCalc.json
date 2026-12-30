@@ -1,0 +1,69 @@
+{
+  "app": "CMACCalc",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "CMACCalc__bytesToHex",
+      "app": "CMACCalc",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "CMACCalc__cmac",
+      "app": "CMACCalc",
+      "category": "计算",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "msg": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "CMACCalc__cmacText",
+      "app": "CMACCalc",
+      "category": "计算",
+      "arguments": {
+        "keyText": "secret-key",
+        "msgText": "test",
+        "bitLen": {}
+      }
+    },
+    {
+      "tool": "CMACCalc__hexToBytes",
+      "app": "CMACCalc",
+      "category": "计算",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "CMACCalc__utf8Bytes",
+      "app": "CMACCalc",
+      "category": "计算",
+      "arguments": {
+        "s": "test"
+      }
+    }
+  ]
+}

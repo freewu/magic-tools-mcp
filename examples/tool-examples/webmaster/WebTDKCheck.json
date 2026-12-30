@@ -1,0 +1,58 @@
+{
+  "app": "WebTDKCheck",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "WebTDKCheck__checkTdkField",
+      "app": "WebTDKCheck",
+      "category": "站长",
+      "arguments": {
+        "text": "hello world",
+        "limit": 5
+      }
+    },
+    {
+      "tool": "WebTDKCheck__countChars",
+      "app": "WebTDKCheck",
+      "category": "站长",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "WebTDKCheck__decodeHtmlEntities",
+      "app": "WebTDKCheck",
+      "category": "站长",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "WebTDKCheck__extractMetaContent",
+      "app": "WebTDKCheck",
+      "category": "站长",
+      "arguments": {
+        "html": "test",
+        "name": "test"
+      }
+    },
+    {
+      "tool": "WebTDKCheck__extractTitle",
+      "app": "WebTDKCheck",
+      "category": "站长",
+      "arguments": {
+        "html": "test"
+      }
+    },
+    {
+      "tool": "WebTDKCheck__parseTdk",
+      "app": "WebTDKCheck",
+      "category": "站长",
+      "arguments": {
+        "html": "test"
+      }
+    }
+  ]
+}

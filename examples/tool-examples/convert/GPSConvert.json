@@ -1,0 +1,65 @@
+{
+  "app": "GPSConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "GPSConvert__bd09Togcj02",
+      "app": "GPSConvert",
+      "category": "转换",
+      "arguments": {
+        "baidu_point": {}
+      }
+    },
+    {
+      "tool": "GPSConvert__gcj02Tobd09",
+      "app": "GPSConvert",
+      "category": "转换",
+      "arguments": {
+        "mars_point": {}
+      }
+    },
+    {
+      "tool": "GPSConvert__gcj02Towgs84",
+      "app": "GPSConvert",
+      "category": "转换",
+      "arguments": {
+        "mars_point": {}
+      }
+    },
+    {
+      "tool": "GPSConvert__outOfChina",
+      "app": "GPSConvert",
+      "category": "转换",
+      "arguments": {
+        "lng": 1,
+        "lat": 1
+      }
+    },
+    {
+      "tool": "GPSConvert__pointToString",
+      "app": "GPSConvert",
+      "category": "转换",
+      "arguments": {
+        "point": {}
+      }
+    },
+    {
+      "tool": "GPSConvert__tencentMapPointToString",
+      "app": "GPSConvert",
+      "category": "转换",
+      "arguments": {
+        "point": {}
+      }
+    },
+    {
+      "tool": "GPSConvert__wgs84Togcj02",
+      "app": "GPSConvert",
+      "category": "转换",
+      "arguments": {
+        "wgs84_point": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "app": "XmlFormatter",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "XmlFormatter__formatXml",
+      "app": "XmlFormatter",
+      "category": "格式化",
+      "description": "XML 代码美化。标签不合法时抛出带行号的 Error。",
+      "arguments": {
+        "source": "test"
+      }
+    },
+    {
+      "tool": "XmlFormatter__getXmlIndent",
+      "app": "XmlFormatter",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "XmlFormatter__minifyXml",
+      "app": "XmlFormatter",
+      "category": "格式化",
+      "description": "XML 压缩: 去掉元素间纯空白文本与多余换行, 保留可读文本与注释内容原样。",
+      "arguments": {
+        "source": "test"
+      }
+    },
+    {
+      "tool": "XmlFormatter__setXmlIndent",
+      "app": "XmlFormatter",
+      "category": "格式化",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "XmlFormatter__xmlFileNameOf",
+      "app": "XmlFormatter",
+      "category": "格式化",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "XmlFormatter__xmlTree",
+      "app": "XmlFormatter",
+      "category": "格式化",
+      "description": "把 XML 解析成结构树: 元素节点标题取开标签原文, 文本 / 注释做单行预览",
+      "arguments": {
+        "source": "test"
+      }
+    }
+  ]
+}

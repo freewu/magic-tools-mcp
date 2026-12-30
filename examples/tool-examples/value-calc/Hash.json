@@ -1,0 +1,44 @@
+{
+  "app": "Hash",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "Hash__getPasswordList",
+      "app": "Hash",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "Hash__setPasswordList",
+      "app": "Hash",
+      "category": "计算",
+      "arguments": {
+        "list": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "Hash__hashAll",
+      "app": "Hash",
+      "category": "计算",
+      "description": "计算 MD5(32/16位)/SHA1/SHA224/SHA256/SHA384/SHA512/SHA3/RipeMD160/SM3 摘要",
+      "arguments": {
+        "value": "hello world"
+      }
+    },
+    {
+      "tool": "Hash__hmacAll",
+      "app": "Hash",
+      "category": "计算",
+      "description": "计算 HMAC 摘要 (md5/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160)",
+      "arguments": {
+        "value": "hello world",
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

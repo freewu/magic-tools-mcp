@@ -1,0 +1,26 @@
+{
+  "app": "CodeShot",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "CodeShot__decorateHtml",
+      "app": "CodeShot",
+      "category": "图片",
+      "description": "在 Shiki 产出的 <pre> 上做展示层装饰: 1. 清除浏览器对 <pre> 的 UA 默认 margin (1em 0) —— 否则内边距为 0 时代码顶部/底部仍 残留一大段空白 (看起来像圈住代码的边距, 且行号与代码错位); 2. 可选在每行 <span class=\"line\"> 开头插入行号 (Shiki 高亮以行为单位输出, 行号随行 文本自然对齐, 预览与导出 PNG 完全一致)。",
+      "arguments": {
+        "html": "test"
+      }
+    },
+    {
+      "tool": "CodeShot__langLabel",
+      "app": "CodeShot",
+      "category": "图片",
+      "description": "语言 id → 常用展示名 (未在常用表则直接用 id)",
+      "arguments": {
+        "id": "test"
+      }
+    }
+  ]
+}

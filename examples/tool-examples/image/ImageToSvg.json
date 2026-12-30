@@ -1,0 +1,97 @@
+{
+  "app": "ImageToSvg",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 10,
+  "examples": [
+    {
+      "tool": "ImageToSvg__clampParam",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "key": {},
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageToSvg__countPaths",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "svg": "test"
+      }
+    },
+    {
+      "tool": "ImageToSvg__injectViewBox",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "svg": "test",
+        "width": 120,
+        "height": 80
+      }
+    },
+    {
+      "tool": "ImageToSvg__normalizeConfig",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {}
+    },
+    {
+      "tool": "ImageToSvg__sizeRatio",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "svgBytesCount": 5,
+        "originalBytes": 1
+      }
+    },
+    {
+      "tool": "ImageToSvg__svgBytes",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "svg": "test"
+      }
+    },
+    {
+      "tool": "ImageToSvg__svgDataUrl",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "svg": "test"
+      }
+    },
+    {
+      "tool": "ImageToSvg__toGrayPixels",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageToSvg__toRequest",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "config": {}
+      }
+    },
+    {
+      "tool": "ImageToSvg__traceSizeOf",
+      "app": "ImageToSvg",
+      "category": "图片",
+      "arguments": {
+        "size": {},
+        "maxSide": 1
+      }
+    }
+  ]
+}

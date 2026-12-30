@@ -1,0 +1,42 @@
+{
+  "app": "WeightConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "WeightConvert__fromGram",
+      "app": "WeightConvert",
+      "category": "转换",
+      "arguments": {
+        "gram": {},
+        "type": "test"
+      }
+    },
+    {
+      "tool": "WeightConvert__getTypeList",
+      "app": "WeightConvert",
+      "category": "转换",
+      "arguments": {
+        "ut": "test"
+      }
+    },
+    {
+      "tool": "WeightConvert__getTypePlaceholder",
+      "app": "WeightConvert",
+      "category": "转换",
+      "arguments": {
+        "type": "test"
+      }
+    },
+    {
+      "tool": "WeightConvert__toGram",
+      "app": "WeightConvert",
+      "category": "转换",
+      "arguments": {
+        "value": {},
+        "type": "test"
+      }
+    }
+  ]
+}

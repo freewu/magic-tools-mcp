@@ -1,0 +1,100 @@
+{
+  "app": "NginxConfig",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 11,
+  "examples": [
+    {
+      "tool": "NginxConfig__isValidFastcgi",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NginxConfig__isValidIpEntry",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NginxConfig__isValidServerName",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NginxConfig__isValidSiteName",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NginxConfig__isValidUpstream",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NginxConfig__nginxWarnings",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "c": {},
+        "errors": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "NginxConfig__parseIpList",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NginxConfig__parseUpstreams",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NginxConfig__primaryDomain",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "NginxConfig__safeName",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "NginxConfig__validateNginx",
+      "app": "NginxConfig",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    }
+  ]
+}

@@ -95,7 +95,7 @@ const translations = {
         ['Discovery', 'Meta tools walkthrough', 'List categories, filter apps, search tools and describe an app.', 'examples/01-discovery.ts', `${REPO}/blob/main/examples/01-discovery.ts`],
         ['Crypto', 'AES, DES, 3DES, RC4, PBKDF2', 'Round-trip encryption examples for every adapted cipher.', 'examples/03-crypto.ts', `${REPO}/blob/main/examples/03-crypto.ts`],
         ['Raw stdio', 'No SDK required', 'Initialize, list tools and call a tool with plain JSON-RPC.', 'examples/raw-stdio.mjs', `${REPO}/blob/main/examples/raw-stdio.mjs`],
-        ['All tools', '1978 generated examples', 'Every tool has a sample argument object in tool-examples.json.', 'examples/tool-examples.json', `${REPO}/blob/main/examples/tool-examples.json`],
+        ['All tools', '1978 generated examples', 'Every tool has a sample argument object under examples/tool-examples/, split by category.', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
     screenshots: {
@@ -174,7 +174,7 @@ const translations = {
         ['发现', '元工具调用示例', '列出分类、筛选应用、搜索工具并查看应用详情。', 'examples/01-discovery.ts', `${REPO}/blob/main/examples/01-discovery.ts`],
         ['加解密', 'AES、DES、3DES、RC4、PBKDF2', '所有适配加密算法的加解密往返示例。', 'examples/03-crypto.ts', `${REPO}/blob/main/examples/03-crypto.ts`],
         ['原生 stdio', '不依赖 SDK', '用原始 JSON-RPC 完成初始化、列出工具并调用工具。', 'examples/raw-stdio.mjs', `${REPO}/blob/main/examples/raw-stdio.mjs`],
-        ['全量工具', '1978 条自动生成示例', '每个工具在 tool-examples.json 中都有一条示例参数。', 'examples/tool-examples.json', `${REPO}/blob/main/examples/tool-examples.json`],
+        ['全量工具', '1978 条自动生成示例', '每个工具在 examples/tool-examples/ 中都有一条示例参数，按分类目录拆分。', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
     screenshots: {
@@ -253,7 +253,7 @@ const translations = {
         ['探索', '中繼工具呼叫範例', '列出分類、篩選應用、搜尋工具並查看應用詳情。', 'examples/01-discovery.ts', `${REPO}/blob/main/examples/01-discovery.ts`],
         ['加解密', 'AES、DES、3DES、RC4、PBKDF2', '所有適配加密演算法的加解密往返範例。', 'examples/03-crypto.ts', `${REPO}/blob/main/examples/03-crypto.ts`],
         ['原生 stdio', '不依賴 SDK', '用原始 JSON-RPC 完成初始化、列出工具並呼叫工具。', 'examples/raw-stdio.mjs', `${REPO}/blob/main/examples/raw-stdio.mjs`],
-        ['全量工具', '1978 條自動產生範例', '每個工具在 tool-examples.json 中都有一條範例參數。', 'examples/tool-examples.json', `${REPO}/blob/main/examples/tool-examples.json`],
+        ['全量工具', '1978 條自動產生範例', '每個工具在 examples/tool-examples/ 中都有一條範例參數，依分類目錄拆分。', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
     screenshots: {
@@ -332,7 +332,7 @@ const translations = {
         ['探索', 'メタツールのウォークスルー', 'カテゴリ一覧、アプリ絞り込み、ツール検索、アプリ詳細を確認。', 'examples/01-discovery.ts', `${REPO}/blob/main/examples/01-discovery.ts`],
         ['暗号化', 'AES、DES、3DES、RC4、PBKDF2', '各暗号アルゴリズムの暗号化・復号ラウンドトリップ例。', 'examples/03-crypto.ts', `${REPO}/blob/main/examples/03-crypto.ts`],
         ['生 stdio', 'SDK 不要', '生の JSON-RPC で初期化・ツール一覧・ツール呼び出しを実行。', 'examples/raw-stdio.mjs', `${REPO}/blob/main/examples/raw-stdio.mjs`],
-        ['全ツール', '1978 件の自動生成例', '各ツールのサンプル引数が tool-examples.json にあります。', 'examples/tool-examples.json', `${REPO}/blob/main/examples/tool-examples.json`],
+        ['全ツール', '1978 件の自動生成例', '各ツールのサンプル引数が examples/tool-examples/ にカテゴリ別であります。', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
     screenshots: {
@@ -411,7 +411,7 @@ const translations = {
         ['Descubrimiento', 'Recorrido por meta-herramientas', 'Lista categorías, filtra aplicaciones, busca herramientas y describe una aplicación.', 'examples/01-discovery.ts', `${REPO}/blob/main/examples/01-discovery.ts`],
         ['Criptografía', 'AES, DES, 3DES, RC4, PBKDF2', 'Ejemplos de ida y vuelta para cada cifrado adaptado.', 'examples/03-crypto.ts', `${REPO}/blob/main/examples/03-crypto.ts`],
         ['Stdio nativo', 'Sin SDK', 'Inicializa, lista herramientas y llama una herramienta con JSON-RPC puro.', 'examples/raw-stdio.mjs', `${REPO}/blob/main/examples/raw-stdio.mjs`],
-        ['Todas las herramientas', '1978 ejemplos generados', 'Cada herramienta tiene un objeto de argumentos de ejemplo en tool-examples.json.', 'examples/tool-examples.json', `${REPO}/blob/main/examples/tool-examples.json`],
+        ['Todas las herramientas', '1978 ejemplos generados', 'Cada herramienta tiene un objeto de argumentos de ejemplo en examples/tool-examples/, separado por categoría.', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
     screenshots: {

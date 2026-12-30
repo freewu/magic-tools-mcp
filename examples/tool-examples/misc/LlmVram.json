@@ -1,0 +1,118 @@
+{
+  "app": "LlmVram",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "LlmVram__cardFitsOf",
+      "app": "LlmVram",
+      "category": "其他",
+      "arguments": {
+        "totalGB": 1
+      }
+    },
+    {
+      "tool": "LlmVram__cardsNeeded",
+      "app": "LlmVram",
+      "category": "其他",
+      "description": "按单卡显存档位估算需要的卡数 (向上取整, 至少 1 张)",
+      "arguments": {
+        "totalGB": 1,
+        "cardGB": 1
+      }
+    },
+    {
+      "tool": "LlmVram__computeVram",
+      "app": "LlmVram",
+      "category": "其他",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "LlmVram__contextText",
+      "app": "LlmVram",
+      "category": "其他",
+      "description": "上下文长度 → 「128K」这种文案",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "LlmVram__defaultDraft",
+      "app": "LlmVram",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "LlmVram__fmtGB",
+      "app": "LlmVram",
+      "category": "其他",
+      "arguments": {
+        "value": 1
+      }
+    },
+    {
+      "tool": "LlmVram__fmtPct",
+      "app": "LlmVram",
+      "category": "其他",
+      "arguments": {
+        "part": 1,
+        "total": 1
+      }
+    },
+    {
+      "tool": "LlmVram__loadVramDraft",
+      "app": "LlmVram",
+      "category": "其他",
+      "description": "从 localStorage 读上次输入, 字段非法则回退默认值",
+      "arguments": {}
+    },
+    {
+      "tool": "LlmVram__maxBatchOf",
+      "app": "LlmVram",
+      "category": "其他",
+      "description": "给定可用显存下能放下的最大并发数 (KV Cache 线性增长, 二分查找); 放不下返回 0",
+      "arguments": {
+        "input": {},
+        "availableGB": 1
+      }
+    },
+    {
+      "tool": "LlmVram__paramsText",
+      "app": "LlmVram",
+      "category": "其他",
+      "description": "参数量 → 「70B」这种文案",
+      "arguments": {
+        "paramsB": 1
+      }
+    },
+    {
+      "tool": "LlmVram__parseIntegerText",
+      "app": "LlmVram",
+      "category": "其他",
+      "description": "解析正整数 (层数、头数、上下文、并发、卡数), 非法返回 -1",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "LlmVram__parseNumberText",
+      "app": "LlmVram",
+      "category": "其他",
+      "description": "解析正数 (允许小数), 非法返回 -1",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "LlmVram__saveVramDraft",
+      "app": "LlmVram",
+      "category": "其他",
+      "arguments": {
+        "draft": {}
+      }
+    }
+  ]
+}

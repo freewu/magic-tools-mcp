@@ -1,0 +1,93 @@
+{
+  "app": "SM2Crypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "SM2Crypto__bytesToHex",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM2Crypto__derivePublicKey",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {
+        "privateHex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "SM2Crypto__generateSm2KeyPair",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {}
+    },
+    {
+      "tool": "SM2Crypto__hasDefaultKeyPair",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "description": "是否已配置完整的默认密钥对",
+      "arguments": {}
+    },
+    {
+      "tool": "SM2Crypto__hexToBytes",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "SM2Crypto__sm2DecryptBytes",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {
+        "cipherHex": "68656c6c6f",
+        "privateHex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "SM2Crypto__sm2DecryptText",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {
+        "cipherHex": "68656c6c6f",
+        "privateHex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "SM2Crypto__sm2EncryptBytes",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "publicHex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "SM2Crypto__sm2EncryptText",
+      "app": "SM2Crypto",
+      "category": "加密",
+      "arguments": {
+        "plain": "hello world",
+        "publicHex": "68656c6c6f"
+      }
+    }
+  ]
+}

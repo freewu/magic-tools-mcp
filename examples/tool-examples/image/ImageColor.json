@@ -1,0 +1,187 @@
+{
+  "app": "ImageColor",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 20,
+  "examples": [
+    {
+      "tool": "ImageColor__clamp",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "value": 1,
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "tool": "ImageColor__colorDistance",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "ImageColor__contrastColor",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "rgb": {}
+      }
+    },
+    {
+      "tool": "ImageColor__countColors",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageColor__coverage",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "palette": []
+      }
+    },
+    {
+      "tool": "ImageColor__extractPalette",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageColor__fitSize",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "width": 120,
+        "height": 80
+      }
+    },
+    {
+      "tool": "ImageColor__formatColor",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "rgb": {}
+      }
+    },
+    {
+      "tool": "ImageColor__formatRatio",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "ratio": 1
+      }
+    },
+    {
+      "tool": "ImageColor__formatRgb",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "rgb": {}
+      }
+    },
+    {
+      "tool": "ImageColor__hexToRgb",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "ImageColor__isColorFormat",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageColor__levelToBucket",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "level": 1
+      }
+    },
+    {
+      "tool": "ImageColor__levelToTolerance",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "level": 1
+      }
+    },
+    {
+      "tool": "ImageColor__mergeEntries",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "entries": [],
+        "tolerance": 1,
+        "maxClusters": 1
+      }
+    },
+    {
+      "tool": "ImageColor__normalizeFormat",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageColor__paletteToCsv",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "palette": []
+      }
+    },
+    {
+      "tool": "ImageColor__paletteToText",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "palette": []
+      }
+    },
+    {
+      "tool": "ImageColor__quantizeRgb",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "rgb": {},
+        "bucket": 1
+      }
+    },
+    {
+      "tool": "ImageColor__rgbToHex",
+      "app": "ImageColor",
+      "category": "图片",
+      "arguments": {
+        "rgb": {}
+      }
+    }
+  ]
+}

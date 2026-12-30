@@ -1,0 +1,24 @@
+{
+  "app": "LineCount",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "LineCount__calcLineCount",
+      "app": "LineCount",
+      "category": "其他",
+      "arguments": {
+        "value": "hello world"
+      }
+    },
+    {
+      "tool": "LineCount__removeEmptyLine",
+      "app": "LineCount",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    }
+  ]
+}

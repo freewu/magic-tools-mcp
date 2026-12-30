@@ -1,0 +1,277 @@
+{
+  "app": "ChatGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 33,
+  "examples": [
+    {
+      "tool": "ChatGenerator__addMessage",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "list": [],
+        "msg": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__avatarText",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__batteryColor",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "level": 1,
+        "charging": true,
+        "fallback": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__batteryText",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "ChatGenerator__clampInt",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test",
+        "min": 1,
+        "max": 1,
+        "fallback": 1
+      }
+    },
+    {
+      "tool": "ChatGenerator__clampText",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test",
+        "max": 1
+      }
+    },
+    {
+      "tool": "ChatGenerator__clearMessages",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "ChatGenerator__createMessage",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "doc": {},
+        "type": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__docFromDefaults",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "ChatGenerator__isAndroid",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "system": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__isPacketType",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__isTimeText",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__moveMessage",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "list": [],
+        "id": "test",
+        "dir": "up"
+      }
+    },
+    {
+      "tool": "ChatGenerator__newId",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "ChatGenerator__normalizeBattery",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeDuration",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeMessage",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "raw": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeMessageType",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeNetwork",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizePlatform",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeScale",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeSide",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeSignal",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeSystem",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__normalizeTimeText",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__platformLabel",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "id": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__receiptMark",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "receipt": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__removeMessage",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "list": [],
+        "id": "test"
+      }
+    },
+    {
+      "tool": "ChatGenerator__sampleMessages",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "ChatGenerator__signalLevels",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "signal": 1
+      }
+    },
+    {
+      "tool": "ChatGenerator__themeOf",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "id": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__updateMessage",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "list": [],
+        "id": "test",
+        "patch": {}
+      }
+    },
+    {
+      "tool": "ChatGenerator__voiceText",
+      "app": "ChatGenerator",
+      "category": "生成",
+      "arguments": {
+        "duration": 1
+      }
+    }
+  ]
+}

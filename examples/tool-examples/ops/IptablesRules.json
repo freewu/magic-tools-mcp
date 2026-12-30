@@ -1,0 +1,110 @@
+{
+  "app": "IptablesRules",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "IptablesRules__buildIptablesCommand",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "IptablesRules__buildIptablesScript",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "plan": {}
+      }
+    },
+    {
+      "tool": "IptablesRules__buildRestoreLine",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "IptablesRules__buildRulePlan",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "IptablesRules__chainTable",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "chain": "test"
+      }
+    },
+    {
+      "tool": "IptablesRules__emptyRuleConfig",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {}
+    },
+    {
+      "tool": "IptablesRules__isValidAddress",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "IptablesRules__isValidAddressPort",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "IptablesRules__isValidPort",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "IptablesRules__parseIptables",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "IptablesRules__ruleToConfig",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "r": {}
+      }
+    },
+    {
+      "tool": "IptablesRules__tokenizeArgs",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "line": "test"
+      }
+    },
+    {
+      "tool": "IptablesRules__validateRule",
+      "app": "IptablesRules",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    }
+  ]
+}

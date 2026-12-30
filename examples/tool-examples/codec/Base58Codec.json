@@ -1,0 +1,24 @@
+{
+  "app": "Base58Codec",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "Base58Codec__Base58Decode",
+      "app": "Base58Codec",
+      "category": "编码",
+      "arguments": {
+        "str": "hello world"
+      }
+    },
+    {
+      "tool": "Base58Codec__Base58Encode",
+      "app": "Base58Codec",
+      "category": "编码",
+      "arguments": {
+        "str": "hello world"
+      }
+    }
+  ]
+}

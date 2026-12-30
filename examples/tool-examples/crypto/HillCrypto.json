@@ -1,0 +1,42 @@
+{
+  "app": "HillCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "HillCrypto__hillDecrypt",
+      "app": "HillCrypto",
+      "category": "加密",
+      "arguments": {
+        "cipher": "test",
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "HillCrypto__hillEncrypt",
+      "app": "HillCrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world",
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "HillCrypto__hillKeyShapeValid",
+      "app": "HillCrypto",
+      "category": "加密",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "HillCrypto__hillKeySize",
+      "app": "HillCrypto",
+      "category": "加密",
+      "arguments": {
+        "key": "secret-key"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "app": "RegexTester",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "RegexTester__compileRegex",
+      "app": "RegexTester",
+      "category": "其他",
+      "arguments": {
+        "pattern": "\\d+",
+        "flags": "test"
+      }
+    },
+    {
+      "tool": "RegexTester__lineMatches",
+      "app": "RegexTester",
+      "category": "其他",
+      "arguments": {
+        "re": {},
+        "line": "test"
+      }
+    },
+    {
+      "tool": "RegexTester__listRegexPresets",
+      "app": "RegexTester",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "RegexTester__matchAllCount",
+      "app": "RegexTester",
+      "category": "其他",
+      "arguments": {
+        "re": {},
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "RegexTester__newPresetId",
+      "app": "RegexTester",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "RegexTester__resetRegexPresets",
+      "app": "RegexTester",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "RegexTester__saveRegexPresets",
+      "app": "RegexTester",
+      "category": "其他",
+      "arguments": {
+        "list": []
+      }
+    }
+  ]
+}

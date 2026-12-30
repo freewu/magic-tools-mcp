@@ -1,0 +1,26 @@
+{
+  "app": "CidrOverlap",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "CidrOverlap__detectCidrOverlaps",
+      "app": "CidrOverlap",
+      "category": "网络",
+      "description": "批量检测网段重叠, 并给出连通冲突组",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "CidrOverlap__overlapReportCsv",
+      "app": "CidrOverlap",
+      "category": "网络",
+      "description": "导出重叠检测报告 (CSV 文本)",
+      "arguments": {
+        "r": {}
+      }
+    }
+  ]
+}

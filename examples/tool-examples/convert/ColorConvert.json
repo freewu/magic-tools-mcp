@@ -1,0 +1,50 @@
+{
+  "app": "ColorConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "ColorConvert__calcColorSchemes",
+      "app": "ColorConvert",
+      "category": "转换",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "ColorConvert__calcComplementaryColor",
+      "app": "ColorConvert",
+      "category": "转换",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "ColorConvert__detectColorType",
+      "app": "ColorConvert",
+      "category": "转换",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "ColorConvert__genColorString",
+      "app": "ColorConvert",
+      "category": "转换",
+      "arguments": {
+        "color": "test",
+        "colorType": "test"
+      }
+    },
+    {
+      "tool": "ColorConvert__transalte2Hex",
+      "app": "ColorConvert",
+      "category": "转换",
+      "arguments": {
+        "color": "test",
+        "colorType": "test"
+      }
+    }
+  ]
+}

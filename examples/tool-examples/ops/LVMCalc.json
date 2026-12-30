@@ -1,0 +1,51 @@
+{
+  "app": "LVMCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "LVMCalc__buildLvmCommands",
+      "app": "LVMCalc",
+      "category": "运维",
+      "description": "生成 pvcreate / vgcreate / lvcreate / 格式化挂载 命令",
+      "arguments": {
+        "input": {},
+        "result": {}
+      }
+    },
+    {
+      "tool": "LVMCalc__computeLvm",
+      "app": "LVMCalc",
+      "category": "运维",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "LVMCalc__deviceNames",
+      "app": "LVMCalc",
+      "category": "运维",
+      "arguments": {
+        "count": 5
+      }
+    },
+    {
+      "tool": "LVMCalc__diskUnitToGB",
+      "app": "LVMCalc",
+      "category": "运维",
+      "arguments": {
+        "size": 16,
+        "unit": {}
+      }
+    },
+    {
+      "tool": "LVMCalc__formatGB",
+      "app": "LVMCalc",
+      "category": "运维",
+      "arguments": {
+        "gb": 1
+      }
+    }
+  ]
+}

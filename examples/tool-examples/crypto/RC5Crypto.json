@@ -1,0 +1,98 @@
+{
+  "app": "RC5Crypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "RC5Crypto__genCapacity",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "RC5Crypto__makeRc5Codec",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "RC5Crypto__parseRc5Iv",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    },
+    {
+      "tool": "RC5Crypto__rc5Decrypt",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "cipherText": "hello world",
+        "keyText": "secret-key",
+        "opts": {}
+      }
+    },
+    {
+      "tool": "RC5Crypto__rc5Encrypt",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "plainText": "hello world",
+        "keyText": "secret-key",
+        "opts": {}
+      }
+    },
+    {
+      "tool": "RC5Crypto__rc5IvValid",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "iv": "1234567890123456"
+      }
+    },
+    {
+      "tool": "RC5Crypto__rc5KeyBytes",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "keyText": "secret-key",
+        "capacity": 1
+      }
+    },
+    {
+      "tool": "RC5Crypto__rc5KeyValid",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "keyText": "secret-key",
+        "capacity": 1
+      }
+    },
+    {
+      "tool": "RC5Crypto__rc5Schedule",
+      "app": "RC5Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    }
+  ]
+}

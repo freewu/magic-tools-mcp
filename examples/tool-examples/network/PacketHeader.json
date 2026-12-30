@@ -1,0 +1,83 @@
+{
+  "app": "PacketHeader",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "PacketHeader__buildIpv4Header",
+      "app": "PacketHeader",
+      "category": "网络",
+      "description": "构造 20 字节 IPv4 首部并计算首部校验和",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "PacketHeader__buildTcpHeader",
+      "app": "PacketHeader",
+      "category": "网络",
+      "description": "构造 20 字节 TCP 首部并计算含伪首部的校验和",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "PacketHeader__buildUdpHeader",
+      "app": "PacketHeader",
+      "category": "网络",
+      "description": "构造 8 字节 UDP 首部并计算含伪首部的校验和",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "PacketHeader__onesComplementChecksum",
+      "app": "PacketHeader",
+      "category": "网络",
+      "description": "16 位反码校验和 (输入中的校验和字段须为 0)",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "PacketHeader__textToBytes",
+      "app": "PacketHeader",
+      "category": "网络",
+      "description": "文本按 UTF-8 转为字节数组",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "PacketHeader__toHex",
+      "app": "PacketHeader",
+      "category": "网络",
+      "description": "字节数组转十六进制文本",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "PacketHeader__verifyPacketChecksum",
+      "app": "PacketHeader",
+      "category": "网络",
+      "description": "校验报文头部十六进制字段",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}

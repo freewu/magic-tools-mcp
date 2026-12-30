@@ -1,0 +1,16 @@
+{
+  "app": "RMBConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "RMBConvert__convertCurrency",
+      "app": "RMBConvert",
+      "category": "转换",
+      "arguments": {
+        "money": "test"
+      }
+    }
+  ]
+}

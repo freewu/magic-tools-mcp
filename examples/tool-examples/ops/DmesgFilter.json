@@ -1,0 +1,75 @@
+{
+  "app": "DmesgFilter",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "DmesgFilter__buildDmesgCommand",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "DmesgFilter__buildHighlightPattern",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "description": "用于输出高亮匹配片段的模式（返回 null 表示无可用模式)",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "DmesgFilter__countKeywords",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "DmesgFilter__dedupKey",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "description": "去掉级别前缀与时间戳, 用于去重判断",
+      "arguments": {
+        "line": "test"
+      }
+    },
+    {
+      "tool": "DmesgFilter__escapeRegex",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "DmesgFilter__filterDmesg",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "arguments": {
+        "log": "test",
+        "opts": {}
+      }
+    },
+    {
+      "tool": "DmesgFilter__parseCustomKeywords",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "DmesgFilter__parseLogLevel",
+      "app": "DmesgFilter",
+      "category": "运维",
+      "arguments": {
+        "line": "test"
+      }
+    }
+  ]
+}

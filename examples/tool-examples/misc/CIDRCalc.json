@@ -1,0 +1,64 @@
+{
+  "app": "CIDRCalc",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "CIDRCalc__calcCidr",
+      "app": "CIDRCalc",
+      "category": "其他",
+      "description": "计算 CIDR 网段信息; 非法输入返回 null",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "CIDRCalc__classifyNetwork",
+      "app": "CIDRCalc",
+      "category": "其他",
+      "description": "网段分类 (基于网段起始地址, 返回中文说明)",
+      "arguments": {
+        "networkU": 1
+      }
+    },
+    {
+      "tool": "CIDRCalc__ipToU32",
+      "app": "CIDRCalc",
+      "category": "其他",
+      "arguments": {
+        "parts": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "CIDRCalc__parseCidr",
+      "app": "CIDRCalc",
+      "category": "其他",
+      "description": "解析 CIDR 或纯 IP (无 / 前缀时按 /32 处理); 非法返回 null",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "CIDRCalc__parseIpv4",
+      "app": "CIDRCalc",
+      "category": "其他",
+      "description": "IPv4 解析结果: 4 段 [a, b, c, d], 非法返回 null",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "CIDRCalc__u32ToIp",
+      "app": "CIDRCalc",
+      "category": "其他",
+      "arguments": {
+        "u": 1
+      }
+    }
+  ]
+}

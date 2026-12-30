@@ -1,0 +1,38 @@
+{
+  "app": "SitemapCheck",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "SitemapCheck__buildSitemapXml",
+      "app": "SitemapCheck",
+      "category": "站长",
+      "description": "生成规范 sitemap.xml 文本 (urlset)",
+      "arguments": {
+        "locs": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "SitemapCheck__entriesToCsv",
+      "app": "SitemapCheck",
+      "category": "站长",
+      "description": "条目 → CSV 文本",
+      "arguments": {
+        "entries": []
+      }
+    },
+    {
+      "tool": "SitemapCheck__parseSitemap",
+      "app": "SitemapCheck",
+      "category": "站长",
+      "description": "校验文本并解析 sitemap",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

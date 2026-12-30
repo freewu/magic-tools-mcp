@@ -1,0 +1,40 @@
+{
+  "app": "JsonFormatter",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "JsonFormatter__jsonCompact",
+      "app": "JsonFormatter",
+      "category": "格式化",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "JsonFormatter__jsonPretty",
+      "app": "JsonFormatter",
+      "category": "格式化",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "JsonFormatter__jsonToTree",
+      "app": "JsonFormatter",
+      "category": "格式化",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "JsonFormatter__jsonValueToTree",
+      "app": "JsonFormatter",
+      "category": "格式化",
+      "arguments": {
+        "value": "test"
+      }
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "app": "Game2048",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 30,
+  "examples": [
+    {
+      "tool": "Game2048__boardSize",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Game2048__canMove",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Game2048__cellKey",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "cell": {
+          "r": 1,
+          "c": 1
+        }
+      }
+    },
+    {
+      "tool": "Game2048__clearBestScores",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Game2048__clearState",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Game2048__cloneBoard",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Game2048__collapseLine",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "line": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "Game2048__createBoard",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "size": 16
+      }
+    },
+    {
+      "tool": "Game2048__dirOfKey",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "Game2048__emptyCells",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Game2048__getBestScore",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "size": "test"
+      }
+    },
+    {
+      "tool": "Game2048__getBestScores",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Game2048__hasReached",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "target": 1
+      }
+    },
+    {
+      "tool": "Game2048__isGameOver",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Game2048__isSameOptions",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "Game2048__isTypingTarget",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "Game2048__linesOf",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "size": 16,
+        "dir": {}
+      }
+    },
+    {
+      "tool": "Game2048__loadState",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "size": "test"
+      }
+    },
+    {
+      "tool": "Game2048__maxTile",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Game2048__moveBoard",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "dir": {}
+      }
+    },
+    {
+      "tool": "Game2048__normalizeOptions",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Game2048__normalizeSize",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Game2048__normalizeWin",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Game2048__patchDefaultOptions",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "Game2048__saveState",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "size": "test"
+      }
+    },
+    {
+      "tool": "Game2048__setBestScore",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "size": "test",
+        "score": "test"
+      }
+    },
+    {
+      "tool": "Game2048__spawnTile",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Game2048__startBoard",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "size": 16
+      }
+    },
+    {
+      "tool": "Game2048__tileColor",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "Game2048__tileFontScale",
+      "app": "Game2048",
+      "category": "游戏",
+      "arguments": {
+        "v": 1
+      }
+    }
+  ]
+}

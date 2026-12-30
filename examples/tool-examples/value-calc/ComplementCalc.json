@@ -1,0 +1,67 @@
+{
+  "app": "ComplementCalc",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "ComplementCalc__decodeNumber",
+      "app": "ComplementCalc",
+      "category": "计算",
+      "arguments": {
+        "text": "hello world",
+        "bits": 1,
+        "kind": {}
+      }
+    },
+    {
+      "tool": "ComplementCalc__encodeNumber",
+      "app": "ComplementCalc",
+      "category": "计算",
+      "arguments": {
+        "text": "hello world",
+        "bits": 1
+      }
+    },
+    {
+      "tool": "ComplementCalc__maxSigned",
+      "app": "ComplementCalc",
+      "category": "计算",
+      "arguments": {
+        "bits": 1
+      }
+    },
+    {
+      "tool": "ComplementCalc__maxUnsigned",
+      "app": "ComplementCalc",
+      "category": "计算",
+      "arguments": {
+        "bits": 1
+      }
+    },
+    {
+      "tool": "ComplementCalc__minSigned",
+      "app": "ComplementCalc",
+      "category": "计算",
+      "arguments": {
+        "bits": 1
+      }
+    },
+    {
+      "tool": "ComplementCalc__signedRangeText",
+      "app": "ComplementCalc",
+      "category": "计算",
+      "arguments": {
+        "bits": 1
+      }
+    },
+    {
+      "tool": "ComplementCalc__unsignedRangeText",
+      "app": "ComplementCalc",
+      "category": "计算",
+      "arguments": {
+        "bits": 1
+      }
+    }
+  ]
+}

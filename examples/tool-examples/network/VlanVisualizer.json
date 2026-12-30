@@ -1,0 +1,26 @@
+{
+  "app": "VlanVisualizer",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "VlanVisualizer__parseVlanPortLine",
+      "app": "VlanVisualizer",
+      "category": "网络",
+      "description": "解析单行 \"端口 access <vlan>\" 或 \"端口 trunk <vlan,列表>\"",
+      "arguments": {
+        "line": "test"
+      }
+    },
+    {
+      "tool": "VlanVisualizer__visualizeVlans",
+      "app": "VlanVisualizer",
+      "category": "网络",
+      "description": "解析端口编排并计算广播域",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

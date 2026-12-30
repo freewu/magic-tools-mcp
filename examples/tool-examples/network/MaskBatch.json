@@ -1,0 +1,26 @@
+{
+  "app": "MaskBatch",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "MaskBatch__convertMaskBatch",
+      "app": "MaskBatch",
+      "category": "网络",
+      "description": "批量解析: 支持换行 / 逗号 / 空格",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "MaskBatch__convertMaskToken",
+      "app": "MaskBatch",
+      "category": "网络",
+      "description": "解析单行掩码 (前缀 / 点分掩码 / 通配符)",
+      "arguments": {
+        "raw": "test"
+      }
+    }
+  ]
+}

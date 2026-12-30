@@ -1,0 +1,123 @@
+{
+  "app": "ChaCha20Crypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "ChaCha20Crypto__chacha20Block",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "nonce": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "counter": 5
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__chacha20Crypt",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "nonce": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "counter": 5
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__chacha20DecryptText",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "cipherText": "hello world",
+        "passphrase": "password123",
+        "nonceText": "test",
+        "counter": 5,
+        "opts": {}
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__chacha20EncryptText",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "plainText": "hello world",
+        "passphrase": "password123",
+        "nonceText": "test",
+        "counter": 5,
+        "opts": {}
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__counterValid",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "counter": "test"
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__deriveKey32",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "passphrase": "password123"
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__nonceValid",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "nonce": "test"
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__parseNonce",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "nonce": "test"
+      }
+    },
+    {
+      "tool": "ChaCha20Crypto__passphraseToKey",
+      "app": "ChaCha20Crypto",
+      "category": "加密",
+      "arguments": {
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

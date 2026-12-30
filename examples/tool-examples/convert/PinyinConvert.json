@@ -1,0 +1,33 @@
+{
+  "app": "PinyinConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "PinyinConvert__hasChinese",
+      "app": "PinyinConvert",
+      "category": "转换",
+      "arguments": {
+        "items": []
+      }
+    },
+    {
+      "tool": "PinyinConvert__toRubyItems",
+      "app": "PinyinConvert",
+      "category": "转换",
+      "arguments": {
+        "text": "你好世界"
+      }
+    },
+    {
+      "tool": "PinyinConvert__toPinyin",
+      "app": "PinyinConvert",
+      "category": "转换",
+      "description": "中文转拼音 (toneType: symbol/num/none; type: string/array)",
+      "arguments": {
+        "text": "你好世界"
+      }
+    }
+  ]
+}

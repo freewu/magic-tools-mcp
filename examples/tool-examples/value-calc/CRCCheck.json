@@ -1,0 +1,73 @@
+{
+  "app": "CRCCheck",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "CRCCheck__algoSummary",
+      "app": "CRCCheck",
+      "category": "计算",
+      "arguments": {
+        "p": {}
+      }
+    },
+    {
+      "tool": "CRCCheck__computeCrc",
+      "app": "CRCCheck",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ],
+        "p": {}
+      }
+    },
+    {
+      "tool": "CRCCheck__crcOf",
+      "app": "CRCCheck",
+      "category": "计算",
+      "arguments": {
+        "input": "hello world",
+        "mode": "hex",
+        "algoName": "test"
+      }
+    },
+    {
+      "tool": "CRCCheck__crcOfAscii",
+      "app": "CRCCheck",
+      "category": "计算",
+      "arguments": {
+        "text": "hello world",
+        "algoName": "test"
+      }
+    },
+    {
+      "tool": "CRCCheck__findAlgo",
+      "app": "CRCCheck",
+      "category": "计算",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "CRCCheck__formatCrc",
+      "app": "CRCCheck",
+      "category": "计算",
+      "arguments": {
+        "v": "123456789",
+        "width": 120
+      }
+    },
+    {
+      "tool": "CRCCheck__polyFormula",
+      "app": "CRCCheck",
+      "category": "计算",
+      "arguments": {
+        "p": {}
+      }
+    }
+  ]
+}

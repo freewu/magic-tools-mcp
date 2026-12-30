@@ -1,0 +1,16 @@
+{
+  "app": "PPICalc",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "PPICalc__calcPpi",
+      "app": "PPICalc",
+      "category": "计算",
+      "arguments": {
+        "{ widthPx, heightPx, diagInch }": {}
+      }
+    }
+  ]
+}

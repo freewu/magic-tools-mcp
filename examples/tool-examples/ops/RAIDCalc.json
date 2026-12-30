@@ -1,0 +1,50 @@
+{
+  "app": "RAIDCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "RAIDCalc__autoGroupSize",
+      "app": "RAIDCalc",
+      "category": "运维",
+      "arguments": {
+        "level": {},
+        "disks": 1
+      }
+    },
+    {
+      "tool": "RAIDCalc__calcRaid",
+      "app": "RAIDCalc",
+      "category": "运维",
+      "description": "计算 RAID 容量",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "RAIDCalc__formatCapacity",
+      "app": "RAIDCalc",
+      "category": "运维",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "RAIDCalc__formatInt",
+      "app": "RAIDCalc",
+      "category": "运维",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "RAIDCalc__formatPercent",
+      "app": "RAIDCalc",
+      "category": "运维",
+      "arguments": {
+        "pct": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "app": "WildcardMask",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "WildcardMask__convertMaskInput",
+      "app": "WildcardMask",
+      "category": "网络",
+      "description": "把输入解析为三种表示; 非法或非连续返回 null",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "WildcardMask__ipv4ToInt",
+      "app": "WildcardMask",
+      "category": "网络",
+      "arguments": {}
+    },
+    {
+      "tool": "WildcardMask__isContiguousMask",
+      "app": "WildcardMask",
+      "category": "网络",
+      "description": "校验点分十进制是否连续 (掩码或通配符)",
+      "arguments": {
+        "dotted": "test"
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "app": "CertificateGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "CertificateGenerator__certFileName",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "导出 PNG 的默认文件名: 奖状-张三.png",
+      "arguments": {
+        "doc": {}
+      }
+    },
+    {
+      "tool": "CertificateGenerator__certSize",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "证书设计稿尺寸",
+      "arguments": {
+        "template": {}
+      }
+    },
+    {
+      "tool": "CertificateGenerator__defaultCertDoc",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "默认文档内容 (日期默认今天)",
+      "arguments": {}
+    },
+    {
+      "tool": "CertificateGenerator__firstTemplateId",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "某方向的首个模板 id",
+      "arguments": {
+        "orientation": {}
+      }
+    },
+    {
+      "tool": "CertificateGenerator__formatCnDate",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "格式化为中文日期: 2026年09月11日",
+      "arguments": {
+        "d": {}
+      }
+    },
+    {
+      "tool": "CertificateGenerator__pad2",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "CertificateGenerator__recipientLabel",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "获奖者称呼: 张三同学： / 同学： (未填姓名时只保留后缀)",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "CertificateGenerator__sanitizeFileName",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "清理文件名里的非法字符",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "CertificateGenerator__scaleFontByLength",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "按文字长度收缩字号: 超过 maxChars 后线性缩小, 最多缩到 minRatio",
+      "arguments": {
+        "text": "hello world",
+        "base": 1,
+        "maxChars": 1
+      }
+    },
+    {
+      "tool": "CertificateGenerator__sealCharPositions",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "圆形印章文字排布: 把文字沿上半圆弧均匀摆放 (SVG 坐标系, 80×80, 圆心 40,40) 每个字的旋转角 = 所在角度 + 90°, 保证字头朝外",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "CertificateGenerator__starPoints",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "正五角星顶点 (用于印章中心)",
+      "arguments": {
+        "cx": 1,
+        "cy": 1,
+        "r": 1,
+        "inner": 1
+      }
+    },
+    {
+      "tool": "CertificateGenerator__templateById",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "通过 id 取模板 (找不到返回 undefined)",
+      "arguments": {
+        "id": "test"
+      }
+    },
+    {
+      "tool": "CertificateGenerator__templatesByOrientation",
+      "app": "CertificateGenerator",
+      "category": "生成",
+      "description": "按横 / 竖方向筛选模板",
+      "arguments": {
+        "orientation": {}
+      }
+    }
+  ]
+}

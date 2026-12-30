@@ -1,0 +1,154 @@
+{
+  "app": "GzipCodec",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "GzipCodec__base64ToBytes",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "b64": "aGVsbG8="
+      }
+    },
+    {
+      "tool": "GzipCodec__bytesToBase64",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GzipCodec__bytesToHex",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GzipCodec__compressText",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "GzipCodec__decompressToText",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GzipCodec__formatGzipBytes",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "fmt": {}
+      }
+    },
+    {
+      "tool": "GzipCodec__getFormat",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {}
+    },
+    {
+      "tool": "GzipCodec__gzipCompress",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GzipCodec__gzipDecompress",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GzipCodec__hexToBytes",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "GzipCodec__isGzip",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GzipCodec__parseGzipBytes",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world",
+        "fmt": {}
+      }
+    },
+    {
+      "tool": "GzipCodec__setFormat",
+      "app": "GzipCodec",
+      "category": "编码",
+      "arguments": {
+        "f": {}
+      }
+    }
+  ]
+}

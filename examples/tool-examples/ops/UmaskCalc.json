@@ -1,0 +1,62 @@
+{
+  "app": "UmaskCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "UmaskCalc__chmodCommands",
+      "app": "UmaskCalc",
+      "category": "运维",
+      "description": "生成两条 chmod 命令 (数字 / 符号)",
+      "arguments": {
+        "mode": 1
+      }
+    },
+    {
+      "tool": "UmaskCalc__octalOf",
+      "app": "UmaskCalc",
+      "category": "运维",
+      "description": "八进制权限串 (含特殊位: 如 4755 / 644)",
+      "arguments": {
+        "mode": 1
+      }
+    },
+    {
+      "tool": "UmaskCalc__parseUmask",
+      "app": "UmaskCalc",
+      "category": "运维",
+      "description": "解析 umask 文本 (如 022 / 27 / 0777), 非法返回 null",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "UmaskCalc__symbolicOf",
+      "app": "UmaskCalc",
+      "category": "运维",
+      "description": "rwx 符号权限 (9 位, 含 setuid/setgid/sticky 的 s/S/t/T)",
+      "arguments": {
+        "mode": 1
+      }
+    },
+    {
+      "tool": "UmaskCalc__symbolicSpec",
+      "app": "UmaskCalc",
+      "category": "运维",
+      "description": "chmod 符号写法 (如 u=rw,g=r,o=r, 特殊位加 u+s / g+s / +t)",
+      "arguments": {
+        "mode": 1
+      }
+    },
+    {
+      "tool": "UmaskCalc__umaskPerms",
+      "app": "UmaskCalc",
+      "category": "运维",
+      "description": "umask -> 新建文件 (666 − umask) 与新建目录 (777 − umask) 默认权限",
+      "arguments": {
+        "umask": 1
+      }
+    }
+  ]
+}

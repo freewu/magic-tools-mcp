@@ -1,0 +1,282 @@
+{
+  "app": "Tetris",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 34,
+  "examples": [
+    {
+      "tool": "Tetris__boardCols",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Tetris__boardRows",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Tetris__clearBestScores",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Tetris__clearLines",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Tetris__cloneBoard",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Tetris__collides",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__createBoard",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Tetris__dropDistance",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__dropScore",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "distance": 1
+      }
+    },
+    {
+      "tool": "Tetris__getBestScore",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Tetris__ghostPiece",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__gravityMs",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "level": 1
+      }
+    },
+    {
+      "tool": "Tetris__hardDropPiece",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__initialQueue",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Tetris__isSameOptions",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "Tetris__isTopOut",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__isTypingTarget",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "Tetris__keyToAction",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "Tetris__levelOf",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "startLevel": 1,
+        "lines": 1
+      }
+    },
+    {
+      "tool": "Tetris__lockPiece",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__makeBag",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Tetris__movePiece",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {},
+        "dc": 1
+      }
+    },
+    {
+      "tool": "Tetris__nextFromQueue",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "queue": []
+      }
+    },
+    {
+      "tool": "Tetris__normalizeLevel",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Tetris__normalizeOptions",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Tetris__patchDefaultOptions",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "Tetris__pieceCells",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__refillQueue",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "queue": []
+      }
+    },
+    {
+      "tool": "Tetris__rotatePiece",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {},
+        "dir": {}
+      }
+    },
+    {
+      "tool": "Tetris__scoreForClear",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "cleared": 1,
+        "level": 1
+      }
+    },
+    {
+      "tool": "Tetris__setBestScore",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "score": "test"
+      }
+    },
+    {
+      "tool": "Tetris__shapeOf",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "type": {}
+      }
+    },
+    {
+      "tool": "Tetris__softDropPiece",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "piece": {}
+      }
+    },
+    {
+      "tool": "Tetris__spawnPiece",
+      "app": "Tetris",
+      "category": "游戏",
+      "arguments": {
+        "type": {}
+      }
+    }
+  ]
+}

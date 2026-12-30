@@ -1,0 +1,75 @@
+{
+  "app": "SudoersGenerator",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "SudoersGenerator__aliasPrefix",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "description": "生成 Alias 前缀, 例如 app-ops -> APP_OPS",
+      "arguments": {
+        "policyName": "test"
+      }
+    },
+    {
+      "tool": "SudoersGenerator__buildSudoers",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "description": "生成 sudoers 配置片段",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "SudoersGenerator__buildSudoersCommands",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "description": "生成校验与部署命令",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "SudoersGenerator__checkSudoRisks",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "SudoersGenerator__overallSudoRisk",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "arguments": {
+        "risks": []
+      }
+    },
+    {
+      "tool": "SudoersGenerator__parseCommands",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "arguments": {
+        "commands": "test"
+      }
+    },
+    {
+      "tool": "SudoersGenerator__parseHosts",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "arguments": {
+        "hosts": "example.com"
+      }
+    },
+    {
+      "tool": "SudoersGenerator__validateSudoers",
+      "app": "SudoersGenerator",
+      "category": "运维",
+      "arguments": {
+        "inp": {}
+      }
+    }
+  ]
+}

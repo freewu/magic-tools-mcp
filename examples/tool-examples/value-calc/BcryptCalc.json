@@ -1,0 +1,41 @@
+{
+  "app": "BcryptCalc",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "BcryptCalc__bcryptCostOf",
+      "app": "BcryptCalc",
+      "category": "计算",
+      "arguments": {
+        "hash": "test"
+      }
+    },
+    {
+      "tool": "BcryptCalc__genBcrypt",
+      "app": "BcryptCalc",
+      "category": "计算",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "BcryptCalc__isValidBcryptHash",
+      "app": "BcryptCalc",
+      "category": "计算",
+      "arguments": {
+        "hash": "test"
+      }
+    },
+    {
+      "tool": "BcryptCalc__verifyBcrypt",
+      "app": "BcryptCalc",
+      "category": "计算",
+      "arguments": {
+        "text": "hello world",
+        "hash": "test"
+      }
+    }
+  ]
+}

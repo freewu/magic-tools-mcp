@@ -1,0 +1,24 @@
+{
+  "app": "Unicode",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "Unicode__ascii2Unicode",
+      "app": "Unicode",
+      "category": "编码",
+      "arguments": {
+        "value": "hello world"
+      }
+    },
+    {
+      "tool": "Unicode__unicode2Ascii",
+      "app": "Unicode",
+      "category": "编码",
+      "arguments": {
+        "value": "hello world"
+      }
+    }
+  ]
+}

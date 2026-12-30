@@ -1,0 +1,31 @@
+{
+  "app": "IcoGenerator",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "IcoGenerator__dataUrlToBytes",
+      "app": "IcoGenerator",
+      "category": "图片",
+      "arguments": {
+        "dataUrl": "https://example.com/path?q=1"
+      }
+    },
+    {
+      "tool": "IcoGenerator__pngToIco",
+      "app": "IcoGenerator",
+      "category": "图片",
+      "arguments": {
+        "png": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "size": 16
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "app": "DistanceConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "DistanceConvert__fromMeter",
+      "app": "DistanceConvert",
+      "category": "转换",
+      "arguments": {
+        "meter": {},
+        "type": "test"
+      }
+    },
+    {
+      "tool": "DistanceConvert__getTypeList",
+      "app": "DistanceConvert",
+      "category": "转换",
+      "arguments": {
+        "ut": "test"
+      }
+    },
+    {
+      "tool": "DistanceConvert__getTypePlaceholder",
+      "app": "DistanceConvert",
+      "category": "转换",
+      "arguments": {
+        "type": "test"
+      }
+    },
+    {
+      "tool": "DistanceConvert__toMeter",
+      "app": "DistanceConvert",
+      "category": "转换",
+      "arguments": {
+        "value": {},
+        "type": "test"
+      }
+    }
+  ]
+}

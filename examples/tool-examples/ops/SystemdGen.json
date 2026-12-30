@@ -1,0 +1,53 @@
+{
+  "app": "SystemdGen",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "SystemdGen__buildInstallCommands",
+      "app": "SystemdGen",
+      "category": "运维",
+      "description": "生成安装 / 排障命令 (含写入 heredoc)",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "SystemdGen__buildUnitFile",
+      "app": "SystemdGen",
+      "category": "运维",
+      "description": "生成 .service unit 文件内容",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "SystemdGen__serviceShortName",
+      "app": "SystemdGen",
+      "category": "运维",
+      "description": "去 `.service` 后缀的短名, 用于 systemctl 参数",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "SystemdGen__unitName",
+      "app": "SystemdGen",
+      "category": "运维",
+      "description": "规范化服务名 (补 .service 后缀, 非法字符替换为 -)",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "SystemdGen__validateSystemd",
+      "app": "SystemdGen",
+      "category": "运维",
+      "description": "校验表单, 返回错误列表 (zh 文案)",
+      "arguments": {
+        "cfg": {}
+      }
+    }
+  ]
+}

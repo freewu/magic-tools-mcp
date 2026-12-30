@@ -1,0 +1,80 @@
+{
+  "app": "TEACrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "TEACrypto__genPassphraseLimitLength",
+      "app": "TEACrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "TEACrypto__teaDecrypt",
+      "app": "TEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "cycles": 1
+      }
+    },
+    {
+      "tool": "TEACrypto__teaDecryptText",
+      "app": "TEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": "hello world",
+        "key": "secret-key",
+        "cycles": 1
+      }
+    },
+    {
+      "tool": "TEACrypto__teaEncrypt",
+      "app": "TEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "cycles": 1
+      }
+    },
+    {
+      "tool": "TEACrypto__teaEncryptText",
+      "app": "TEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": "hello world",
+        "key": "secret-key",
+        "cycles": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "app": "BitrateCalc",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "BitrateCalc__calcBitrate",
+      "app": "BitrateCalc",
+      "category": "其他",
+      "description": "按目标体积反推可用视频码率",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "BitrateCalc__calcSize",
+      "app": "BitrateCalc",
+      "category": "其他",
+      "description": "按码率估算文件体积",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "BitrateCalc__formatCapacity",
+      "app": "BitrateCalc",
+      "category": "其他",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "BitrateCalc__formatMbps",
+      "app": "BitrateCalc",
+      "category": "其他",
+      "arguments": {
+        "mbps": 1
+      }
+    }
+  ]
+}

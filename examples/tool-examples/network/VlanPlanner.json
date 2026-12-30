@@ -1,0 +1,38 @@
+{
+  "app": "VlanPlanner",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "VlanPlanner__buildVlanConfig",
+      "app": "VlanPlanner",
+      "category": "网络",
+      "description": "生成设备配置骨架 (Cisco / 华为)",
+      "arguments": {
+        "rows": [],
+        "vendor": "cisco"
+      }
+    },
+    {
+      "tool": "VlanPlanner__planToCsv",
+      "app": "VlanPlanner",
+      "category": "网络",
+      "description": "规划表 CSV",
+      "arguments": {
+        "rows": []
+      }
+    },
+    {
+      "tool": "VlanPlanner__planVlans",
+      "app": "VlanPlanner",
+      "category": "网络",
+      "description": "规划 VLAN 网段: count 个 VLAN, startVlan 起始 ID, targetPrefix 可选",
+      "arguments": {
+        "baseCidr": "192.168.1.0/24",
+        "startVlan": 1,
+        "count": 5
+      }
+    }
+  ]
+}

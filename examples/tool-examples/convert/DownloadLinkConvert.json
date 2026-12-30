@@ -1,0 +1,25 @@
+{
+  "app": "DownloadLinkConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "DownloadLinkConvert__batchConvert",
+      "app": "DownloadLinkConvert",
+      "category": "转换",
+      "arguments": {
+        "input": "hello world",
+        "format": {}
+      }
+    },
+    {
+      "tool": "DownloadLinkConvert__convertDownloadLink",
+      "app": "DownloadLinkConvert",
+      "category": "转换",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

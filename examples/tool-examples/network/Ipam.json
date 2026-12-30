@@ -1,0 +1,28 @@
+{
+  "app": "Ipam",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "Ipam__parseAllocationLine",
+      "app": "Ipam",
+      "category": "网络",
+      "description": "解析单行 \"名称 CIDR\" 或 \"CIDR\"",
+      "arguments": {
+        "line": "test"
+      }
+    },
+    {
+      "tool": "Ipam__planIpam",
+      "app": "Ipam",
+      "category": "网络",
+      "description": "计算 IPAM 分配情况、空闲范围与下一个可用子网",
+      "arguments": {
+        "baseCidr": "192.168.1.0/24",
+        "allocText": "test",
+        "nextPrefix": 24
+      }
+    }
+  ]
+}

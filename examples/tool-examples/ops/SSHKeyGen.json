@@ -1,0 +1,66 @@
+{
+  "app": "SSHKeyGen",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "SSHKeyGen__buildOpenSshPrivateKey",
+      "app": "SSHKeyGen",
+      "category": "运维",
+      "description": "组装 OpenSSH 私钥容器 (cipher none)",
+      "arguments": {
+        "pubBlob": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "keyType": "secret-key",
+        "privateFields": [],
+        "comment": "test"
+      }
+    },
+    {
+      "tool": "SSHKeyGen__fingerprintOfBlob",
+      "app": "SSHKeyGen",
+      "category": "运维",
+      "description": "公钥 blob 的 SHA256 指纹 (SHA256:base64NoPad)",
+      "arguments": {
+        "pubBlob": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SSHKeyGen__generateSshKey",
+      "app": "SSHKeyGen",
+      "category": "运维",
+      "description": "生成密钥对",
+      "arguments": {
+        "options": {}
+      }
+    },
+    {
+      "tool": "SSHKeyGen__sshCryptoAvailable",
+      "app": "SSHKeyGen",
+      "category": "运维",
+      "description": "当前环境是否支持 WebCrypto",
+      "arguments": {}
+    },
+    {
+      "tool": "SSHKeyGen__sshKeyFileName",
+      "app": "SSHKeyGen",
+      "category": "运维",
+      "description": "密钥文件建议名",
+      "arguments": {
+        "kind": {}
+      }
+    }
+  ]
+}

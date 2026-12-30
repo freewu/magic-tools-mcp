@@ -1,0 +1,148 @@
+{
+  "app": "MockData",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 15,
+  "examples": [
+    {
+      "tool": "MockData__clampCount",
+      "app": "MockData",
+      "category": "生成",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "MockData__genValue",
+      "app": "MockData",
+      "category": "生成",
+      "description": "生成一个值 (按 Mock.js 规则)",
+      "arguments": {
+        "tpl": "test",
+        "key": "secret-key",
+        "path": "example.txt",
+        "ctx": {}
+      }
+    },
+    {
+      "tool": "MockData__generateOutput",
+      "app": "MockData",
+      "category": "生成",
+      "description": "模板文本 -> 目标格式文本",
+      "arguments": {
+        "text": "hello world",
+        "input": {}
+      }
+    },
+    {
+      "tool": "MockData__generateRows",
+      "app": "MockData",
+      "category": "生成",
+      "description": "按模板生成 count 条记录 (自增规则跨记录连续)",
+      "arguments": {
+        "tpl": {},
+        "count": 5
+      }
+    },
+    {
+      "tool": "MockData__isMockFormat",
+      "app": "MockData",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "MockData__normalizeTable",
+      "app": "MockData",
+      "category": "生成",
+      "description": "表名规整: 只保留字母/数字/下划线/$, 数字开头补下划线, 空值回退默认表名",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "MockData__parseKey",
+      "app": "MockData",
+      "category": "生成",
+      "description": "解析 '字段名|规则'; 规则支持 count / min-max / min-max.dmin-dmax / +step",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "MockData__parseTemplate",
+      "app": "MockData",
+      "category": "生成",
+      "description": "解析模板 (JSON5): 根节点必须是对象 (表示一条记录) 便捷写法: 根节点只有一个带数量规则的数组字段时, 自动改用其元素模板 (兼容 Mock.js 的 list 写法)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "MockData__resolvePlaceholders",
+      "app": "MockData",
+      "category": "生成",
+      "description": "解析字符串中的 @占位符 - 整串就是一个占位符时返回原生值 (数字/布尔/数组), 否则按字符串拼接 - '\\@' 转义为字面量 '@'; 未知占位符原样保留",
+      "arguments": {
+        "text": "hello world",
+        "ctx": {}
+      }
+    },
+    {
+      "tool": "MockData__splitArgs",
+      "app": "MockData",
+      "category": "生成",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "MockData__sqlTypeOf",
+      "app": "MockData",
+      "category": "生成",
+      "description": "由值推断列类型 (建表语句用)",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "MockData__sqlValue",
+      "app": "MockData",
+      "category": "生成",
+      "description": "SQL 值字面量",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "MockData__toCsv",
+      "app": "MockData",
+      "category": "生成",
+      "description": "CSV (嵌套对象/数组按 JSON 字符串写入单元格)",
+      "arguments": {
+        "rows": []
+      }
+    },
+    {
+      "tool": "MockData__toJsonl",
+      "app": "MockData",
+      "category": "生成",
+      "description": "JSONL (JSON Lines / NDJSON): 每行一条记录的紧凑 JSON, 便于流式读取与大数据导入",
+      "arguments": {
+        "rows": []
+      }
+    },
+    {
+      "tool": "MockData__toSql",
+      "app": "MockData",
+      "category": "生成",
+      "description": "SQL: 可选 CREATE TABLE + 每行一条 INSERT",
+      "arguments": {
+        "rows": [],
+        "table": "test",
+        "createTable": true
+      }
+    }
+  ]
+}

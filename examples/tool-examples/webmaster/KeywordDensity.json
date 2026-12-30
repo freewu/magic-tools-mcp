@@ -1,0 +1,76 @@
+{
+  "app": "KeywordDensity",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "KeywordDensity__analyzeText",
+      "app": "KeywordDensity",
+      "category": "站长",
+      "description": "文本基础统计",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "KeywordDensity__buildTermTable",
+      "app": "KeywordDensity",
+      "category": "站长",
+      "description": "英文词频表 (可选忽略停用词 / 最短长度)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "KeywordDensity__countEffectiveChars",
+      "app": "KeywordDensity",
+      "category": "站长",
+      "description": "去除空白与标点后的有效字符数 (中英文字符均计 1)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "KeywordDensity__countOccurrences",
+      "app": "KeywordDensity",
+      "category": "站长",
+      "description": "统计关键词在文本中出现次数",
+      "arguments": {
+        "text": "hello world",
+        "keyword": "secret-key"
+      }
+    },
+    {
+      "tool": "KeywordDensity__keywordDensity",
+      "app": "KeywordDensity",
+      "category": "站长",
+      "description": "单关键词密度报告",
+      "arguments": {
+        "text": "hello world",
+        "keyword": "secret-key"
+      }
+    },
+    {
+      "tool": "KeywordDensity__keywordsReport",
+      "app": "KeywordDensity",
+      "category": "站长",
+      "description": "多关键词批量报告",
+      "arguments": {
+        "text": "hello world",
+        "keywords": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "KeywordDensity__levelLabel",
+      "app": "KeywordDensity",
+      "category": "站长",
+      "arguments": {
+        "l": {}
+      }
+    }
+  ]
+}

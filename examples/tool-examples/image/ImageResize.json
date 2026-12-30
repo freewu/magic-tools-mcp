@@ -1,0 +1,256 @@
+{
+  "app": "ImageResize",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 29,
+  "examples": [
+    {
+      "tool": "ImageResize__baseName",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "ImageResize__clampPixel",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__computeSize",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "orig": {},
+        "opts": {
+          "mode": {},
+          "percent": 1,
+          "width": 120,
+          "height": 80,
+          "noUpscale": true
+        }
+      }
+    },
+    {
+      "tool": "ImageResize__dataUrlToBytes",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "dataUrl": "https://example.com/path?q=1"
+      }
+    },
+    {
+      "tool": "ImageResize__extOf",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageResize__fitWithin",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "size": {},
+        "maxW": 1,
+        "maxH": 1
+      }
+    },
+    {
+      "tool": "ImageResize__formatBytes",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "ImageResize__formatScale",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "orig": {},
+        "size": {}
+      }
+    },
+    {
+      "tool": "ImageResize__getLockRatio",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {}
+    },
+    {
+      "tool": "ImageResize__isLossy",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageResize__isOutputFormat",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__isQuarterTurn",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "deg": 1
+      }
+    },
+    {
+      "tool": "ImageResize__isRotation",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__isSizeMode",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__mimeOf",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageResize__normalizeFormat",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__normalizeMode",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__normalizePercent",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__normalizeQuality",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__normalizeRotation",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageResize__outputFileName",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "base": "test",
+        "size": {},
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageResize__rotatedSize",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "size": {},
+        "deg": 1
+      }
+    },
+    {
+      "tool": "ImageResize__scaleFactor",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "orig": {},
+        "size": {}
+      }
+    },
+    {
+      "tool": "ImageResize__scaleSteps",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "origW": 1,
+        "origH": 1,
+        "targetW": 1,
+        "targetH": 1
+      }
+    },
+    {
+      "tool": "ImageResize__setLockRatio",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "v": true
+      }
+    },
+    {
+      "tool": "ImageResize__sizeFromHeight",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "height": 80,
+        "orig": {}
+      }
+    },
+    {
+      "tool": "ImageResize__sizeFromPercent",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "orig": {},
+        "percent": 1
+      }
+    },
+    {
+      "tool": "ImageResize__sizeFromWidth",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {
+        "width": 120,
+        "orig": {}
+      }
+    },
+    {
+      "tool": "ImageResize__supportsWebp",
+      "app": "ImageResize",
+      "category": "图片",
+      "arguments": {}
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "app": "Sudoku",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 38,
+  "examples": [
+    {
+      "tool": "Sudoku__canPlace",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "(r, c) 放 v 是否合法: 同行 / 同列 / 同宫都不重复 (规格由 grid 尺寸推导)",
+      "arguments": {
+        "grid": {},
+        "r": 1,
+        "c": 1,
+        "v": 1
+      }
+    },
+    {
+      "tool": "Sudoku__clearBestTimes",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "清空全部最佳用时",
+      "arguments": {}
+    },
+    {
+      "tool": "Sudoku__clearCellNotes",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "清除本格候选数 (题面格 / 已有数字或本无候选则忽略)",
+      "arguments": {
+        "state": {},
+        "r": 1,
+        "c": 1
+      }
+    },
+    {
+      "tool": "Sudoku__clearState",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "清除对局存档",
+      "arguments": {}
+    },
+    {
+      "tool": "Sudoku__cloneGrid",
+      "app": "Sudoku",
+      "category": "游戏",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "Sudoku__conflictSet",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "所有冲突格的下标集合 (同行 / 同列 / 同宫出现重复数字的格子)",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "Sudoku__countSolutions",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "解的个数 (最多数到 limit 个即返回, 用于唯一解判定)",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "Sudoku__countValue",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "当前已放置的数字个数 (用于按键剩余计数)",
+      "arguments": {
+        "grid": {},
+        "v": 1
+      }
+    },
+    {
+      "tool": "Sudoku__createRng",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "mulberry32 伪随机数生成器: 同一种子 -> 同一套题目, 便于复现与测试",
+      "arguments": {
+        "seed": 1
+      }
+    },
+    {
+      "tool": "Sudoku__createState",
+      "app": "Sudoku",
+      "category": "游戏",
+      "arguments": {
+        "puzzle": {}
+      }
+    },
+    {
+      "tool": "Sudoku__digHoles",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "挖空: 从完整解出发逐格尝试挖去 (优先中心对称成对挖, 版面更美观), 每次挖空后校验仍是唯一解才保留; 提示数降到 target 即停止。",
+      "arguments": {
+        "solution": {},
+        "target": 1,
+        "rng": {}
+      }
+    },
+    {
+      "tool": "Sudoku__emptyCount",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "空格数量",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Sudoku__emptyGrid",
+      "app": "Sudoku",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Sudoku__emptyNotes",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "空候选数表 (每格一个位掩码)",
+      "arguments": {}
+    },
+    {
+      "tool": "Sudoku__eraseCell",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "清除本格填入的数字 (题面格 / 已空忽略); 候选数保留",
+      "arguments": {
+        "state": {},
+        "r": 1,
+        "c": 1
+      }
+    },
+    {
+      "tool": "Sudoku__fillCell",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "填入数字: 题面格忽略; 填入时清本格候选数并移除关联格中同一数字的候选",
+      "arguments": {
+        "state": {},
+        "r": 1,
+        "c": 1,
+        "v": 1
+      }
+    },
+    {
+      "tool": "Sudoku__formatBest",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "最佳用时显示: 无记录显示 --:--",
+      "arguments": {
+        "seconds": {}
+      }
+    },
+    {
+      "tool": "Sudoku__formatTime",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "秒数格式化: mm:ss (超过 1 小时显示 h:mm:ss)",
+      "arguments": {
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Sudoku__generatePuzzle",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "生成一道指定棋盘规格与难度的唯一解数独题",
+      "arguments": {
+        "difficulty": {}
+      }
+    },
+    {
+      "tool": "Sudoku__generateSolution",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "随机回溯生成一个完整解",
+      "arguments": {
+        "size": {},
+        "rng": {}
+      }
+    },
+    {
+      "tool": "Sudoku__getBestTime",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "读取指定棋盘规格与难度的最佳用时 (秒); 未记录返回 null",
+      "arguments": {
+        "difficulty": {}
+      }
+    },
+    {
+      "tool": "Sudoku__hintCell",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "提示: 从空格中随机挑一个, 填入正确解的数字。 若没有空格 (或已解开) 则返回 cell = null。",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Sudoku__isGiven",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "是否为题目给定的提示格 (不可修改)",
+      "arguments": {
+        "state": {},
+        "r": 1,
+        "c": 1
+      }
+    },
+    {
+      "tool": "Sudoku__isGridSize",
+      "app": "Sudoku",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Sudoku__isSolvedGrid",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "棋盘是否完成: 全部填满且各行 / 列 / 宫无冲突",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "Sudoku__isValidSolution",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "完整解校验: 每行 / 每列 / 每宫都是 1..size 的一个排列",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "Sudoku__loadState",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "读取对局存档",
+      "arguments": {}
+    },
+    {
+      "tool": "Sudoku__normalizeBest",
+      "app": "Sudoku",
+      "category": "游戏",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "Sudoku__normalizeOptions",
+      "app": "Sudoku",
+      "category": "游戏",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "Sudoku__normalizeState",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "从任意值恢复合法对局状态 (非法返回 null; 旧存档缺少 size 时按棋盘尺寸推断)",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "Sudoku__noteValues",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "候选数掩码 -> 数字数组 (升序)",
+      "arguments": {
+        "mask": 1
+      }
+    },
+    {
+      "tool": "Sudoku__patchDefaultOptions",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "读取 / 写入设置: 返回合并后的最新设置",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "Sudoku__peerIndices",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "同一行 / 同一列 / 同一宫的其它格子下标 (不含自身)",
+      "arguments": {
+        "r": 1,
+        "c": 1
+      }
+    },
+    {
+      "tool": "Sudoku__randomSeed",
+      "app": "Sudoku",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Sudoku__saveState",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "保存对局存档",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "Sudoku__setBestTime",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "写入最佳用时 (仅当更快或尚无记录时更新); 返回是否刷新纪录",
+      "arguments": {
+        "difficulty": {},
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Sudoku__shuffledValues",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "1..size 的洗牌数组",
+      "arguments": {
+        "size": {},
+        "rng": {}
+      }
+    },
+    {
+      "tool": "Sudoku__toggleNote",
+      "app": "Sudoku",
+      "category": "游戏",
+      "description": "切换本格候选数 (仅空白且非题面格)",
+      "arguments": {
+        "state": {},
+        "r": 1,
+        "c": 1,
+        "v": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "app": "ScreenRecorder",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 20,
+  "examples": [
+    {
+      "tool": "ScreenRecorder__clampBitrate",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__clampFps",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__detectSupport",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "ScreenRecorder__estimateBytesPerMinute",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "bitrate": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__extensionOf",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "mime": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__formatBytes",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "bytes": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__formatDuration",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "ms": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__isSameOptions",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "ScreenRecorder__isToggleKey",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "ScreenRecorder__isTypingTarget",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "ScreenRecorder__needsMic",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "audio": {}
+      }
+    },
+    {
+      "tool": "ScreenRecorder__normalizeAudio",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__normalizeOptions",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "ScreenRecorder__normalizePrefix",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__normalizeSize",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__patchDefaultOptions",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "ScreenRecorder__pickMimeType",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "isSupported": {}
+      }
+    },
+    {
+      "tool": "ScreenRecorder__recordFileName",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "prefix": "test",
+        "ext": "test"
+      }
+    },
+    {
+      "tool": "ScreenRecorder__trackInfoOf",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "stream": {}
+      }
+    },
+    {
+      "tool": "ScreenRecorder__videoConstraintsOf",
+      "app": "ScreenRecorder",
+      "category": "其他",
+      "arguments": {
+        "options": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "app": "CaesarCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "CaesarCrypto__caesarDecrypt",
+      "app": "CaesarCrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world",
+        "shift": 1
+      }
+    },
+    {
+      "tool": "CaesarCrypto__caesarEncrypt",
+      "app": "CaesarCrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world",
+        "shift": 1
+      }
+    },
+    {
+      "tool": "CaesarCrypto__hasLetters",
+      "app": "CaesarCrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

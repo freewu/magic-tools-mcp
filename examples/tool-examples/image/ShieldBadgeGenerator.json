@@ -1,0 +1,65 @@
+{
+  "app": "ShieldBadgeGenerator",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "ShieldBadgeGenerator__badgeFileName",
+      "app": "ShieldBadgeGenerator",
+      "category": "图片",
+      "arguments": {
+        "label": "test",
+        "value": "hello world"
+      }
+    },
+    {
+      "tool": "ShieldBadgeGenerator__buildBadgeSvg",
+      "app": "ShieldBadgeGenerator",
+      "category": "图片",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "ShieldBadgeGenerator__countSvgLines",
+      "app": "ShieldBadgeGenerator",
+      "category": "图片",
+      "arguments": {
+        "svg": "test"
+      }
+    },
+    {
+      "tool": "ShieldBadgeGenerator__escapeXml",
+      "app": "ShieldBadgeGenerator",
+      "category": "图片",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "ShieldBadgeGenerator__formatBadgeSvg",
+      "app": "ShieldBadgeGenerator",
+      "category": "图片",
+      "arguments": {
+        "svg": "test"
+      }
+    },
+    {
+      "tool": "ShieldBadgeGenerator__parseSvgSize",
+      "app": "ShieldBadgeGenerator",
+      "category": "图片",
+      "arguments": {
+        "svg": "test"
+      }
+    },
+    {
+      "tool": "ShieldBadgeGenerator__svgToDataUrl",
+      "app": "ShieldBadgeGenerator",
+      "category": "图片",
+      "arguments": {
+        "svg": "test"
+      }
+    }
+  ]
+}

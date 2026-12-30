@@ -1,0 +1,80 @@
+{
+  "app": "XTEACrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "XTEACrypto__genPassphraseLimitLength",
+      "app": "XTEACrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "XTEACrypto__xteaDecrypt",
+      "app": "XTEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "rounds": 1
+      }
+    },
+    {
+      "tool": "XTEACrypto__xteaDecryptText",
+      "app": "XTEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": "hello world",
+        "key": "secret-key",
+        "rounds": 1
+      }
+    },
+    {
+      "tool": "XTEACrypto__xteaEncrypt",
+      "app": "XTEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "rounds": 1
+      }
+    },
+    {
+      "tool": "XTEACrypto__xteaEncryptText",
+      "app": "XTEACrypto",
+      "category": "加密",
+      "arguments": {
+        "data": "hello world",
+        "key": "secret-key",
+        "rounds": 1
+      }
+    }
+  ]
+}

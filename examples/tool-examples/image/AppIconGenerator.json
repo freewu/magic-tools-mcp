@@ -1,0 +1,30 @@
+{
+  "app": "AppIconGenerator",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "AppIconGenerator__crc32",
+      "app": "AppIconGenerator",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "AppIconGenerator__zipStore",
+      "app": "AppIconGenerator",
+      "category": "图片",
+      "arguments": {
+        "entries": []
+      }
+    }
+  ]
+}

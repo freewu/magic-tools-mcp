@@ -1,0 +1,161 @@
+{
+  "app": "JsFormatter",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 17,
+  "examples": [
+    {
+      "tool": "JsFormatter__asiHazard",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "arguments": {
+        "prev": {},
+        "cur": {}
+      }
+    },
+    {
+      "tool": "JsFormatter__beautifyJs",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "JsFormatter__decodeEscapes",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "还原字符串中的 \\xNN / \\uNNNN / \\u{...} 转义 (escapeJsStrings 的逆操作)",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "JsFormatter__escapeJsStrings",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "字符串转义加密 mode = 'escape': 每个字符都转成 \\xNN / \\uNNNN mode = 'unicode': 仅转义非 ASCII 字符 只处理单/双引号字符串 (模板字符串与注释保持原样, 避免改变语义)",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "JsFormatter__exprEnd",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "arguments": {
+        "t": {}
+      }
+    },
+    {
+      "tool": "JsFormatter__extractCallArgs",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "取得 openIdx 处 '(' 起、括号配平的实参原文列表",
+      "arguments": {
+        "text": "hello world",
+        "openIdx": 1
+      }
+    },
+    {
+      "tool": "JsFormatter__jsSignature",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "token 指纹: 用于校验「美化 / 压缩」前后代码的词法序列完全一致 (即只改了空白与注释, 没有增删改任何 token)",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "JsFormatter__matchBracket",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "从 openIdx 处的 '{' / '(' / '[' 起, 找到配对的闭合位置 (跳过字符串/模板/注释), 失败返回 -1",
+      "arguments": {
+        "text": "hello world",
+        "openIdx": 1
+      }
+    },
+    {
+      "tool": "JsFormatter__minifyJs",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "JsFormatter__needsSpace",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "两个 token 相邻拼接时是否需要插入空格",
+      "arguments": {
+        "out": "test",
+        "token": {}
+      }
+    },
+    {
+      "tool": "JsFormatter__packJs",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "词表打包混淆: 把源码里所有「单词」(标识符/数字/字符串内的词) 换成数字编号, 词表以 | 分隔放在末尾。输出可直接运行: eval(function(m,d){...}('payload','dict'))",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "JsFormatter__parseStringLiteral",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "解析一段 JS 字符串字面量 (支持 \\xNN \\uNNNN \\u{...} \\\\ \\' 等), 失败返回 null",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "JsFormatter__quoteJsString",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "把字符串内容转成 JS 字符串字面量 (最小转义)",
+      "arguments": {
+        "value": "hello world"
+      }
+    },
+    {
+      "tool": "JsFormatter__significant",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "有效 token (去掉注释)",
+      "arguments": {
+        "tokens": []
+      }
+    },
+    {
+      "tool": "JsFormatter__significantAt",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "arguments": {
+        "toks": [],
+        "from": 1,
+        "step": 1
+      }
+    },
+    {
+      "tool": "JsFormatter__tokenizeJs",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "JsFormatter__unpackJs",
+      "app": "JsFormatter",
+      "category": "格式化",
+      "description": "自动识别并还原混淆代码 支持: 本工具词表打包 / 经典 eval packer / eval 字符串包裹 / 字符串转义 逐层还原, kinds 记录实际命中的每一层; 无法识别时原样返回, kinds 为空",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

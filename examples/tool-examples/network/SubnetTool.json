@@ -1,0 +1,27 @@
+{
+  "app": "SubnetTool",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "SubnetTool__splitSubnet",
+      "app": "SubnetTool",
+      "category": "网络",
+      "description": "把 cidr 按 newPrefix 划分; 失败返回 { error }",
+      "arguments": {
+        "cidr": "192.168.1.0/24",
+        "newPrefix": 24
+      }
+    },
+    {
+      "tool": "SubnetTool__splitToCsv",
+      "app": "SubnetTool",
+      "category": "网络",
+      "description": "划分为可读 CSV",
+      "arguments": {
+        "r": {}
+      }
+    }
+  ]
+}

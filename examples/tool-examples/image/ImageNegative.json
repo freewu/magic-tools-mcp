@@ -1,0 +1,46 @@
+{
+  "app": "ImageNegative",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "ImageNegative__clampByte",
+      "app": "ImageNegative",
+      "category": "图片",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "ImageNegative__invertChannel",
+      "app": "ImageNegative",
+      "category": "图片",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "ImageNegative__invertPixels",
+      "app": "ImageNegative",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageNegative__normalizeStrength",
+      "app": "ImageNegative",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    }
+  ]
+}

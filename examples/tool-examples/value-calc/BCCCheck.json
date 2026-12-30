@@ -1,0 +1,80 @@
+{
+  "app": "BCCCheck",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 10,
+  "examples": [
+    {
+      "tool": "BCCCheck__bccHex",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "BCCCheck__bccXor",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "BCCCheck__byteToBin",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "BCCCheck__byteToDec",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "BCCCheck__byteToHex",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "BCCCheck__byteToOct",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "BCCCheck__parseExpected",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "BCCCheck__parseHexBytes",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "BCCCheck__parseInput",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "BCCCheck__strToUtf8Bytes",
+      "app": "BCCCheck",
+      "category": "计算",
+      "arguments": {}
+    }
+  ]
+}

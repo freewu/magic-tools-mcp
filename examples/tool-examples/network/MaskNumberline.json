@@ -1,0 +1,27 @@
+{
+  "app": "MaskNumberline",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "MaskNumberline__calcNumberline",
+      "app": "MaskNumberline",
+      "category": "网络",
+      "description": "计算数轴信息: 父网段 (/prefix-1) 被当前掩码切成 2 个子网",
+      "arguments": {
+        "ipText": "test",
+        "prefix": 24
+      }
+    },
+    {
+      "tool": "MaskNumberline__maskBitStrip",
+      "app": "MaskNumberline",
+      "category": "网络",
+      "description": "前缀下每一位的掩码示意 (1=网络位, 0=主机位)",
+      "arguments": {
+        "prefix": 24
+      }
+    }
+  ]
+}

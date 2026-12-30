@@ -1,0 +1,234 @@
+{
+  "app": "SudokuGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 24,
+  "examples": [
+    {
+      "tool": "SudokuGenerator__buildGridHtml",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "单个宫格 HTML: 题面数字黑色, 答案 (原空格) 红色",
+      "arguments": {
+        "p": {},
+        "showAnswer": true
+      }
+    },
+    {
+      "tool": "SudokuGenerator__buildPageHtml",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "一页 HTML (一个 `.pg`)",
+      "arguments": {
+        "o": {},
+        "plan": {},
+        "total": 1
+      }
+    },
+    {
+      "tool": "SudokuGenerator__buildSheetHtml",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "完整 body 片段 (打印用)",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__buildSheetPages",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "全部打印页 (每项一页 HTML), 供打印与页面内预览共用",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__canPlace",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "(r, c) 放 v 是否合法: 同行 / 同列 / 同宫都不重复",
+      "arguments": {
+        "grid": {},
+        "size": {},
+        "r": 1,
+        "c": 1,
+        "v": 1
+      }
+    },
+    {
+      "tool": "SudokuGenerator__cellMm",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "单格边长 (mm)",
+      "arguments": {
+        "size": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__cloneGrid",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "arguments": {
+        "grid": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__countSolutions",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "解的个数 (最多数到 limit 个即返回, 用于唯一解判定)",
+      "arguments": {
+        "grid": {},
+        "size": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__createRng",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "mulberry32 伪随机数生成器: 同一种子 -> 同一套题目, 便于复现与测试",
+      "arguments": {
+        "seed": 1
+      }
+    },
+    {
+      "tool": "SudokuGenerator__digHoles",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "挖空: 从完整解出发逐格尝试挖去 (优先中心对称成对挖, 版面更美观), 每次挖空后校验仍是唯一解才保留; 提示数降到 target 即停止。",
+      "arguments": {
+        "solution": {},
+        "size": {},
+        "target": 1,
+        "rng": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__emptyGrid",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "arguments": {
+        "size": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__fill",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "模板变量填充: {n} / {k} 形式",
+      "arguments": {
+        "tpl": "test",
+        "vars": "42"
+      }
+    },
+    {
+      "tool": "SudokuGenerator__generatePuzzles",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "连续生成 count 道题 (同一 rng 序列, 并去重)",
+      "arguments": {
+        "size": {},
+        "difficulty": {},
+        "count": 5,
+        "seed": 1
+      }
+    },
+    {
+      "tool": "SudokuGenerator__generateSolution",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "随机回溯生成一个完整解",
+      "arguments": {
+        "size": {},
+        "rng": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__gridSideMm",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "单个宫格边长 (mm): 由页面可用宽高与每页行列数均分, 取整到 0.5mm",
+      "arguments": {
+        "size": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__isConsistent",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "解是否合法 (忽略空格, 只校验已填数字不冲突)",
+      "arguments": {
+        "grid": {},
+        "size": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__isValidSolution",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "完整解校验: 每行 / 每列 / 每宫都是 1..size 的一个排列",
+      "arguments": {
+        "grid": {},
+        "size": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__normalizeDifficulty",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SudokuGenerator__normalizeMode",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SudokuGenerator__normalizePages",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SudokuGenerator__normalizeSize",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SudokuGenerator__planPages",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "把题目切成打印页: 题目页在前, 答案页在后",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "SudokuGenerator__randomSeed",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "SudokuGenerator__shuffledValues",
+      "app": "SudokuGenerator",
+      "category": "生成",
+      "description": "1..size 的洗牌数组",
+      "arguments": {
+        "size": {},
+        "rng": {}
+      }
+    }
+  ]
+}

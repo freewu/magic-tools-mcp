@@ -1,0 +1,125 @@
+{
+  "app": "SubtitleShift",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "SubtitleShift__decodeSubtitleBytes",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "description": "解码字幕文件字节: BOM (UTF-8 / UTF-16) → UTF-8 → GBK → 兜底 UTF-8",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SubtitleShift__detectFormat",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "SubtitleShift__encodeSubtitleText",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "description": "输出统一为 UTF-8, 有 BOM 的输入保留 BOM",
+      "arguments": {
+        "text": "hello world",
+        "bom": true
+      }
+    },
+    {
+      "tool": "SubtitleShift__formatAssTime",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleShift__formatOffset",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "sec": 1
+      }
+    },
+    {
+      "tool": "SubtitleShift__formatRangeTime",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleShift__formatSrtTime",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleShift__formatVttTime",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleShift__parseAssTime",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "str": "hello world"
+      }
+    },
+    {
+      "tool": "SubtitleShift__parseSrtTime",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "str": "hello world"
+      }
+    },
+    {
+      "tool": "SubtitleShift__parseVttTime",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "arguments": {
+        "str": "hello world"
+      }
+    },
+    {
+      "tool": "SubtitleShift__shiftSubtitle",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "description": "给整条字幕时间轴加上偏移量 (秒)",
+      "arguments": {
+        "text": "hello world",
+        "offsetSec": 1
+      }
+    },
+    {
+      "tool": "SubtitleShift__suggestFileName",
+      "app": "SubtitleShift",
+      "category": "其他",
+      "description": "建议的下载文件名: demo.srt → demo.shift+1.5s.srt",
+      "arguments": {
+        "name": "test",
+        "offsetSec": 1
+      }
+    }
+  ]
+}

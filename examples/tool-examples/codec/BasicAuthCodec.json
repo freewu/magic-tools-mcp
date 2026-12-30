@@ -1,0 +1,42 @@
+{
+  "app": "BasicAuthCodec",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "BasicAuthCodec__basicAuthHeader",
+      "app": "BasicAuthCodec",
+      "category": "编码",
+      "arguments": {
+        "username": "test",
+        "password": "password123"
+      }
+    },
+    {
+      "tool": "BasicAuthCodec__basicAuthToken",
+      "app": "BasicAuthCodec",
+      "category": "编码",
+      "arguments": {
+        "username": "test",
+        "password": "password123"
+      }
+    },
+    {
+      "tool": "BasicAuthCodec__isValidBasicAuth",
+      "app": "BasicAuthCodec",
+      "category": "编码",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "BasicAuthCodec__parseBasicAuth",
+      "app": "BasicAuthCodec",
+      "category": "编码",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

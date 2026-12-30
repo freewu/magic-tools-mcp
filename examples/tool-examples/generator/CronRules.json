@@ -1,0 +1,90 @@
+{
+  "app": "CronRules",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 10,
+  "examples": [
+    {
+      "tool": "CronRules__applyPreset",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "format": {},
+        "preset": {}
+      }
+    },
+    {
+      "tool": "CronRules__buildCronExpr",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "format": {},
+        "values": {}
+      }
+    },
+    {
+      "tool": "CronRules__cronWeekName",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "loc": {},
+        "d": 1
+      }
+    },
+    {
+      "tool": "CronRules__defaultCronValues",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "CronRules__newFieldValue",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "CronRules__nextCronTimes",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "rule": {}
+      }
+    },
+    {
+      "tool": "CronRules__optionsFor",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "meta": {}
+      }
+    },
+    {
+      "tool": "CronRules__parseCronExpr",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "expr": "test",
+        "format": {}
+      }
+    },
+    {
+      "tool": "CronRules__renderField",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "fv": {},
+        "meta": {}
+      }
+    },
+    {
+      "tool": "CronRules__weekOptionLabel",
+      "app": "CronRules",
+      "category": "生成",
+      "arguments": {
+        "loc": {},
+        "v": 1
+      }
+    }
+  ]
+}

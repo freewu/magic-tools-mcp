@@ -1,0 +1,26 @@
+{
+  "app": "BCDCodec",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "BCDCodec__BCDDecode",
+      "app": "BCDCodec",
+      "category": "编码",
+      "arguments": {
+        "str": "hello world",
+        "type": {}
+      }
+    },
+    {
+      "tool": "BCDCodec__BCDEncode",
+      "app": "BCDCodec",
+      "category": "编码",
+      "arguments": {
+        "str": "hello world",
+        "type": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "app": "LRCCheck",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 11,
+  "examples": [
+    {
+      "tool": "LRCCheck__byteToBin",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "LRCCheck__byteToDec",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "LRCCheck__byteToHex",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "LRCCheck__byteToOct",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "LRCCheck__computeLrc",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ],
+        "algo": "twos"
+      }
+    },
+    {
+      "tool": "LRCCheck__lrcSum",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "LRCCheck__lrcTwos",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "LRCCheck__parseExpected",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "LRCCheck__parseHexBytes",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "LRCCheck__parseInput",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    },
+    {
+      "tool": "LRCCheck__strToUtf8Bytes",
+      "app": "LRCCheck",
+      "category": "计算",
+      "arguments": {}
+    }
+  ]
+}

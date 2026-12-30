@@ -1,0 +1,52 @@
+{
+  "app": "ByteConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "ByteConvert__bytesToSize",
+      "app": "ByteConvert",
+      "category": "转换",
+      "arguments": {
+        "bytes": 1
+      }
+    },
+    {
+      "tool": "ByteConvert__convertFromByte",
+      "app": "ByteConvert",
+      "category": "转换",
+      "arguments": {
+        "num": 1,
+        "type": "test"
+      }
+    },
+    {
+      "tool": "ByteConvert__convertToByte",
+      "app": "ByteConvert",
+      "category": "转换",
+      "arguments": {
+        "num": 1,
+        "type": "test"
+      }
+    },
+    {
+      "tool": "ByteConvert__fromByte",
+      "app": "ByteConvert",
+      "category": "转换",
+      "arguments": {
+        "bytes": {},
+        "type": "test"
+      }
+    },
+    {
+      "tool": "ByteConvert__toByte",
+      "app": "ByteConvert",
+      "category": "转换",
+      "arguments": {
+        "num": {},
+        "type": "test"
+      }
+    }
+  ]
+}

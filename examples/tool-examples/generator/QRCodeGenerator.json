@@ -1,0 +1,43 @@
+{
+  "app": "QRCodeGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "QRCodeGenerator__getErrorLevelTip",
+      "app": "QRCodeGenerator",
+      "category": "生成",
+      "arguments": {
+        "level": "M"
+      }
+    },
+    {
+      "tool": "QRCodeGenerator__generateQrSvg",
+      "app": "QRCodeGenerator",
+      "category": "生成",
+      "description": "生成二维码 SVG 字符串",
+      "arguments": {
+        "value": "https://example.com"
+      }
+    },
+    {
+      "tool": "QRCodeGenerator__generateQrDataUrl",
+      "app": "QRCodeGenerator",
+      "category": "生成",
+      "description": "生成二维码 Data URL (format: png/svg)",
+      "arguments": {
+        "value": "https://example.com"
+      }
+    },
+    {
+      "tool": "QRCodeGenerator__generateQrMatrix",
+      "app": "QRCodeGenerator",
+      "category": "生成",
+      "description": "生成二维码 0/1 矩阵",
+      "arguments": {
+        "value": "https://example.com"
+      }
+    }
+  ]
+}

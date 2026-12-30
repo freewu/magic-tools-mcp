@@ -1,0 +1,387 @@
+{
+  "app": "ImageWatermark",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 41,
+  "examples": [
+    {
+      "tool": "ImageWatermark__anchorOf",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "pos": {},
+        "img": {},
+        "box": {},
+        "margin": 1
+      }
+    },
+    {
+      "tool": "ImageWatermark__baseName",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "ImageWatermark__buildPlan",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "img": {},
+        "o": {}
+      }
+    },
+    {
+      "tool": "ImageWatermark__clampNum",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test",
+        "min": 1,
+        "max": 1,
+        "def": 1
+      }
+    },
+    {
+      "tool": "ImageWatermark__contrastStroke",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__dataUrlToBytes",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "dataUrl": "https://example.com/path?q=1"
+      }
+    },
+    {
+      "tool": "ImageWatermark__drawPlan",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "ctx": {},
+        "plan": {}
+      }
+    },
+    {
+      "tool": "ImageWatermark__extOf",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageWatermark__fitFontSize",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "o": {
+          "lines": [
+            "a",
+            "b"
+          ],
+          "fontSize": 16,
+          "maxWidth": 120,
+          "family": "test",
+          "bold": true,
+          "italic": true,
+          "measure": {}
+        }
+      }
+    },
+    {
+      "tool": "ImageWatermark__fontString",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "o": {
+          "bold": true,
+          "italic": true,
+          "fontSize": 16,
+          "family": "test"
+        }
+      }
+    },
+    {
+      "tool": "ImageWatermark__formatBytes",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "ImageWatermark__isFontKey",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__isLayoutMode",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__isLossy",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageWatermark__isOutputFormat",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__isPosition",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__isWatermarkKind",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__layoutPositions",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "o": {
+          "img": {},
+          "box": {},
+          "layout": {},
+          "position": {},
+          "margin": 1,
+          "gap": 1
+        }
+      }
+    },
+    {
+      "tool": "ImageWatermark__luminance",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__measureTextBlock",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "o": {
+          "lines": [
+            "a",
+            "b"
+          ],
+          "fontSize": 16,
+          "family": "test",
+          "bold": true,
+          "italic": true,
+          "measure": {}
+        }
+      }
+    },
+    {
+      "tool": "ImageWatermark__mimeOf",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeFont",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeFontScale",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeFormat",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeGap",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeKind",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeLayout",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeLogoScale",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeMargin",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeOpacity",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizePosition",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeQuality",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__normalizeRotate",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__outputFileName",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "base": "test",
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageWatermark__parseHex",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "ImageWatermark__rotatedBBox",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "size": {},
+        "deg": 1
+      }
+    },
+    {
+      "tool": "ImageWatermark__splitLines",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "ImageWatermark__strokeWidthOf",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "fontSize": 16
+      }
+    },
+    {
+      "tool": "ImageWatermark__supportsWebp",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {}
+    },
+    {
+      "tool": "ImageWatermark__tilePositions",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "img": {},
+        "box": {},
+        "gap": 1
+      }
+    },
+    {
+      "tool": "ImageWatermark__widestLine",
+      "app": "ImageWatermark",
+      "category": "图片",
+      "arguments": {
+        "lines": [
+          "a",
+          "b"
+        ],
+        "fontSize": 16,
+        "family": "test",
+        "bold": true,
+        "italic": true,
+        "measure": {}
+      }
+    }
+  ]
+}

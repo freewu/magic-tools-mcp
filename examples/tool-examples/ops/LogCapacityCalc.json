@@ -1,0 +1,87 @@
+{
+  "app": "LogCapacityCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "LogCapacityCalc__buildEsIlm",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "description": "生成 ES ILM 策略 JSON",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__buildLogrotate",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "description": "生成 logrotate 配置",
+      "arguments": {
+        "inp": {},
+        "rotateFiles": 1
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__buildLokiConfig",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "description": "生成 Loki 保留配置",
+      "arguments": {
+        "inp": {},
+        "replicas": 1
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__calcLogCapacity",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__checkLogRisks",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "description": "生成本机 logrotate 规划/说明文案不便在 lib 里翻译, 返回结构化参数由页面拼装",
+      "arguments": {
+        "inp": {},
+        "r": {}
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__formatGb",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__formatRate",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "arguments": {
+        "mbps": 1
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__overallLogRisk",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "arguments": {
+        "risks": []
+      }
+    },
+    {
+      "tool": "LogCapacityCalc__validateLogCapacity",
+      "app": "LogCapacityCalc",
+      "category": "运维",
+      "arguments": {
+        "inp": {}
+      }
+    }
+  ]
+}

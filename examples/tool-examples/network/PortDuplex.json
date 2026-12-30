@@ -1,0 +1,36 @@
+{
+  "app": "PortDuplex",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "PortDuplex__formatSpeed",
+      "app": "PortDuplex",
+      "category": "网络",
+      "description": "速率显示",
+      "arguments": {
+        "speed": 1
+      }
+    },
+    {
+      "tool": "PortDuplex__parsePortLine",
+      "app": "PortDuplex",
+      "category": "网络",
+      "description": "解析单行 \"端口 速率 双工\"",
+      "arguments": {
+        "line": "test"
+      }
+    },
+    {
+      "tool": "PortDuplex__parsePortLines",
+      "app": "PortDuplex",
+      "category": "网络",
+      "description": "批量解析端口行, 并按期望速率标注",
+      "arguments": {
+        "text": "hello world",
+        "expectedSpeed": 1
+      }
+    }
+  ]
+}

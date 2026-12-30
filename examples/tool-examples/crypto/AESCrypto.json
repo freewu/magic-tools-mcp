@@ -1,0 +1,60 @@
+{
+  "app": "AESCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "AESCrypto__genCapacity",
+      "app": "AESCrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "AESCrypto__genPassphraseLimitLength",
+      "app": "AESCrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "AESCrypto__getMode",
+      "app": "AESCrypto",
+      "category": "加密",
+      "arguments": {
+        "mode": "CBC"
+      }
+    },
+    {
+      "tool": "AESCrypto__getPadding",
+      "app": "AESCrypto",
+      "category": "加密",
+      "arguments": {
+        "padding": "Pkcs7"
+      }
+    },
+    {
+      "tool": "AESCrypto__encryptText",
+      "app": "AESCrypto",
+      "category": "加密",
+      "description": "AES 加密, 支持 CBC/CFB/OFB/ECB/CTR/GCM 与多种填充 (opts: mode/padding/code/iv)",
+      "arguments": {
+        "plainText": "hello world",
+        "passphrase": "password123"
+      }
+    },
+    {
+      "tool": "AESCrypto__decryptText",
+      "app": "AESCrypto",
+      "category": "加密",
+      "description": "AES 解密, 支持 CBC/CFB/OFB/ECB/CTR/GCM",
+      "arguments": {
+        "cipherText": "hello world",
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "app": "KeyboardKeyInfo",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "KeyboardKeyInfo__clockText",
+      "app": "KeyboardKeyInfo",
+      "category": "其他",
+      "arguments": {
+        "ts": 1
+      }
+    },
+    {
+      "tool": "KeyboardKeyInfo__formatDuration",
+      "app": "KeyboardKeyInfo",
+      "category": "其他",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "KeyboardKeyInfo__keyLabel",
+      "app": "KeyboardKeyInfo",
+      "category": "其他",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "KeyboardKeyInfo__locationNameOf",
+      "app": "KeyboardKeyInfo",
+      "category": "其他",
+      "arguments": {
+        "location": 1
+      }
+    },
+    {
+      "tool": "KeyboardKeyInfo__modsText",
+      "app": "KeyboardKeyInfo",
+      "category": "其他",
+      "arguments": {
+        "m": {}
+      }
+    },
+    {
+      "tool": "KeyboardKeyInfo__summarizeKey",
+      "app": "KeyboardKeyInfo",
+      "category": "其他",
+      "arguments": {
+        "e": {}
+      }
+    }
+  ]
+}

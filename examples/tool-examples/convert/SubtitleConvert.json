@@ -1,0 +1,123 @@
+{
+  "app": "SubtitleConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 14,
+  "examples": [
+    {
+      "tool": "SubtitleConvert__centToMs",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "t": "test"
+      }
+    },
+    {
+      "tool": "SubtitleConvert__detectSubtitleFormat",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "SubtitleConvert__dotToMs",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "t": "test"
+      }
+    },
+    {
+      "tool": "SubtitleConvert__fmtDuration",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleConvert__lrcToMs",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "t": "test"
+      }
+    },
+    {
+      "tool": "SubtitleConvert__msToCent",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleConvert__msToFrame",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "ms": 1,
+        "fps": 1
+      }
+    },
+    {
+      "tool": "SubtitleConvert__msToLrc",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleConvert__msToSbv",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleConvert__msToSrt",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleConvert__msToVtt",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "SubtitleConvert__parseSubtitle",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "input": "hello world",
+        "format": {}
+      }
+    },
+    {
+      "tool": "SubtitleConvert__srtToMs",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "t": "test"
+      }
+    },
+    {
+      "tool": "SubtitleConvert__toSubtitle",
+      "app": "SubtitleConvert",
+      "category": "转换",
+      "arguments": {
+        "cues": [],
+        "format": {}
+      }
+    }
+  ]
+}

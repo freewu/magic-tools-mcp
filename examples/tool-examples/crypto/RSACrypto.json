@@ -1,0 +1,135 @@
+{
+  "app": "RSACrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "RSACrypto__b64ToBytes",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "b64": "aGVsbG8="
+      }
+    },
+    {
+      "tool": "RSACrypto__bytesToB64",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "RSACrypto__bytesToHex",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "RSACrypto__generateRsaKeyPair",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {}
+    },
+    {
+      "tool": "RSACrypto__hasDefaultKeyPair",
+      "app": "RSACrypto",
+      "category": "加密",
+      "description": "是否已配置完整的默认密钥对 (公钥 + 私钥)",
+      "arguments": {}
+    },
+    {
+      "tool": "RSACrypto__hexToBytes",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "RSACrypto__isPrivatePem",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "RSACrypto__isPublicPem",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "RSACrypto__rsaAvailable",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {}
+    },
+    {
+      "tool": "RSACrypto__rsaDecryptBytes",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "privatePem": "1234567890123456",
+        "cipher": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "RSACrypto__rsaDecryptText",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "privatePem": "1234567890123456",
+        "cipherB64": "test"
+      }
+    },
+    {
+      "tool": "RSACrypto__rsaEncryptBytes",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "publicPem": "test",
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "RSACrypto__rsaEncryptText",
+      "app": "RSACrypto",
+      "category": "加密",
+      "arguments": {
+        "publicPem": "test",
+        "plainText": "hello world"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "app": "Punycode",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "Punycode__decodeText",
+      "app": "Punycode",
+      "category": "编码",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "Punycode__encodeText",
+      "app": "Punycode",
+      "category": "编码",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "Punycode__punycodeDecode",
+      "app": "Punycode",
+      "category": "编码",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "Punycode__punycodeEncode",
+      "app": "Punycode",
+      "category": "编码",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "app": "BrowserFingerprint",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "BrowserFingerprint__hashString",
+      "app": "BrowserFingerprint",
+      "category": "站长",
+      "description": "FNV-1a 32-bit, 返回 8 位小写十六进制",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "BrowserFingerprint__runAllFingerprints",
+      "app": "BrowserFingerprint",
+      "category": "站长",
+      "description": "运行三类指纹 (并发); 音频为异步",
+      "arguments": {}
+    },
+    {
+      "tool": "BrowserFingerprint__runAudioFingerprint",
+      "app": "BrowserFingerprint",
+      "category": "站长",
+      "arguments": {}
+    },
+    {
+      "tool": "BrowserFingerprint__runCanvasFingerprint",
+      "app": "BrowserFingerprint",
+      "category": "站长",
+      "arguments": {}
+    },
+    {
+      "tool": "BrowserFingerprint__runWebglFingerprint",
+      "app": "BrowserFingerprint",
+      "category": "站长",
+      "arguments": {}
+    }
+  ]
+}

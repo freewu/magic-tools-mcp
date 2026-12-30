@@ -1,0 +1,26 @@
+{
+  "app": "HtmlStripText",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "HtmlStripText__decodeEntities",
+      "app": "HtmlStripText",
+      "category": "站长",
+      "description": "HTML 实体解码 (命名子集 + 十进制/十六进制数字实体)",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "HtmlStripText__htmlToPlainText",
+      "app": "HtmlStripText",
+      "category": "站长",
+      "description": "HTML → 纯文本",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

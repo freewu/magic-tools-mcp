@@ -1,0 +1,41 @@
+{
+  "app": "IpSubnetCalc",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "IpSubnetCalc__calcSubnet",
+      "app": "IpSubnetCalc",
+      "category": "网络",
+      "description": "计算子网信息: - input 支持 \"192.168.1.10/24\" / \"192.168.1.10\" (纯 IP 时用 mask 参数) - mask 支持 \"24\"、\"/24\"、\"255.255.255.0\"",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "IpSubnetCalc__formatSubnetText",
+      "app": "IpSubnetCalc",
+      "category": "网络",
+      "description": "结果格式化为纯文本 (复制用)",
+      "arguments": {
+        "r": {}
+      }
+    },
+    {
+      "tool": "IpSubnetCalc__intToIpv4",
+      "app": "IpSubnetCalc",
+      "category": "网络",
+      "arguments": {}
+    },
+    {
+      "tool": "IpSubnetCalc__ipClassOf",
+      "app": "IpSubnetCalc",
+      "category": "网络",
+      "description": "按首字节判断传统 A/B/C/D/E 类",
+      "arguments": {
+        "ipInt": 1
+      }
+    }
+  ]
+}

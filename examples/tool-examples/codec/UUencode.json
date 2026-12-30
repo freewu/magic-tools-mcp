@@ -1,0 +1,44 @@
+{
+  "app": "UUencode",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "UUencode__uuDecodeText",
+      "app": "UUencode",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "UUencode__uuDecodeToBytes",
+      "app": "UUencode",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "UUencode__uuEncodeBytes",
+      "app": "UUencode",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "UUencode__uuEncodeText",
+      "app": "UUencode",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

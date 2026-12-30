@@ -1,0 +1,53 @@
+{
+  "app": "URL",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "URL__encodeComponent",
+      "app": "URL",
+      "category": "编码",
+      "description": "encodeURIComponent 编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "URL__decodeComponent",
+      "app": "URL",
+      "category": "编码",
+      "description": "decodeURIComponent 解码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "URL__encodeURI",
+      "app": "URL",
+      "category": "编码",
+      "description": "encodeURI 编码 (保留 :/?&= 等保留字符)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "URL__decodeURI",
+      "app": "URL",
+      "category": "编码",
+      "description": "decodeURI 解码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "URL__parseUrl",
+      "app": "URL",
+      "category": "编码",
+      "description": "解析 URL 各组成部分与查询参数",
+      "arguments": {
+        "url": "https://example.com/path?q=1"
+      }
+    }
+  ]
+}

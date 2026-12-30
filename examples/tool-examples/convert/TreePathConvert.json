@@ -1,0 +1,71 @@
+{
+  "app": "TreePathConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "TreePathConvert__jsonToRoots",
+      "app": "TreePathConvert",
+      "category": "转换",
+      "description": "嵌套 JSON 树 → 树根列表 (值为对象的键继续下钻, 其余视为叶节点)",
+      "arguments": {
+        "jsonText": "{\"name\":\"magic\",\"enabled\":true}"
+      }
+    },
+    {
+      "tool": "TreePathConvert__parseIndentedTextToRoots",
+      "app": "TreePathConvert",
+      "category": "转换",
+      "description": "缩进树文本 → 树根列表 1) 纯空格/tab 缩进: 每层 2 空格(兼容其它宽度) 2) 含 ├── └── │ 前缀的目录树输出(tree 命令): 按名字所在列换算层级(每 4 列一层)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "TreePathConvert__parsePathsTextToRoots",
+      "app": "TreePathConvert",
+      "category": "转换",
+      "description": "路径列表文本 → 树根列表 (合并相同分支)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "TreePathConvert__rootsToIndentedText",
+      "app": "TreePathConvert",
+      "category": "转换",
+      "description": "树 → 缩进文本 (每层 2 空格)",
+      "arguments": {
+        "roots": []
+      }
+    },
+    {
+      "tool": "TreePathConvert__rootsToJson",
+      "app": "TreePathConvert",
+      "category": "转换",
+      "description": "树 → 嵌套 JSON 对象 (空 children 的节点作为叶子, 值为 null)",
+      "arguments": {
+        "roots": []
+      }
+    },
+    {
+      "tool": "TreePathConvert__rootsToPaths",
+      "app": "TreePathConvert",
+      "category": "转换",
+      "description": "树 → 每行一条完整路径 (DFS 前序, 目录与文件节点都输出)",
+      "arguments": {
+        "roots": []
+      }
+    },
+    {
+      "tool": "TreePathConvert__textToPathList",
+      "app": "TreePathConvert",
+      "category": "转换",
+      "description": "文本中提取每行一条路径 (支持去重)",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

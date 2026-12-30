@@ -1,0 +1,26 @@
+{
+  "app": "RailFenceCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "RailFenceCrypto__railFenceDecrypt",
+      "app": "RailFenceCrypto",
+      "category": "加密",
+      "arguments": {
+        "cipher": "test",
+        "rails": 1
+      }
+    },
+    {
+      "tool": "RailFenceCrypto__railFenceEncrypt",
+      "app": "RailFenceCrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world",
+        "rails": 1
+      }
+    }
+  ]
+}

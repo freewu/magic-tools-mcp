@@ -1,0 +1,43 @@
+{
+  "app": "AsciiImageGenerator",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "AsciiImageGenerator__adjustGray",
+      "app": "AsciiImageGenerator",
+      "category": "图片",
+      "arguments": {
+        "gray": 1
+      }
+    },
+    {
+      "tool": "AsciiImageGenerator__grayToChar",
+      "app": "AsciiImageGenerator",
+      "category": "图片",
+      "arguments": {
+        "gray": 1,
+        "chars": "test"
+      }
+    },
+    {
+      "tool": "AsciiImageGenerator__renderAscii",
+      "app": "AsciiImageGenerator",
+      "category": "图片",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "AsciiImageGenerator__toGray",
+      "app": "AsciiImageGenerator",
+      "category": "图片",
+      "arguments": {
+        "r": 1,
+        "g": 1,
+        "b": 1
+      }
+    }
+  ]
+}

@@ -43,7 +43,7 @@ build:
 test:
     {{npm}} run test
 
-# 生成 examples/tool-examples.json（全部工具调用示例）
+# 生成 examples/tool-examples/（按分类拆分的全部工具调用示例）
 generate-examples:
     {{npx}} tsx scripts/generate-examples.ts
 

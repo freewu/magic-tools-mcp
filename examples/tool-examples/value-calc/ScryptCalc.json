@@ -1,0 +1,143 @@
+{
+  "app": "ScryptCalc",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "ScryptCalc__blockMix",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "r": 1
+      }
+    },
+    {
+      "tool": "ScryptCalc__hmacSha256",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "key": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "msg": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ScryptCalc__pbkdf2Sha256",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "password": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "salt": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "iterations": 1000,
+        "dkLen": 1
+      }
+    },
+    {
+      "tool": "ScryptCalc__romix",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "n": 1,
+        "r": 1
+      }
+    },
+    {
+      "tool": "ScryptCalc__salsa208",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "input": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "output": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ScryptCalc__scrypt",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "password": {},
+        "salt": {},
+        "params": {},
+        "dkLen": 1
+      }
+    },
+    {
+      "tool": "ScryptCalc__sha256",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ScryptCalc__toHex",
+      "app": "ScryptCalc",
+      "category": "计算",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    }
+  ]
+}

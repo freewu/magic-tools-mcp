@@ -1,0 +1,50 @@
+{
+  "app": "Base64",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "Base64__encode",
+      "app": "Base64",
+      "category": "编码",
+      "description": "Base64 编码字符串 (urlSafe=true 使用 URL 安全字符集且去掉填充)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "Base64__decode",
+      "app": "Base64",
+      "category": "编码",
+      "description": "Base64 解码为字符串",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "Base64__encodeBytes",
+      "app": "Base64",
+      "category": "编码",
+      "description": "字节数组编码为 Base64",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "Base64__decodeToBytes",
+      "app": "Base64",
+      "category": "编码",
+      "description": "Base64 解码为字节数组",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

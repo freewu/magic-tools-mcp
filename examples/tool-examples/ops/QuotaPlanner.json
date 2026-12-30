@@ -1,0 +1,66 @@
+{
+  "app": "QuotaPlanner",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "QuotaPlanner__buildQuotaCommands",
+      "app": "QuotaPlanner",
+      "category": "运维",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "QuotaPlanner__computeQuotaPlan",
+      "app": "QuotaPlanner",
+      "category": "运维",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "QuotaPlanner__estimateInodes",
+      "app": "QuotaPlanner",
+      "category": "运维",
+      "description": "自动估算 inode 数：按所需物理容量 / 16KB（每 GB 约 65536 个 inode）",
+      "arguments": {
+        "physicalGB": 1
+      }
+    },
+    {
+      "tool": "QuotaPlanner__formatFileCount",
+      "app": "QuotaPlanner",
+      "category": "运维",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "QuotaPlanner__formatGB",
+      "app": "QuotaPlanner",
+      "category": "运维",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "QuotaPlanner__suggestedBytesPerInode",
+      "app": "QuotaPlanner",
+      "category": "运维",
+      "description": "建议的 ext4 -i 参数（每 inode 字节数），按平均文件大小的 1/8 估算并向下取 4KB 倍数",
+      "arguments": {
+        "avgFileSizeKB": 16
+      }
+    },
+    {
+      "tool": "QuotaPlanner__validateQuotaInput",
+      "app": "QuotaPlanner",
+      "category": "运维",
+      "arguments": {
+        "input": {}
+      }
+    }
+  ]
+}

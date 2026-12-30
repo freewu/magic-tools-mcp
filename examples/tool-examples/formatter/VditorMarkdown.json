@@ -1,0 +1,163 @@
+{
+  "app": "VditorMarkdown",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 17,
+  "examples": [
+    {
+      "tool": "VditorMarkdown__assetBase",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "把文档 URL (或 Vite base) 归一化成目录 URL (恒以 / 结尾)。 例: 'http://localhost/index.html' -> 'http://localhost/', '/a/b/' -> '/a/b/'",
+      "arguments": {
+        "ref": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__buildToc",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "生成 Markdown 目录 (跳过 h1 文档标题与代码块), 无内容时返回空串",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__contentTheme",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "浅色 / 深色对应的内容主题名 (dist/css/content-theme/<name>.css)",
+      "arguments": {
+        "isDark": true
+      }
+    },
+    {
+      "tool": "VditorMarkdown__countFences",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "围栏代码块数量 (按开启围栏计数, 未闭合也算一块)",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__countWords",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "词数统计: 中日韩字符逐字计, 其余按空白/标点切分",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__docTitle",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "文档标题: 首个一级标题, 没有则回退第一个标题 / 'Markdown'",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__escapeHtml",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "HTML 转义 (标题 / 语言等由用户内容决定的片段)",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__exportFileName",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "导出文件名 (去掉非法字符, 空标题回退 markdown)",
+      "arguments": {
+        "title": "test",
+        "ext": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__fenceMask",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "逐行标记是否位于围栏代码块内 (含围栏行自身)。 未闭合的围栏视为一直延伸到文末 (与 CommonMark 一致)。",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__headings",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "提取所有 ATX 标题 (`# x`), 跳过围栏代码块内的内容",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__hljsStyle",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "浅色 / 深色对应的代码高亮主题名 (dist/js/highlight.js/styles/<name>.min.css)",
+      "arguments": {
+        "isDark": true
+      }
+    },
+    {
+      "tool": "VditorMarkdown__inlineText",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "去掉行内标记 (粗体 / 链接 / 行内代码等), 保留可读文本",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__markdownStats",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "Markdown 统计 (跳过代码块, 行内代码不计入词数)",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__stripCode",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "去掉围栏代码块与行内代码后的文本 (用于统计与目录扫描)",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__vditorCdn",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "Vditor 的 cdn 选项前缀: 运行时资源 (lute 引擎 / 图标 / 语言包 / 高亮主题 / katex / 表情图) 由 vite.config.mts 的插件按需拷到 <base>/vditor, 因此这里恒拼成 <base>/vditor。",
+      "arguments": {
+        "base": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__vditorLang",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "应用语言 -> Vditor 界面语言",
+      "arguments": {
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "VditorMarkdown__wrapExportHtml",
+      "app": "VditorMarkdown",
+      "category": "格式化",
+      "description": "把 Vditor(md2html) 渲染出的正文包装成可直接双击打开的完整 HTML 文档",
+      "arguments": {
+        "body": "test",
+        "options": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "app": "VolumeConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "VolumeConvert__fromMl",
+      "app": "VolumeConvert",
+      "category": "转换",
+      "arguments": {
+        "ml": {},
+        "type": "test"
+      }
+    },
+    {
+      "tool": "VolumeConvert__getTypeList",
+      "app": "VolumeConvert",
+      "category": "转换",
+      "arguments": {
+        "ut": "test"
+      }
+    },
+    {
+      "tool": "VolumeConvert__getTypePlaceholder",
+      "app": "VolumeConvert",
+      "category": "转换",
+      "arguments": {
+        "type": "test"
+      }
+    },
+    {
+      "tool": "VolumeConvert__toMl",
+      "app": "VolumeConvert",
+      "category": "转换",
+      "arguments": {
+        "value": {},
+        "type": "test"
+      }
+    }
+  ]
+}

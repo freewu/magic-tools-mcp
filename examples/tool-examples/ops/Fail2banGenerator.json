@@ -1,0 +1,95 @@
+{
+  "app": "Fail2banGenerator",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 10,
+  "examples": [
+    {
+      "tool": "Fail2banGenerator__buildF2bCommands",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "description": "生成部署 / 验证 / 解封命令",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__buildJailLocal",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "description": "生成 jail.local 内容",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__checkF2bRisks",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "description": "风险检查",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__enabledJailNames",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__formatDuration",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "description": "规范化为 fail2ban 支持的时间写法 (秒数不带后缀, 其余取最大整除单位)",
+      "arguments": {
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__overallRisk",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "arguments": {
+        "risks": []
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__parseCustomJails",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "description": "解析自定义 Jail (每行一个名称)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__sshLogPath",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "arguments": {
+        "preset": {}
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__toSeconds",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "arguments": {
+        "value": 1,
+        "unit": {}
+      }
+    },
+    {
+      "tool": "Fail2banGenerator__validateF2b",
+      "app": "Fail2banGenerator",
+      "category": "运维",
+      "description": "校验配置, 返回错误文案列表",
+      "arguments": {
+        "cfg": {}
+      }
+    }
+  ]
+}

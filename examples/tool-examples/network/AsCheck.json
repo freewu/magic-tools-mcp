@@ -1,0 +1,53 @@
+{
+  "app": "AsCheck",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "AsCheck__buildBgpConfig",
+      "app": "AsCheck",
+      "category": "网络",
+      "description": "生成 BGP 配置参考 (Cisco / 华为)",
+      "arguments": {
+        "asn": 1,
+        "peerIp": "192.168.1.10",
+        "vendor": "cisco"
+      }
+    },
+    {
+      "tool": "AsCheck__checkAsBatch",
+      "app": "AsCheck",
+      "category": "网络",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "AsCheck__checkAsn",
+      "app": "AsCheck",
+      "category": "网络",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "AsCheck__parseAsn",
+      "app": "AsCheck",
+      "category": "网络",
+      "description": "解析 AS 号: 支持 1234 / AS1234 / asdot (1.10)",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "AsCheck__toAsdot",
+      "app": "AsCheck",
+      "category": "网络",
+      "description": "asn -> asdot (high.low)",
+      "arguments": {
+        "asn": 1
+      }
+    }
+  ]
+}

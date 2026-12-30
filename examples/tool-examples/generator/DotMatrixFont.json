@@ -1,0 +1,79 @@
+{
+  "app": "DotMatrixFont",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "DotMatrixFont__formatCArray",
+      "app": "DotMatrixFont",
+      "category": "生成",
+      "description": "生成 C 头文件文本: 每字符一段注释 + 字节列表。",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "DotMatrixFont__hexByte",
+      "app": "DotMatrixFont",
+      "category": "生成",
+      "arguments": {
+        "b": 1
+      }
+    },
+    {
+      "tool": "DotMatrixFont__matrixToText",
+      "app": "DotMatrixFont",
+      "category": "生成",
+      "description": "纯 0/1 文本 (调试/展示): 每行一串 0/1",
+      "arguments": {
+        "matrix": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "tool": "DotMatrixFont__rowsToBytes",
+      "app": "DotMatrixFont",
+      "category": "生成",
+      "description": "0/1 矩阵 -> 取模字节数组。 逐行式: 每行从左到右每 8 格合成 1 字节; 不足 8 格高位 (MSB) 或低位 (LSB) 补 0。 逐列式: 每列从上到下每 8 格合成 1 字节。",
+      "arguments": {
+        "matrix": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "w": 1,
+        "h": 1,
+        "mode": {},
+        "order": {}
+      }
+    },
+    {
+      "tool": "DotMatrixFont__sampleGlyph",
+      "app": "DotMatrixFont",
+      "category": "生成",
+      "description": "把单个字符渲染成 w×h 的 0/1 矩阵 (行主序, 1=墨点)。 字形按原始宽高比缩放后居中放入网格 (四周留 ~5%/10% 边距)。 无 canvas 环境 (如 jest jsdom) 返回 null。",
+      "arguments": {
+        "ch": "test",
+        "spec": {}
+      }
+    },
+    {
+      "tool": "DotMatrixFont__specLabel",
+      "app": "DotMatrixFont",
+      "category": "生成",
+      "arguments": {
+        "s": {}
+      }
+    }
+  ]
+}

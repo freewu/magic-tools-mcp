@@ -1,0 +1,26 @@
+{
+  "app": "BaseXCodec",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "BaseXCodec__BaseXDecode",
+      "app": "BaseXCodec",
+      "category": "编码",
+      "arguments": {
+        "str": "hello world",
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "BaseXCodec__BaseXEncode",
+      "app": "BaseXCodec",
+      "category": "编码",
+      "arguments": {
+        "str": "hello world",
+        "code": "Base64"
+      }
+    }
+  ]
+}

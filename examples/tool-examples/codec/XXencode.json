@@ -1,0 +1,44 @@
+{
+  "app": "XXencode",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "XXencode__xxDecodeText",
+      "app": "XXencode",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "XXencode__xxDecodeToBytes",
+      "app": "XXencode",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "XXencode__xxEncodeBytes",
+      "app": "XXencode",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "XXencode__xxEncodeText",
+      "app": "XXencode",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

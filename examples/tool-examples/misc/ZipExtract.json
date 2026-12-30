@@ -1,0 +1,132 @@
+{
+  "app": "ZipExtract",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 13,
+  "examples": [
+    {
+      "tool": "ZipExtract__fileNameOf",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "path": "example.txt"
+      }
+    },
+    {
+      "tool": "ZipExtract__invertSelection",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "prev": [
+          "a",
+          "b"
+        ],
+        "entries": []
+      }
+    },
+    {
+      "tool": "ZipExtract__isNameMode",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ZipExtract__kindLabel",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "entry": {}
+      }
+    },
+    {
+      "tool": "ZipExtract__planExtract",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "entries": [],
+        "selected": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "ZipExtract__previewKind",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "entry": {}
+      }
+    },
+    {
+      "tool": "ZipExtract__pruneSelection",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "prev": [
+          "a",
+          "b"
+        ],
+        "entries": []
+      }
+    },
+    {
+      "tool": "ZipExtract__selectAll",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "entries": []
+      }
+    },
+    {
+      "tool": "ZipExtract__selectableIds",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "entries": []
+      }
+    },
+    {
+      "tool": "ZipExtract__toggleId",
+      "app": "ZipExtract",
+      "category": "其他",
+      "arguments": {
+        "prev": [
+          "a",
+          "b"
+        ],
+        "id": "test"
+      }
+    },
+    {
+      "tool": "ZipExtract__listZip",
+      "app": "ZipExtract",
+      "category": "其他",
+      "description": "列出 zip 压缩包条目 (source: zip 文件路径或 base64)",
+      "arguments": {
+        "source": "UEsDBAoAAAAAAAAAIVg3aPH8GwAAABsAAAAJAAAAaGVsbG8udHh0aGVsbG8gZnJvbSBtYWdpYy10b29scy1tY3AKUEsDBAoAAAAAAMYEnl0AAAAAAAAAAAAAAAAFAAAAZG9jcy9QSwMECgAAAAAAAAAhWA+JJAkJAAAACQAAAA4AAABkb2NzL3JlYWRtZS5tZCMgc2FtcGxlClBLAQIUAAoAAAAAAAAAIVg3aPH8GwAAABsAAAAJAAAAAAAAAAAAAAAAAAAAAABoZWxsby50eHRQSwECFAAKAAAAAADGBJ5dAAAAAAAAAAAAAAAABQAAAAAAAAAAABAAAABCAAAAZG9jcy9QSwECFAAKAAAAAAAAACFYD4kkCQkAAAAJAAAADgAAAAAAAAAAAAAAAABlAAAAZG9jcy9yZWFkbWUubWRQSwUGAAAAAAMAAwCmAAAAmgAAAAAA"
+      }
+    },
+    {
+      "tool": "ZipExtract__readZipEntry",
+      "app": "ZipExtract",
+      "category": "其他",
+      "description": "读取 zip 中单个文件内容",
+      "arguments": {
+        "source": "UEsDBAoAAAAAAAAAIVg3aPH8GwAAABsAAAAJAAAAaGVsbG8udHh0aGVsbG8gZnJvbSBtYWdpYy10b29scy1tY3AKUEsDBAoAAAAAAMYEnl0AAAAAAAAAAAAAAAAFAAAAZG9jcy9QSwMECgAAAAAAAAAhWA+JJAkJAAAACQAAAA4AAABkb2NzL3JlYWRtZS5tZCMgc2FtcGxlClBLAQIUAAoAAAAAAAAAIVg3aPH8GwAAABsAAAAJAAAAAAAAAAAAAAAAAAAAAABoZWxsby50eHRQSwECFAAKAAAAAADGBJ5dAAAAAAAAAAAAAAAABQAAAAAAAAAAABAAAABCAAAAZG9jcy9QSwECFAAKAAAAAAAAACFYD4kkCQkAAAAJAAAADgAAAAAAAAAAAAAAAABlAAAAZG9jcy9yZWFkbWUubWRQSwUGAAAAAAMAAwCmAAAAmgAAAAAA",
+        "entryPath": "hello.txt"
+      }
+    },
+    {
+      "tool": "ZipExtract__extractZip",
+      "app": "ZipExtract",
+      "category": "其他",
+      "description": "解压 zip 到 targetDir (为空则返回 base64 内容)",
+      "arguments": {
+        "source": "UEsDBAoAAAAAAAAAIVg3aPH8GwAAABsAAAAJAAAAaGVsbG8udHh0aGVsbG8gZnJvbSBtYWdpYy10b29scy1tY3AKUEsDBAoAAAAAAMYEnl0AAAAAAAAAAAAAAAAFAAAAZG9jcy9QSwMECgAAAAAAAAAhWA+JJAkJAAAACQAAAA4AAABkb2NzL3JlYWRtZS5tZCMgc2FtcGxlClBLAQIUAAoAAAAAAAAAIVg3aPH8GwAAABsAAAAJAAAAAAAAAAAAAAAAAAAAAABoZWxsby50eHRQSwECFAAKAAAAAADGBJ5dAAAAAAAAAAAAAAAABQAAAAAAAAAAABAAAABCAAAAZG9jcy9QSwECFAAKAAAAAAAAACFYD4kkCQkAAAAJAAAADgAAAAAAAAAAAAAAAABlAAAAZG9jcy9yZWFkbWUubWRQSwUGAAAAAAMAAwCmAAAAmgAAAAAA"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "app": "ConfigGenerator",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "ConfigGenerator__generateConfig",
+      "app": "ConfigGenerator",
+      "category": "运维",
+      "description": "生成配置文本",
+      "arguments": {
+        "device": {},
+        "type": {},
+        "hostname": "example.com"
+      }
+    },
+    {
+      "tool": "ConfigGenerator__isSwitch",
+      "app": "ConfigGenerator",
+      "category": "运维",
+      "arguments": {
+        "device": {}
+      }
+    },
+    {
+      "tool": "ConfigGenerator__sanitizeHostname",
+      "app": "ConfigGenerator",
+      "category": "运维",
+      "description": "清洗主机名: 仅保留字母、数字、- _ .",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "ConfigGenerator__vendorOf",
+      "app": "ConfigGenerator",
+      "category": "运维",
+      "arguments": {
+        "device": {}
+      }
+    }
+  ]
+}

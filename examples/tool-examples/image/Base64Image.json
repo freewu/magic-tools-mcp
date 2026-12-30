@@ -1,0 +1,26 @@
+{
+  "app": "Base64Image",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "Base64Image__fileToBase64",
+      "app": "Base64Image",
+      "category": "图片",
+      "description": "读取图片文件并转为 base64 Data URL",
+      "arguments": {
+        "filePath": "examples/README.md"
+      }
+    },
+    {
+      "tool": "Base64Image__genImageSnippet",
+      "app": "Base64Image",
+      "category": "图片",
+      "description": "由 base64 内容生成 img/css/base64 代码片段",
+      "arguments": {
+        "base64Value": "aGVsbG8="
+      }
+    }
+  ]
+}

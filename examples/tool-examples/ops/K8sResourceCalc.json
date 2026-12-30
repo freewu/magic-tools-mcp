@@ -1,0 +1,76 @@
+{
+  "app": "K8sResourceCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "K8sResourceCalc__buildDeploymentYaml",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "arguments": {
+        "inp": {},
+        "qos": {}
+      }
+    },
+    {
+      "tool": "K8sResourceCalc__calcK8s",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "K8sResourceCalc__checkK8sRisks",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "arguments": {
+        "inp": {},
+        "r": {}
+      }
+    },
+    {
+      "tool": "K8sResourceCalc__cpuQuantity",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "description": "CPU 核数转 Kubernetes quantity (500m / 1 / 1500m)",
+      "arguments": {
+        "cores": 1
+      }
+    },
+    {
+      "tool": "K8sResourceCalc__memQuantity",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "description": "内存 GiB 转 quantity",
+      "arguments": {
+        "gib": 1
+      }
+    },
+    {
+      "tool": "K8sResourceCalc__overallK8sRisk",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "arguments": {
+        "risks": []
+      }
+    },
+    {
+      "tool": "K8sResourceCalc__round",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "arguments": {
+        "value": 1
+      }
+    },
+    {
+      "tool": "K8sResourceCalc__validateK8s",
+      "app": "K8sResourceCalc",
+      "category": "运维",
+      "arguments": {
+        "inp": {}
+      }
+    }
+  ]
+}

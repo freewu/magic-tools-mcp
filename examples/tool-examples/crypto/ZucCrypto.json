@@ -1,0 +1,89 @@
+{
+  "app": "ZucCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "ZucCrypto__checkFixedHex",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "raw": "test",
+        "needBytes": 1
+      }
+    },
+    {
+      "tool": "ZucCrypto__decodeBytes",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "text": "hello world",
+        "code": {}
+      }
+    },
+    {
+      "tool": "ZucCrypto__encodeBytes",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "code": {}
+      }
+    },
+    {
+      "tool": "ZucCrypto__isAlgorithm",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "value": "hello world"
+      }
+    },
+    {
+      "tool": "ZucCrypto__isCode",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "value": "hello world"
+      }
+    },
+    {
+      "tool": "ZucCrypto__ivLenOf",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "algorithm": {}
+      }
+    },
+    {
+      "tool": "ZucCrypto__keyLenOf",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "algorithm": {}
+      }
+    },
+    {
+      "tool": "ZucCrypto__normalizeHex",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "ZucCrypto__randomHex",
+      "app": "ZucCrypto",
+      "category": "加密",
+      "arguments": {
+        "bytes": 1
+      }
+    }
+  ]
+}

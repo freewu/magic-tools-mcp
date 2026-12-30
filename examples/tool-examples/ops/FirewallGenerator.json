@@ -1,0 +1,62 @@
+{
+  "app": "FirewallGenerator",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "FirewallGenerator__buildFirewallScript",
+      "app": "FirewallGenerator",
+      "category": "运维",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "FirewallGenerator__buildPersistenceCommands",
+      "app": "FirewallGenerator",
+      "category": "运维",
+      "arguments": {
+        "backend": {}
+      }
+    },
+    {
+      "tool": "FirewallGenerator__checkFirewallRisks",
+      "app": "FirewallGenerator",
+      "category": "运维",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "FirewallGenerator__isValidSource",
+      "app": "FirewallGenerator",
+      "category": "运维",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "FirewallGenerator__nextRuleId",
+      "app": "FirewallGenerator",
+      "category": "运维",
+      "arguments": {}
+    },
+    {
+      "tool": "FirewallGenerator__overallFirewallRisk",
+      "app": "FirewallGenerator",
+      "category": "运维",
+      "arguments": {
+        "risks": []
+      }
+    },
+    {
+      "tool": "FirewallGenerator__validateFirewall",
+      "app": "FirewallGenerator",
+      "category": "运维",
+      "arguments": {
+        "cfg": {}
+      }
+    }
+  ]
+}

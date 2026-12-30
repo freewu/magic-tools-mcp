@@ -1,0 +1,170 @@
+{
+  "app": "SM9Crypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 16,
+  "examples": [
+    {
+      "tool": "SM9Crypto__bytesToHex",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM9Crypto__bytesToText",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM9Crypto__clearSm9Defaults",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {}
+    },
+    {
+      "tool": "SM9Crypto__describeBytes",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "SM9Crypto__describeDer",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM9Crypto__getSm9Defaults",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {}
+    },
+    {
+      "tool": "SM9Crypto__hexToBytes",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "SM9Crypto__identifySm9Data",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM9Crypto__isHex",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "SM9Crypto__isKindOf",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "allowed": []
+      }
+    },
+    {
+      "tool": "SM9Crypto__normalizeHex",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "SM9Crypto__parseDerNodes",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "b": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "SM9Crypto__parseHexField",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "SM9Crypto__setSm9Default",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "k": {},
+        "v": "test"
+      }
+    },
+    {
+      "tool": "SM9Crypto__textToBytes",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "SM9Crypto__utf8Length",
+      "app": "SM9Crypto",
+      "category": "加密",
+      "arguments": {
+        "s": "test"
+      }
+    }
+  ]
+}

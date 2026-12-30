@@ -1,0 +1,118 @@
+{
+  "app": "MindMap",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 14,
+  "examples": [
+    {
+      "tool": "MindMap____resetMarkmapCache",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MindMap__clampFontSize",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "value": 1
+      }
+    },
+    {
+      "tool": "MindMap__exportBaseName",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "MindMap__exportBoxOf",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "rect": {}
+      }
+    },
+    {
+      "tool": "MindMap__firstHeading",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "MindMap__isBlankMarkdown",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "MindMap__loadMarkmap",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MindMap__markdownStats",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "md": "test"
+      }
+    },
+    {
+      "tool": "MindMap__markmapStyle",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "fontSize": 16,
+        "darkBg": true
+      }
+    },
+    {
+      "tool": "MindMap__mdFileNameOf",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "MindMap__normalizeColorScheme",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "value": {}
+      }
+    },
+    {
+      "tool": "MindMap__normalizeDepth",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "value": {}
+      }
+    },
+    {
+      "tool": "MindMap__outlineInfo",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "root": {}
+      }
+    },
+    {
+      "tool": "MindMap__viewOptions",
+      "app": "MindMap",
+      "category": "格式化",
+      "arguments": {
+        "deriveOptions": {},
+        "input": {}
+      }
+    }
+  ]
+}

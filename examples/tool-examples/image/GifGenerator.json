@@ -1,0 +1,182 @@
+{
+  "app": "GifGenerator",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 20,
+  "examples": [
+    {
+      "tool": "GifGenerator__buildFrames",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "sources": [],
+        "opts": {}
+      }
+    },
+    {
+      "tool": "GifGenerator__canvasSizeFor",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "sources": [],
+        "mode": {},
+        "custom": {}
+      }
+    },
+    {
+      "tool": "GifGenerator__clampInt",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test",
+        "min": 1,
+        "max": 1,
+        "fallback": 1
+      }
+    },
+    {
+      "tool": "GifGenerator__defaultGifName",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "sources": []
+      }
+    },
+    {
+      "tool": "GifGenerator__fitRect",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "srcW": 1,
+        "srcH": 1,
+        "dstW": 1,
+        "dstH": 1
+      }
+    },
+    {
+      "tool": "GifGenerator__getGenDefaults",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {}
+    },
+    {
+      "tool": "GifGenerator__moveItem",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "list": [],
+        "index": 0,
+        "delta": 1
+      }
+    },
+    {
+      "tool": "GifGenerator__normalizeColor",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifGenerator__normalizeColors",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifGenerator__normalizeDelay",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifGenerator__normalizeDither",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifGenerator__normalizeFit",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifGenerator__normalizeLoop",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifGenerator__parseColor",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GifGenerator__removeItem",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "list": [],
+        "index": 0
+      }
+    },
+    {
+      "tool": "GifGenerator__reverseItems",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "list": []
+      }
+    },
+    {
+      "tool": "GifGenerator__setGenDefault",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "key": {},
+        "value": {}
+      }
+    },
+    {
+      "tool": "GifGenerator__totalMs",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "frames": []
+      }
+    },
+    {
+      "tool": "GifGenerator__withAllDelays",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "list": [],
+        "delay": 1
+      }
+    },
+    {
+      "tool": "GifGenerator__withDelay",
+      "app": "GifGenerator",
+      "category": "图片",
+      "arguments": {
+        "list": [],
+        "index": 0,
+        "delay": 1
+      }
+    }
+  ]
+}

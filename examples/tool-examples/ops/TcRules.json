@@ -1,0 +1,51 @@
+{
+  "app": "TcRules",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "TcRules__applyPreset",
+      "app": "TcRules",
+      "category": "运维",
+      "arguments": {
+        "base": {},
+        "preset": {}
+      }
+    },
+    {
+      "tool": "TcRules__buildTcPlan",
+      "app": "TcRules",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "TcRules__formatKbit",
+      "app": "TcRules",
+      "category": "运维",
+      "arguments": {
+        "kbit": 1,
+        "unit": {}
+      }
+    },
+    {
+      "tool": "TcRules__toKbit",
+      "app": "TcRules",
+      "category": "运维",
+      "arguments": {
+        "value": "hello world",
+        "unit": {}
+      }
+    },
+    {
+      "tool": "TcRules__validateTc",
+      "app": "TcRules",
+      "category": "运维",
+      "arguments": {
+        "c": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "app": "DnsQuery",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 9,
+  "examples": [
+    {
+      "tool": "DnsQuery__formatTtl",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "TTL 紧凑展示 (300s / 10m / 1h30m / 2d3h), 与 dig 风格一致, 无需多语言",
+      "arguments": {
+        "ttl": 1
+      }
+    },
+    {
+      "tool": "DnsQuery__normalizeName",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "归一化用户输入的域名 支持直接粘贴网址: 去掉协议 / 路径 / 查询串 / 用户名 / 端口, 去掉结尾的点并转小写",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "DnsQuery__recordsToText",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "记录列表 -> 制表符分隔文本 (供复制)",
+      "arguments": {
+        "records": []
+      }
+    },
+    {
+      "tool": "DnsQuery__sortRecords",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "排序并去重记录: 先按记录类型 (A / AAAA / ...), 再按记录值; 同类型同值仅保留 TTL 最小的一条 (不同服务器 / SOA 附带记录可能重复)",
+      "arguments": {
+        "records": []
+      }
+    },
+    {
+      "tool": "DnsQuery__statusColor",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "状态标签配色 (antd Tag color)",
+      "arguments": {
+        "status": "test"
+      }
+    },
+    {
+      "tool": "DnsQuery__statusText",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "结果状态 -> 中文提示 (由调用方翻译)",
+      "arguments": {
+        "status": "test"
+      }
+    },
+    {
+      "tool": "DnsQuery__summarizeResults",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "汇总「查询全部」的多条结果",
+      "arguments": {
+        "results": []
+      }
+    },
+    {
+      "tool": "DnsQuery__typeOrder",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "记录类型排序权重",
+      "arguments": {
+        "recordType": "test"
+      }
+    },
+    {
+      "tool": "DnsQuery__validateName",
+      "app": "DnsQuery",
+      "category": "站长",
+      "description": "校验归一化后的域名",
+      "arguments": {
+        "name": "test"
+      }
+    }
+  ]
+}

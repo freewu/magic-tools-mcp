@@ -1,0 +1,65 @@
+{
+  "app": "Chmod",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "Chmod__bitsToChars",
+      "app": "Chmod",
+      "category": "运维",
+      "arguments": {
+        "bits": 1
+      }
+    },
+    {
+      "tool": "Chmod__chmodCommand",
+      "app": "Chmod",
+      "category": "运维",
+      "arguments": {
+        "p": {},
+        "filename": "example.txt"
+      }
+    },
+    {
+      "tool": "Chmod__describeChmod",
+      "app": "Chmod",
+      "category": "运维",
+      "arguments": {
+        "p": {}
+      }
+    },
+    {
+      "tool": "Chmod__lsSymbol",
+      "app": "Chmod",
+      "category": "运维",
+      "arguments": {
+        "p": {}
+      }
+    },
+    {
+      "tool": "Chmod__modeDigits",
+      "app": "Chmod",
+      "category": "运维",
+      "arguments": {
+        "p": {}
+      }
+    },
+    {
+      "tool": "Chmod__parseChmod",
+      "app": "Chmod",
+      "category": "运维",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "Chmod__symbolicMode",
+      "app": "Chmod",
+      "category": "运维",
+      "arguments": {
+        "p": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "app": "GridPaper",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 19,
+  "examples": [
+    {
+      "tool": "GridPaper__buildDocumentCss",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "打印文档 CSS: @page 尺寸跟随所选纸张, 一页一个 .pg 容器",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "GridPaper__buildDocumentHtml",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "打印文档 body: 每个 .pg 容器装一页 SVG",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "GridPaper__buildPageSvg",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "生成一页的 SVG (尺寸用 mm, viewBox 与 mm 1:1, 打印出来就是真实尺寸)",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "GridPaper__buildPageSvgs",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "全部页面的 SVG (预览与打印共用)",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "GridPaper__clampNum",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test",
+        "min": 1,
+        "max": 1,
+        "fallback": 1
+      }
+    },
+    {
+      "tool": "GridPaper__documentName",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "打印任务名, 如「格子纸 A4 5mm」",
+      "arguments": {
+        "o": {},
+        "title": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__gridSegments",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "网格线段: 返回 SVG path 命令列表 (竖线 \"M x y V y2\"、横线 \"M x y H x2\")。 横线格型只画横线; 方格画横竖两向; 点阵不走这里 (用 pattern 铺圆点)。",
+      "arguments": {
+        "layout": {},
+        "pattern": {},
+        "major": 1
+      }
+    },
+    {
+      "tool": "GridPaper__layoutOf",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "版面计算: 可用区域 = 纸张 - 两侧边距, 列/行数 = 可用区域能放下几个整格 (向下取整), 网格再整体居中 —— 因此实际边距可能比设定值略大 (不足一格的部分平分到两侧)。",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "GridPaper__normalizeCell",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizeInk",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizeLineWidth",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizeMajor",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizeMargin",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizeOptions",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "把任意输入(含半成品 state)整理成合法的版面参数",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "GridPaper__normalizeOrientation",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizePages",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizePaper",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__normalizePattern",
+      "app": "GridPaper",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GridPaper__paperSpec",
+      "app": "GridPaper",
+      "category": "其他",
+      "description": "纸张实际尺寸 (mm): 横向时宽高互换",
+      "arguments": {
+        "paper": {},
+        "orientation": {}
+      }
+    }
+  ]
+}

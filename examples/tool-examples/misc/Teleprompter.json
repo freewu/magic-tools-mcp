@@ -1,0 +1,251 @@
+{
+  "app": "Teleprompter",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 28,
+  "examples": [
+    {
+      "tool": "Teleprompter__advance",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "offset": 1,
+        "distance": 1,
+        "speed": 1,
+        "dtMs": 1
+      }
+    },
+    {
+      "tool": "Teleprompter__clampCountdown",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__clampFontSize",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__clampGuideRatio",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__clampLineHeight",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__clampSpeed",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__focusOpacity",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "distanceLines": 1
+      }
+    },
+    {
+      "tool": "Teleprompter__formatClock",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Teleprompter__guideRatioAt",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "clientY": 1,
+        "rectTop": 1,
+        "height": 80
+      }
+    },
+    {
+      "tool": "Teleprompter__isSameOptions",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "Teleprompter__isSliderTarget",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "Teleprompter__isToggleKey",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "Teleprompter__isTypingTarget",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "Teleprompter__lineCentersOf",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "rects": []
+      }
+    },
+    {
+      "tool": "Teleprompter__lineStepOf",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "centers": [
+          1,
+          2,
+          3
+        ],
+        "fallback": 1
+      }
+    },
+    {
+      "tool": "Teleprompter__lineUnits",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "line": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__nextSampleScript",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "locale": "test",
+        "current": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__normalizeGuideColor",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__normalizeOptions",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__patchDefaultOptions",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "next": {}
+      }
+    },
+    {
+      "tool": "Teleprompter__pickSampleScript",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__progressOf",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "offset": 1,
+        "distance": 1
+      }
+    },
+    {
+      "tool": "Teleprompter__remainingSeconds",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "offset": 1,
+        "distance": 1,
+        "speed": 1
+      }
+    },
+    {
+      "tool": "Teleprompter__sampleScriptsOf",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "Teleprompter__scrollDistance",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "textHeight": 80,
+        "viewHeight": 80
+      }
+    },
+    {
+      "tool": "Teleprompter__splitLineAt",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "line": "test",
+        "progress": 1
+      }
+    },
+    {
+      "tool": "Teleprompter__splitScript",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "Teleprompter__sweepOf",
+      "app": "Teleprompter",
+      "category": "其他",
+      "arguments": {
+        "rects": [],
+        "offset": 1,
+        "readY": 1
+      }
+    }
+  ]
+}

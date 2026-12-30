@@ -1,0 +1,34 @@
+{
+  "app": "MacTool",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "MacTool__analyzeMac",
+      "app": "MacTool",
+      "category": "网络",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "MacTool__analyzeMacBatch",
+      "app": "MacTool",
+      "category": "网络",
+      "description": "批量解析: 按行/逗号切分",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "MacTool__normalizeMac",
+      "app": "MacTool",
+      "category": "网络",
+      "description": "解析 MAC 为 12 位小写十六进制; 支持 : - . 空格分隔或纯十六进制",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

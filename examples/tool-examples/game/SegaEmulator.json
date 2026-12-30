@@ -1,0 +1,199 @@
+{
+  "app": "SegaEmulator",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 25,
+  "examples": [
+    {
+      "tool": "SegaEmulator__coreLabelOf",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "core": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__coreOfRomName",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "SegaEmulator__extOf",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "SegaEmulator__formatFileSize",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "bytes": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__getKeys",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SegaEmulator__isCustomKeys",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {}
+      }
+    },
+    {
+      "tool": "SegaEmulator__isFileLike",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__isRomFileName",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "SegaEmulator__keyLabelOf",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "code": 1
+      }
+    },
+    {
+      "tool": "SegaEmulator__keyOwner",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {},
+        "code": 1
+      }
+    },
+    {
+      "tool": "SegaEmulator__keysParam",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {}
+      }
+    },
+    {
+      "tool": "SegaEmulator__keysToIds",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {}
+      }
+    },
+    {
+      "tool": "SegaEmulator__normalizeKeys",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SegaEmulator__normalizeOptions",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SegaEmulator__normalizePadOpacity",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__normalizeVolume",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__padOpacityToAlpha",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__parsePlayerMessage",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "data": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__patchDefaultOptions",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "SegaEmulator__pickRomFile",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "input": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__playerLang",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "locale": "test"
+      }
+    },
+    {
+      "tool": "SegaEmulator__playerUrl",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "SegaEmulator__resetKeys",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "SegaEmulator__romBaseName",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "SegaEmulator__setKeys",
+      "app": "SegaEmulator",
+      "category": "游戏",
+      "arguments": {}
+    }
+  ]
+}

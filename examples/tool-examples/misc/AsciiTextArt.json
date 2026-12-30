@@ -1,0 +1,44 @@
+{
+  "app": "AsciiTextArt",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "AsciiTextArt__fontInitial",
+      "app": "AsciiTextArt",
+      "category": "其他",
+      "description": "字体名首字母分组: A-Z 为对应字母, 其余 (数字/符号开头) 归入 '#'",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "AsciiTextArt__isAsciiText",
+      "app": "AsciiTextArt",
+      "category": "其他",
+      "description": "文本是否只含 ASCII 可打印字符 (空白按 ALLOWED_WS 放行)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "AsciiTextArt__nonAsciiChars",
+      "app": "AsciiTextArt",
+      "category": "其他",
+      "description": "输入里 figlet 未收录的字符清单 (去重, 保持出现顺序) - ASCII 可打印字符 (0x20-0x7e) 与换行/制表符算合法 - 中文 / 全角标点 / emoji / 其它控制字符均视为未收录 (按码点整体处理)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "AsciiTextArt__renderText",
+      "app": "AsciiTextArt",
+      "category": "其他",
+      "description": "文本 -> figlet 大字 - 字体名不合法时回退默认字体; 空文本返回空串 - 多行文本逐行独立排版; 未收录字符按字体回退 (通常为 ? 或空格) - 首次调用会动态加载字体数据模块",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

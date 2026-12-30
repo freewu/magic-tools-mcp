@@ -1,0 +1,17 @@
+{
+  "app": "SQLFormatter",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "SQLFormatter__formatSql",
+      "app": "SQLFormatter",
+      "category": "格式化",
+      "description": "格式化 SQL 语句 (language 如 mysql/postgresql/sqlite, keywordCase, indentStyle)",
+      "arguments": {
+        "sql": "select id, name from users where id = 1"
+      }
+    }
+  ]
+}

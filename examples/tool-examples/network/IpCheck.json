@@ -1,0 +1,26 @@
+{
+  "app": "IpCheck",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "IpCheck__classifyIpv4",
+      "app": "IpCheck",
+      "category": "网络",
+      "description": "判断单个 IPv4 地址类别",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "IpCheck__classifyIpv4Batch",
+      "app": "IpCheck",
+      "category": "网络",
+      "description": "批量判断 IPv4 类别",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

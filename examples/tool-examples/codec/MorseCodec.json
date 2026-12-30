@@ -1,0 +1,70 @@
+{
+  "app": "MorseCodec",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "MorseCodec__buildMorsePlaySchedule",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {
+        "morse": "test",
+        "dotMs": 1
+      }
+    },
+    {
+      "tool": "MorseCodec__decodeMorse",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "MorseCodec__encodeMorse",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "MorseCodec__isMorseText",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "MorseCodec__listCustomMorsePhrases",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {}
+    },
+    {
+      "tool": "MorseCodec__newMorsePhraseId",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {}
+    },
+    {
+      "tool": "MorseCodec__renderMorseWav",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {
+        "sched": {},
+        "opts": {}
+      }
+    },
+    {
+      "tool": "MorseCodec__saveCustomMorsePhrases",
+      "app": "MorseCodec",
+      "category": "编码",
+      "arguments": {
+        "list": []
+      }
+    }
+  ]
+}

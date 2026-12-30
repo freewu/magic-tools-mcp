@@ -1,0 +1,32 @@
+{
+  "app": "SshdGen",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "SshdGen__buildSshdConfig",
+      "app": "SshdGen",
+      "category": "运维",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "SshdGen__buildTestCommands",
+      "app": "SshdGen",
+      "category": "运维",
+      "arguments": {
+        "cfg": {}
+      }
+    },
+    {
+      "tool": "SshdGen__validateSshd",
+      "app": "SshdGen",
+      "category": "运维",
+      "arguments": {
+        "cfg": {}
+      }
+    }
+  ]
+}

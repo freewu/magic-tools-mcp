@@ -1,0 +1,88 @@
+{
+  "app": "GitignoreGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "GitignoreGenerator__allTemplateIds",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "GitignoreGenerator__applyPresetSelection",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {
+        "preset": {}
+      }
+    },
+    {
+      "tool": "GitignoreGenerator__buildGitignore",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {
+        "selected": [
+          "a",
+          "b"
+        ],
+        "customText": "test",
+        "options": {}
+      }
+    },
+    {
+      "tool": "GitignoreGenerator__emptyGitignoreOptions",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {}
+    },
+    {
+      "tool": "GitignoreGenerator__mergeGroupSelection",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {
+        "selected": [
+          "a",
+          "b"
+        ],
+        "groupIds": [
+          "a",
+          "b"
+        ],
+        "nextIds": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "GitignoreGenerator__normalizeLines",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "GitignoreGenerator__parseCustom",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "GitignoreGenerator__toggleTemplate",
+      "app": "GitignoreGenerator",
+      "category": "生成",
+      "arguments": {
+        "selected": [
+          "a",
+          "b"
+        ],
+        "id": "test"
+      }
+    }
+  ]
+}

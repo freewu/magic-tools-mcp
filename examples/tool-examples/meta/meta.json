@@ -1,0 +1,43 @@
+{
+  "app": "meta",
+  "category": "meta",
+  "categoryLabel": "元工具",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "list_categories",
+      "app": "meta",
+      "category": "元工具",
+      "description": "列出所有工具分类及每个分类下的应用数量",
+      "arguments": {}
+    },
+    {
+      "tool": "list_apps",
+      "app": "meta",
+      "category": "元工具",
+      "description": "列出所有可用应用，可按分类或关键词过滤",
+      "arguments": {
+        "keyword": "crypto"
+      }
+    },
+    {
+      "tool": "search_tools",
+      "app": "meta",
+      "category": "元工具",
+      "description": "按关键词搜索可调用的工具/操作",
+      "arguments": {
+        "query": "base64",
+        "limit": 10
+      }
+    },
+    {
+      "tool": "describe_app",
+      "app": "meta",
+      "category": "元工具",
+      "description": "查看某个应用的全部操作、参数类型与返回值说明",
+      "arguments": {
+        "app": "AESCrypto"
+      }
+    }
+  ]
+}

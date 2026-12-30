@@ -1,0 +1,17 @@
+{
+  "app": "CnEnSpacing",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "CnEnSpacing__spaceCnEn",
+      "app": "CnEnSpacing",
+      "category": "格式化",
+      "description": "中英混排自动加空格",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "app": "CookieAnalyzer",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "CookieAnalyzer__cookiesToArray",
+      "app": "CookieAnalyzer",
+      "category": "站长",
+      "description": "JSON 数组输出: 完整字段 (bool 全保留, 可选字段省略)",
+      "arguments": {
+        "items": []
+      }
+    },
+    {
+      "tool": "CookieAnalyzer__cookiesToHeader",
+      "app": "CookieAnalyzer",
+      "category": "站长",
+      "description": "重新拼回 \"name=value; name2=value2\" (可作 Cookie 头/下一次请求)",
+      "arguments": {
+        "items": []
+      }
+    },
+    {
+      "tool": "CookieAnalyzer__cookiesToMap",
+      "app": "CookieAnalyzer",
+      "category": "站长",
+      "description": "JSON 对象: 仅 name → value (同名列后者覆盖; 用于快速构造请求 Cookie 头)",
+      "arguments": {
+        "items": []
+      }
+    },
+    {
+      "tool": "CookieAnalyzer__detectCookieInput",
+      "app": "CookieAnalyzer",
+      "category": "站长",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "CookieAnalyzer__parseCookies",
+      "app": "CookieAnalyzer",
+      "category": "站长",
+      "description": "完整解析: 自动识别输入类型后输出 cookie 列表",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

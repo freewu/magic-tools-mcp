@@ -1,0 +1,134 @@
+{
+  "app": "ImageGrayscale",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 12,
+  "examples": [
+    {
+      "tool": "ImageGrayscale__autoThresholdOf",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageGrayscale__binarizePixels",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageGrayscale__clampByte",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "ImageGrayscale__grayValue",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "r": 1,
+        "g": 1,
+        "b": 1
+      }
+    },
+    {
+      "tool": "ImageGrayscale__grayscalePixels",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageGrayscale__histogramOf",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "ImageGrayscale__normalizeMethod",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageGrayscale__normalizeMode",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageGrayscale__normalizeThreshold",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageGrayscale__normalizeThresholdMode",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageGrayscale__otsuThreshold",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "hist": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "ImageGrayscale__suffixOf",
+      "app": "ImageGrayscale",
+      "category": "图片",
+      "arguments": {
+        "mode": {}
+      }
+    }
+  ]
+}

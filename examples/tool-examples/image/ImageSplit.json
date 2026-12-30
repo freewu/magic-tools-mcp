@@ -1,0 +1,170 @@
+{
+  "app": "ImageSplit",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 19,
+  "examples": [
+    {
+      "tool": "ImageSplit__axisBounds",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "total": 1,
+        "n": 1
+      }
+    },
+    {
+      "tool": "ImageSplit__dataUrlToBytes",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "dataUrl": "https://example.com/path?q=1"
+      }
+    },
+    {
+      "tool": "ImageSplit__extOf",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageSplit__findLayout",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "ImageSplit__formatBytes",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "ImageSplit__isOutputFormat",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSplit__isPartCount",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSplit__layoutKeyForParts",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "parts": 1
+      }
+    },
+    {
+      "tool": "ImageSplit__layoutsFor",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "parts": 1
+      }
+    },
+    {
+      "tool": "ImageSplit__mimeOf",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "format": {}
+      }
+    },
+    {
+      "tool": "ImageSplit__normalizeFormat",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSplit__normalizeGap",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSplit__normalizeParts",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSplit__normalizeQuality",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSplit__padNum",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "n": 1,
+        "width": 120
+      }
+    },
+    {
+      "tool": "ImageSplit__sanitizePrefix",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "ImageSplit__scaleTileSize",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "maxWidth": 120
+      }
+    },
+    {
+      "tool": "ImageSplit__tileFileName",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "prefix": "test",
+        "tile": {},
+        "mode": {},
+        "format": {},
+        "total": 1
+      }
+    },
+    {
+      "tool": "ImageSplit__tileRects",
+      "app": "ImageSplit",
+      "category": "图片",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "layout": {}
+      }
+    }
+  ]
+}

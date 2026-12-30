@@ -1,0 +1,337 @@
+{
+  "app": "FreeCell",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 42,
+  "examples": [
+    {
+      "tool": "FreeCell__applyMove",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "move": {}
+      }
+    },
+    {
+      "tool": "FreeCell__autoCollect",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__canGoToFoundation",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "card": {}
+      }
+    },
+    {
+      "tool": "FreeCell__canMove",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "move": {}
+      }
+    },
+    {
+      "tool": "FreeCell__canStackOnTableau",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "card": {},
+        "target": {}
+      }
+    },
+    {
+      "tool": "FreeCell__cardId",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "card": {}
+      }
+    },
+    {
+      "tool": "FreeCell__cardText",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "card": {}
+      }
+    },
+    {
+      "tool": "FreeCell__clearRecords",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__cloneState",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__collectedCount",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__dealFromSeed",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "seed": 1
+      }
+    },
+    {
+      "tool": "FreeCell__emptyColumnCount",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__emptyFreeCount",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__findHint",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__formatTime",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "FreeCell__foundationIndex",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "suit": {}
+      }
+    },
+    {
+      "tool": "FreeCell__foundationTop",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "suit": {}
+      }
+    },
+    {
+      "tool": "FreeCell__getLastSeed",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__getRecords",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__hasAnyMove",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__isRedCard",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "card": {}
+      }
+    },
+    {
+      "tool": "FreeCell__isRun",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "cards": []
+      }
+    },
+    {
+      "tool": "FreeCell__isSafeToAutoPlay",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "card": {}
+      }
+    },
+    {
+      "tool": "FreeCell__isSameOptions",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "FreeCell__isTypingTarget",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "FreeCell__isWin",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__keyToAction",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "FreeCell__makeDeck",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__makeSeededRng",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "seed": 1
+      }
+    },
+    {
+      "tool": "FreeCell__normalizeOptions",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__normalizeRecords",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__normalizeSeed",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "FreeCell__patchDefaultOptions",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "FreeCell__pileOf",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "ref": {}
+      }
+    },
+    {
+      "tool": "FreeCell__randomSeed",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__recordPlay",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__recordWin",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "timeMs": 1,
+        "moves": 1
+      }
+    },
+    {
+      "tool": "FreeCell__runFrom",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {},
+        "col": 1,
+        "start": 1
+      }
+    },
+    {
+      "tool": "FreeCell__setLastSeed",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "seed": "test"
+      }
+    },
+    {
+      "tool": "FreeCell__setRecords",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "FreeCell__superMoveLimit",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "state": {}
+      }
+    },
+    {
+      "tool": "FreeCell__topCard",
+      "app": "FreeCell",
+      "category": "游戏",
+      "arguments": {
+        "pile": []
+      }
+    }
+  ]
+}

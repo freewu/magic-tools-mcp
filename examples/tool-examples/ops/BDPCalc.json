@@ -1,0 +1,59 @@
+{
+  "app": "BDPCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "BDPCalc__calcBdp",
+      "app": "BDPCalc",
+      "category": "运维",
+      "description": "计算 BDP",
+      "arguments": {
+        "bandwidth": 120,
+        "unit": {},
+        "rttMs": 1
+      }
+    },
+    {
+      "tool": "BDPCalc__formatBandwidth",
+      "app": "BDPCalc",
+      "category": "运维",
+      "arguments": {
+        "bps": 1
+      }
+    },
+    {
+      "tool": "BDPCalc__formatBits",
+      "app": "BDPCalc",
+      "category": "运维",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "BDPCalc__formatBytesIec",
+      "app": "BDPCalc",
+      "category": "运维",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "BDPCalc__formatInt",
+      "app": "BDPCalc",
+      "category": "运维",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "BDPCalc__formatValue",
+      "app": "BDPCalc",
+      "category": "运维",
+      "arguments": {
+        "n": 1
+      }
+    }
+  ]
+}

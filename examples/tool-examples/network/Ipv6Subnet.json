@@ -1,0 +1,17 @@
+{
+  "app": "Ipv6Subnet",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "Ipv6Subnet__calcIpv6Subnet",
+      "app": "Ipv6Subnet",
+      "category": "网络",
+      "description": "计算 IPv6 子网信息与首批子网列表",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

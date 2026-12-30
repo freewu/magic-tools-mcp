@@ -1,0 +1,52 @@
+{
+  "app": "FileDiff",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "FileDiff__decodeText",
+      "app": "FileDiff",
+      "category": "其他",
+      "description": "按 UTF-8 (严格) → GBK 顺序探测解码; 两者都失败退回 latin1 不抛错",
+      "arguments": {
+        "buffer": {}
+      }
+    },
+    {
+      "tool": "FileDiff__diffText",
+      "app": "FileDiff",
+      "category": "其他",
+      "description": "快捷入口: 两个文本字符串 -> diff 结果",
+      "arguments": {
+        "aText": "test",
+        "bText": "test"
+      }
+    },
+    {
+      "tool": "FileDiff__lineDiff",
+      "app": "FileDiff",
+      "category": "其他",
+      "description": "LCS 行对齐 (文本行先做整行相等 id 化, DP 记录长度后回溯)",
+      "arguments": {
+        "a": [
+          "a",
+          "b"
+        ],
+        "b": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "FileDiff__splitLines",
+      "app": "FileDiff",
+      "category": "其他",
+      "description": "统一换行并去掉行尾 \\r; 空文本返回空数组 (避免把空文件当成一个空行)",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

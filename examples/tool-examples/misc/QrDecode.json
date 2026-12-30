@@ -1,0 +1,168 @@
+{
+  "app": "QrDecode",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 20,
+  "examples": [
+    {
+      "tool": "QrDecode__chunkRows",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "chunks": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__cornersOf",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "location": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__decodePixels",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "size": {}
+      }
+    },
+    {
+      "tool": "QrDecode__decodeSizeOf",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "size": {}
+      }
+    },
+    {
+      "tool": "QrDecode__getSettings",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "QrDecode__hexOf",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "bytes": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__historyTitle",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "text": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__isOpenableUrl",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "text": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__normalizeHistoryMax",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__normalizeInversion",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__normalizeMaxEdge",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__normalizeSettings",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "QrDecode__parsePayload",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "text": "test"
+      }
+    },
+    {
+      "tool": "QrDecode__patchSettings",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "QrDecode__polygonPoints",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "corners": {}
+      }
+    },
+    {
+      "tool": "QrDecode__pushHistory",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "prev": [],
+        "entry": {}
+      }
+    },
+    {
+      "tool": "QrDecode__resultFileName",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "QrDecode__setSettings",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "QrDecode__splitUnescaped",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "input": "hello world"
+      }
+    },
+    {
+      "tool": "QrDecode__textBytes",
+      "app": "QrDecode",
+      "category": "其他",
+      "arguments": {
+        "text": "test"
+      }
+    }
+  ]
+}

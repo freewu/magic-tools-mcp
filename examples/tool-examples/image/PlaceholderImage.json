@@ -1,0 +1,64 @@
+{
+  "app": "PlaceholderImage",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "PlaceholderImage__buildFileName",
+      "app": "PlaceholderImage",
+      "category": "图片",
+      "arguments": {
+        "w": 1,
+        "h": 1,
+        "fmt": {}
+      }
+    },
+    {
+      "tool": "PlaceholderImage__checkSize",
+      "app": "PlaceholderImage",
+      "category": "图片",
+      "arguments": {
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "tool": "PlaceholderImage__dimKey",
+      "app": "PlaceholderImage",
+      "category": "图片",
+      "arguments": {
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "tool": "PlaceholderImage__getCustomPresets",
+      "app": "PlaceholderImage",
+      "category": "图片",
+      "arguments": {}
+    },
+    {
+      "tool": "PlaceholderImage__notifyPresetsChanged",
+      "app": "PlaceholderImage",
+      "category": "图片",
+      "arguments": {}
+    },
+    {
+      "tool": "PlaceholderImage__parseDimKey",
+      "app": "PlaceholderImage",
+      "category": "图片",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "PlaceholderImage__setCustomPresets",
+      "app": "PlaceholderImage",
+      "category": "图片",
+      "arguments": {
+        "dims": []
+      }
+    }
+  ]
+}

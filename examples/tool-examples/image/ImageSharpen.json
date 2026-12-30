@@ -1,0 +1,80 @@
+{
+  "app": "ImageSharpen",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "ImageSharpen__boxBlurChannel",
+      "app": "ImageSharpen",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "w": 1,
+        "h": 1
+      }
+    },
+    {
+      "tool": "ImageSharpen__clampByte",
+      "app": "ImageSharpen",
+      "category": "图片",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "ImageSharpen__describeSharpen",
+      "app": "ImageSharpen",
+      "category": "图片",
+      "arguments": {
+        "options": {}
+      }
+    },
+    {
+      "tool": "ImageSharpen__normalizeAmount",
+      "app": "ImageSharpen",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSharpen__normalizeRadius",
+      "app": "ImageSharpen",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSharpen__normalizeThreshold",
+      "app": "ImageSharpen",
+      "category": "图片",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "ImageSharpen__unsharpMask",
+      "app": "ImageSharpen",
+      "category": "图片",
+      "arguments": {
+        "data": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "w": 1,
+        "h": 1
+      }
+    }
+  ]
+}

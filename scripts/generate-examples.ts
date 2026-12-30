@@ -9,6 +9,7 @@ const META_EXAMPLES = [
     tool: 'list_categories',
     app: 'meta',
     category: '元工具',
+    categoryKey: 'meta',
     description: '列出所有工具分类及每个分类下的应用数量',
     arguments: {},
   },
@@ -16,6 +17,7 @@ const META_EXAMPLES = [
     tool: 'list_apps',
     app: 'meta',
     category: '元工具',
+    categoryKey: 'meta',
     description: '列出所有可用应用，可按分类或关键词过滤',
     arguments: { keyword: 'crypto' },
   },
@@ -23,6 +25,7 @@ const META_EXAMPLES = [
     tool: 'search_tools',
     app: 'meta',
     category: '元工具',
+    categoryKey: 'meta',
     description: '按关键词搜索可调用的工具/操作',
     arguments: { query: 'base64', limit: 10 },
   },
@@ -30,6 +33,7 @@ const META_EXAMPLES = [
     tool: 'describe_app',
     app: 'meta',
     category: '元工具',
+    categoryKey: 'meta',
     description: '查看某个应用的全部操作、参数类型与返回值说明',
     arguments: { app: 'AESCrypto' },
   },
@@ -196,20 +200,74 @@ async function main() {
         tool,
         app: app.key,
         category: app.categoryLabel,
+        categoryKey: app.type,
         description: op.doc || undefined,
         arguments: args,
       });
     }
   }
 
-  const out = {
+  const outDir = path.join(process.cwd(), 'examples', 'tool-examples');
+  const legacyFile = path.join(process.cwd(), 'examples', 'tool-examples.json');
+  fs.rmSync(outDir, { recursive: true, force: true });
+  fs.rmSync(legacyFile, { force: true });
+  fs.mkdirSync(outDir, { recursive: true });
+
+  const safeSegment = (value: string) => value.replace(/[^A-Za-z0-9._-]+/g, '_') || '_';
+  const categories = new Map<string, { key: string; label: string; dir: string; toolCount: number; appCount: number }>();
+  const apps: Array<{ app: string; category: string; categoryLabel: string; file: string; toolCount: number }> = [];
+  const byApp = new Map<string, typeof examples>();
+  for (const example of examples) {
+    const list = byApp.get(example.app) || [];
+    list.push(example);
+    byApp.set(example.app, list);
+  }
+
+  for (const [appKey, list] of byApp) {
+    const first = list[0];
+    const categoryKey = first.categoryKey as string;
+    const category = categories.get(categoryKey) || {
+      key: categoryKey,
+      label: first.category as string,
+      dir: safeSegment(categoryKey),
+      toolCount: 0,
+      appCount: 0,
+    };
+    category.toolCount += list.length;
+    category.appCount += 1;
+    categories.set(categoryKey, category);
+
+    const dir = path.join(outDir, category.dir);
+    fs.mkdirSync(dir, { recursive: true });
+    const file = `${category.dir}/${safeSegment(appKey)}.json`;
+    const payload = {
+      app: appKey,
+      category: categoryKey,
+      categoryLabel: category.label,
+      toolCount: list.length,
+      examples: list.map(({ categoryKey: _categoryKey, ...rest }) => rest),
+    };
+    fs.writeFileSync(path.join(outDir, file), JSON.stringify(payload, null, 2) + '\n', 'utf8');
+    apps.push({
+      app: appKey,
+      category: categoryKey,
+      categoryLabel: category.label,
+      file,
+      toolCount: list.length,
+    });
+  }
+
+  const catalogIndex = {
     note: 'arguments 为按参数名/类型推导的最小必填参数示例；可选参数已省略，真实领域输入（地址、文件、token 等）可按需替换。',
     toolCount: examples.length,
-    examples,
+    categoryCount: categories.size,
+    categories: [...categories.values()],
+    apps,
   };
-  const target = path.join(process.cwd(), 'examples', 'tool-examples.json');
-  fs.writeFileSync(target, JSON.stringify(out, null, 2) + '\n', 'utf8');
-  console.log(`Generated ${examples.length} tool call examples -> ${path.relative(process.cwd(), target)}`);
+  fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify(catalogIndex, null, 2) + '\n', 'utf8');
+  console.log(
+    `Generated ${examples.length} tool call examples -> ${path.relative(process.cwd(), outDir)} (${categories.size} categories, ${apps.length} app files)`,
+  );
 }
 
 main().catch((err) => {

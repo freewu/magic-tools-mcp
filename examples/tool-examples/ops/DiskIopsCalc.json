@@ -1,0 +1,78 @@
+{
+  "app": "DiskIopsCalc",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 8,
+  "examples": [
+    {
+      "tool": "DiskIopsCalc__calcIops",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "description": "计算性能指标",
+      "arguments": {
+        "inp": {}
+      }
+    },
+    {
+      "tool": "DiskIopsCalc__calcLayout",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "description": "计算阵列结构 (数据盘 / 校验盘 / 热备与并行度)",
+      "arguments": {
+        "level": {},
+        "disks": 1,
+        "capGb": 1,
+        "groupSize": 16
+      }
+    },
+    {
+      "tool": "DiskIopsCalc__formatCapGb",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "arguments": {
+        "gb": 1
+      }
+    },
+    {
+      "tool": "DiskIopsCalc__formatHours",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "arguments": {
+        "h": 1
+      }
+    },
+    {
+      "tool": "DiskIopsCalc__formatIops",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "DiskIopsCalc__formatLatency",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "arguments": {
+        "ms": 1
+      }
+    },
+    {
+      "tool": "DiskIopsCalc__formatNumber",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "arguments": {
+        "v": 1
+      }
+    },
+    {
+      "tool": "DiskIopsCalc__validateIops",
+      "app": "DiskIopsCalc",
+      "category": "运维",
+      "description": "校验输入, 返回错误文案列表",
+      "arguments": {
+        "inp": {}
+      }
+    }
+  ]
+}

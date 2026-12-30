@@ -1,0 +1,26 @@
+{
+  "app": "DnsRecordCheck",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "DnsRecordCheck__checkDnsRecords",
+      "app": "DnsRecordCheck",
+      "category": "网络",
+      "description": "解析并校验 DNS zone 记录行",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "DnsRecordCheck__isValidHostname",
+      "app": "DnsRecordCheck",
+      "category": "网络",
+      "description": "校验带点域名 (允许 _, 通配符, 根 @)",
+      "arguments": {
+        "value": "hello world"
+      }
+    }
+  ]
+}

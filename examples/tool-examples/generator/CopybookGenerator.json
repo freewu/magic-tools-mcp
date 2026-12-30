@@ -1,0 +1,299 @@
+{
+  "app": "CopybookGenerator",
+  "category": "generator",
+  "categoryLabel": "生成",
+  "toolCount": 30,
+  "examples": [
+    {
+      "tool": "CopybookGenerator__buildGridHtml",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "整张格子 HTML (含辅助线与文字)",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "CopybookGenerator__buildGuideSvg",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "格内辅助线 (米字 / 十字 / 回宫), 返回 SVG; 作文格无辅助线",
+      "arguments": {
+        "style": {},
+        "color": "test",
+        "cell": 1
+      }
+    },
+    {
+      "tool": "CopybookGenerator__buildPageHtml",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "一页 HTML (一个 `.pg`)",
+      "arguments": {
+        "o": {},
+        "page": 1,
+        "total": 1
+      }
+    },
+    {
+      "tool": "CopybookGenerator__buildSheetCss",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "版式样式 (含 A4 页面基础样式); 自定义字体时附加 @font-face",
+      "arguments": {}
+    },
+    {
+      "tool": "CopybookGenerator__buildSheetHtml",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "完整 body 片段 (打印用)",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "CopybookGenerator__buildSheetPages",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "全部打印页 (每项一页 HTML)",
+      "arguments": {
+        "o": {}
+      }
+    },
+    {
+      "tool": "CopybookGenerator__cellSizeMm",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "单格边长 (mm): 由可用宽高、行列数与格间距取小者, 精确到 0.1mm",
+      "arguments": {
+        "cols": 1,
+        "rows": 1
+      }
+    },
+    {
+      "tool": "CopybookGenerator__cellStyle",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "一个格子的内联样式。 无间隔时只画上 / 左边线 (末列与末行补右边线 / 下边线), 相邻格共用一条线避免重叠加粗; 有间隔时格子彼此分离, 每格都画完整的四边。",
+      "arguments": {
+        "cols": 1,
+        "rows": 1,
+        "r": 1,
+        "c": 1,
+        "cell": 1,
+        "color": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__cellsPerPage",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "cols": 1,
+        "rows": 1
+      }
+    },
+    {
+      "tool": "CopybookGenerator__defaultGridOf",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "style": {}
+      }
+    },
+    {
+      "tool": "CopybookGenerator__fill",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "模板变量填充: {a} / {b} 形式",
+      "arguments": {
+        "tpl": "test",
+        "vars": "42"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__fillChars",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "生成一页所需的字符序列: 不足时按需循环或留空。 返回长度固定为 count 的数组, null 表示该格不显示文字。",
+      "arguments": {
+        "chars": [
+          "a",
+          "b"
+        ],
+        "count": 5,
+        "loop": true
+      }
+    },
+    {
+      "tool": "CopybookGenerator__fillCharsByRow",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "按行填充: 同一行重复同一个字, 第 N 行用第 N 个字 (字帖常见的「一行练一个字」)。 行数超过字数时, loop 决定是回到开头循环还是留空。",
+      "arguments": {
+        "chars": [
+          "a",
+          "b"
+        ],
+        "cols": 1,
+        "rows": 1,
+        "pages": 1,
+        "loop": true
+      }
+    },
+    {
+      "tool": "CopybookGenerator__fontFamilyOf",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "字体名 -> CSS font-family",
+      "arguments": {
+        "label": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__fontStack",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "预览 / 打印共用的字体栈 (自定义字体优先)",
+      "arguments": {
+        "label": "test",
+        "custom": true
+      }
+    },
+    {
+      "tool": "CopybookGenerator__gridSizeMm",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "网格整体尺寸 (mm): 计入格间距 (格数 - 1 个空隙)",
+      "arguments": {
+        "cols": 1,
+        "rows": 1
+      }
+    },
+    {
+      "tool": "CopybookGenerator__inkNudge",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "把墨迹偏移换算成 CSS transform (mm), 使墨迹中心落到格子中心",
+      "arguments": {
+        "off": {},
+        "fontSizeMm": 16
+      }
+    },
+    {
+      "tool": "CopybookGenerator__measureInkOffsets",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "实测每个字的墨迹中心相对 em 框中心的偏移, 供格子里做视觉居中。 楷体等中文字体的字形在 em 框里并非几何居中 (实测楷体「落」偏右约 7% em, 华文楷体更明显), 只用 flex 居中会让字整体偏右 / 偏下, 米字格十字就不再穿过字的中心。 无 canvas 环境 (jsdom / 老浏览器) 返回空表 → 退化为按 em 框居中。",
+      "arguments": {
+        "fontFamily": "test",
+        "chars": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeCols",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeFont",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeGap",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeLine",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeLoop",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeMode",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizePages",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeRows",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__normalizeStyle",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__pageChunks",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "把字符序列按页切开",
+      "arguments": {
+        "filled": [],
+        "per": 1,
+        "pages": 1
+      }
+    },
+    {
+      "tool": "CopybookGenerator__splitChars",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "description": "按「字」拆分: 去掉空白与全角空格, 代理对 (emoji 等) 保持完整",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "CopybookGenerator__totalCells",
+      "app": "CopybookGenerator",
+      "category": "生成",
+      "arguments": {
+        "cols": 1,
+        "rows": 1,
+        "pages": 1
+      }
+    }
+  ]
+}

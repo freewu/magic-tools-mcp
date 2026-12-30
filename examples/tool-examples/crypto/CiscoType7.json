@@ -1,0 +1,24 @@
+{
+  "app": "CiscoType7",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "CiscoType7__decryptType7",
+      "app": "CiscoType7",
+      "category": "加密",
+      "arguments": {
+        "type7": "0C0D121E0703"
+      }
+    },
+    {
+      "tool": "CiscoType7__encryptType7",
+      "app": "CiscoType7",
+      "category": "加密",
+      "arguments": {
+        "plain": "hello world"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1668 @@
+{
+  "note": "arguments 为按参数名/类型推导的最小必填参数示例；可选参数已省略，真实领域输入（地址、文件、token 等）可按需替换。",
+  "toolCount": 1978,
+  "categoryCount": 13,
+  "categories": [
+    {
+      "key": "meta",
+      "label": "元工具",
+      "dir": "meta",
+      "toolCount": 4,
+      "appCount": 1
+    },
+    {
+      "key": "crypto",
+      "label": "加密",
+      "dir": "crypto",
+      "toolCount": 154,
+      "appCount": 23
+    },
+    {
+      "key": "network",
+      "label": "网络",
+      "dir": "network",
+      "toolCount": 75,
+      "appCount": 30
+    },
+    {
+      "key": "image",
+      "label": "图片",
+      "dir": "image",
+      "toolCount": 235,
+      "appCount": 19
+    },
+    {
+      "key": "misc",
+      "label": "其他",
+      "dir": "misc",
+      "toolCount": 284,
+      "appCount": 24
+    },
+    {
+      "key": "convert",
+      "label": "转换",
+      "dir": "convert",
+      "toolCount": 147,
+      "appCount": 21
+    },
+    {
+      "key": "value-calc",
+      "label": "计算",
+      "dir": "value-calc",
+      "toolCount": 78,
+      "appCount": 15
+    },
+    {
+      "key": "codec",
+      "label": "编码",
+      "dir": "codec",
+      "toolCount": 59,
+      "appCount": 13
+    },
+    {
+      "key": "ops",
+      "label": "运维",
+      "dir": "ops",
+      "toolCount": 178,
+      "appCount": 27
+    },
+    {
+      "key": "generator",
+      "label": "生成",
+      "dir": "generator",
+      "toolCount": 213,
+      "appCount": 16
+    },
+    {
+      "key": "webmaster",
+      "label": "站长",
+      "dir": "webmaster",
+      "toolCount": 104,
+      "appCount": 13
+    },
+    {
+      "key": "formatter",
+      "label": "格式化",
+      "dir": "formatter",
+      "toolCount": 95,
+      "appCount": 12
+    },
+    {
+      "key": "game",
+      "label": "游戏",
+      "dir": "game",
+      "toolCount": 352,
+      "appCount": 10
+    }
+  ],
+  "apps": [
+    {
+      "app": "meta",
+      "category": "meta",
+      "categoryLabel": "元工具",
+      "file": "meta/meta.json",
+      "toolCount": 4
+    },
+    {
+      "app": "AESCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/AESCrypto.json",
+      "toolCount": 6
+    },
+    {
+      "app": "AclTool",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/AclTool.json",
+      "toolCount": 3
+    },
+    {
+      "app": "AppIconGenerator",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/AppIconGenerator.json",
+      "toolCount": 2
+    },
+    {
+      "app": "AppStore",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/AppStore.json",
+      "toolCount": 2
+    },
+    {
+      "app": "AreaConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/AreaConvert.json",
+      "toolCount": 4
+    },
+    {
+      "app": "AsCheck",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/AsCheck.json",
+      "toolCount": 5
+    },
+    {
+      "app": "AsciiImageGenerator",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/AsciiImageGenerator.json",
+      "toolCount": 4
+    },
+    {
+      "app": "AsciiTextArt",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/AsciiTextArt.json",
+      "toolCount": 4
+    },
+    {
+      "app": "BCCCheck",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/BCCCheck.json",
+      "toolCount": 10
+    },
+    {
+      "app": "BCDCodec",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/BCDCodec.json",
+      "toolCount": 2
+    },
+    {
+      "app": "BDPCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/BDPCalc.json",
+      "toolCount": 6
+    },
+    {
+      "app": "BOMCheck",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/BOMCheck.json",
+      "toolCount": 14
+    },
+    {
+      "app": "BackupWindowCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/BackupWindowCalc.json",
+      "toolCount": 6
+    },
+    {
+      "app": "BarcodeGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/BarcodeGenerator.json",
+      "toolCount": 4
+    },
+    {
+      "app": "Base58Codec",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/Base58Codec.json",
+      "toolCount": 2
+    },
+    {
+      "app": "Base64",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/Base64.json",
+      "toolCount": 4
+    },
+    {
+      "app": "Base64Image",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/Base64Image.json",
+      "toolCount": 2
+    },
+    {
+      "app": "BaseXCodec",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/BaseXCodec.json",
+      "toolCount": 2
+    },
+    {
+      "app": "BasicAuthCodec",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/BasicAuthCodec.json",
+      "toolCount": 4
+    },
+    {
+      "app": "BcryptCalc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/BcryptCalc.json",
+      "toolCount": 4
+    },
+    {
+      "app": "BeadPatternGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/BeadPatternGenerator.json",
+      "toolCount": 21
+    },
+    {
+      "app": "BitrateCalc",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/BitrateCalc.json",
+      "toolCount": 4
+    },
+    {
+      "app": "BlowfishCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/BlowfishCrypto.json",
+      "toolCount": 9
+    },
+    {
+      "app": "BrowserFingerprint",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/BrowserFingerprint.json",
+      "toolCount": 5
+    },
+    {
+      "app": "ByteConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/ByteConvert.json",
+      "toolCount": 5
+    },
+    {
+      "app": "CIDRCalc",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/CIDRCalc.json",
+      "toolCount": 6
+    },
+    {
+      "app": "CMACCalc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/CMACCalc.json",
+      "toolCount": 5
+    },
+    {
+      "app": "CRCCheck",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/CRCCheck.json",
+      "toolCount": 7
+    },
+    {
+      "app": "CSRGenerator",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/CSRGenerator.json",
+      "toolCount": 23
+    },
+    {
+      "app": "CaesarCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/CaesarCrypto.json",
+      "toolCount": 3
+    },
+    {
+      "app": "CertificateGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/CertificateGenerator.json",
+      "toolCount": 13
+    },
+    {
+      "app": "ChaCha20Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/ChaCha20Crypto.json",
+      "toolCount": 9
+    },
+    {
+      "app": "ChatGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/ChatGenerator.json",
+      "toolCount": 33
+    },
+    {
+      "app": "Chmod",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/Chmod.json",
+      "toolCount": 7
+    },
+    {
+      "app": "CidrOverlap",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/CidrOverlap.json",
+      "toolCount": 2
+    },
+    {
+      "app": "CidrVisualizer",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/CidrVisualizer.json",
+      "toolCount": 1
+    },
+    {
+      "app": "CiscoType7",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/CiscoType7.json",
+      "toolCount": 2
+    },
+    {
+      "app": "CnEnSpacing",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/CnEnSpacing.json",
+      "toolCount": 1
+    },
+    {
+      "app": "CodeShot",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/CodeShot.json",
+      "toolCount": 2
+    },
+    {
+      "app": "Color",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/Color.json",
+      "toolCount": 7
+    },
+    {
+      "app": "ColorConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/ColorConvert.json",
+      "toolCount": 5
+    },
+    {
+      "app": "ComplementCalc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/ComplementCalc.json",
+      "toolCount": 7
+    },
+    {
+      "app": "ConfigConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/ConfigConvert.json",
+      "toolCount": 11
+    },
+    {
+      "app": "ConfigGenerator",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/ConfigGenerator.json",
+      "toolCount": 4
+    },
+    {
+      "app": "CookieAnalyzer",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/CookieAnalyzer.json",
+      "toolCount": 5
+    },
+    {
+      "app": "CopybookGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/CopybookGenerator.json",
+      "toolCount": 30
+    },
+    {
+      "app": "CronRules",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/CronRules.json",
+      "toolCount": 10
+    },
+    {
+      "app": "DESCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/DESCrypto.json",
+      "toolCount": 5
+    },
+    {
+      "app": "DhcpPool",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/DhcpPool.json",
+      "toolCount": 3
+    },
+    {
+      "app": "DiskIopsCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/DiskIopsCalc.json",
+      "toolCount": 8
+    },
+    {
+      "app": "DiskWatermark",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/DiskWatermark.json",
+      "toolCount": 5
+    },
+    {
+      "app": "DistanceConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/DistanceConvert.json",
+      "toolCount": 4
+    },
+    {
+      "app": "DmesgFilter",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/DmesgFilter.json",
+      "toolCount": 8
+    },
+    {
+      "app": "DnsQuery",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/DnsQuery.json",
+      "toolCount": 9
+    },
+    {
+      "app": "DnsRecordCheck",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/DnsRecordCheck.json",
+      "toolCount": 2
+    },
+    {
+      "app": "DofCalc",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/DofCalc.json",
+      "toolCount": 4
+    },
+    {
+      "app": "DotMatrixFont",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/DotMatrixFont.json",
+      "toolCount": 6
+    },
+    {
+      "app": "DownloadLinkConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/DownloadLinkConvert.json",
+      "toolCount": 2
+    },
+    {
+      "app": "Fail2banGenerator",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/Fail2banGenerator.json",
+      "toolCount": 10
+    },
+    {
+      "app": "FakeMeeting",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/FakeMeeting.json",
+      "toolCount": 11
+    },
+    {
+      "app": "FileDiff",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/FileDiff.json",
+      "toolCount": 4
+    },
+    {
+      "app": "FirewallGenerator",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/FirewallGenerator.json",
+      "toolCount": 7
+    },
+    {
+      "app": "FreeCell",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/FreeCell.json",
+      "toolCount": 42
+    },
+    {
+      "app": "FstabGen",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/FstabGen.json",
+      "toolCount": 4
+    },
+    {
+      "app": "GPSConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/GPSConvert.json",
+      "toolCount": 7
+    },
+    {
+      "app": "Game2048",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/Game2048.json",
+      "toolCount": 30
+    },
+    {
+      "app": "GameBoy",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/GameBoy.json",
+      "toolCount": 44
+    },
+    {
+      "app": "GifGenerator",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/GifGenerator.json",
+      "toolCount": 20
+    },
+    {
+      "app": "GifSplit",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/GifSplit.json",
+      "toolCount": 14
+    },
+    {
+      "app": "GitignoreGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/GitignoreGenerator.json",
+      "toolCount": 8
+    },
+    {
+      "app": "GridPaper",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/GridPaper.json",
+      "toolCount": 19
+    },
+    {
+      "app": "GzipCodec",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/GzipCodec.json",
+      "toolCount": 13
+    },
+    {
+      "app": "HKDFCalc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/HKDFCalc.json",
+      "toolCount": 8
+    },
+    {
+      "app": "Hash",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/Hash.json",
+      "toolCount": 4
+    },
+    {
+      "app": "HillCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/HillCrypto.json",
+      "toolCount": 4
+    },
+    {
+      "app": "HmacHash",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/HmacHash.json",
+      "toolCount": 1
+    },
+    {
+      "app": "HtmlFormat",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/HtmlFormat.json",
+      "toolCount": 5
+    },
+    {
+      "app": "HtmlStripText",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/HtmlStripText.json",
+      "toolCount": 2
+    },
+    {
+      "app": "HtpasswdGenerator",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/HtpasswdGenerator.json",
+      "toolCount": 9
+    },
+    {
+      "app": "IPConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/IPConvert.json",
+      "toolCount": 13
+    },
+    {
+      "app": "IcoGenerator",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/IcoGenerator.json",
+      "toolCount": 2
+    },
+    {
+      "app": "ImageColor",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageColor.json",
+      "toolCount": 20
+    },
+    {
+      "app": "ImageColorPicker",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageColorPicker.json",
+      "toolCount": 10
+    },
+    {
+      "app": "ImageGrayscale",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageGrayscale.json",
+      "toolCount": 12
+    },
+    {
+      "app": "ImageNegative",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageNegative.json",
+      "toolCount": 4
+    },
+    {
+      "app": "ImageResize",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageResize.json",
+      "toolCount": 29
+    },
+    {
+      "app": "ImageSharpen",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageSharpen.json",
+      "toolCount": 7
+    },
+    {
+      "app": "ImageSplit",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageSplit.json",
+      "toolCount": 19
+    },
+    {
+      "app": "ImageToSvg",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageToSvg.json",
+      "toolCount": 10
+    },
+    {
+      "app": "ImageWatermark",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ImageWatermark.json",
+      "toolCount": 41
+    },
+    {
+      "app": "IpCheck",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/IpCheck.json",
+      "toolCount": 2
+    },
+    {
+      "app": "IpProtocol",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/IpProtocol.json",
+      "toolCount": 2
+    },
+    {
+      "app": "IpSort",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/IpSort.json",
+      "toolCount": 2
+    },
+    {
+      "app": "IpSubnetCalc",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/IpSubnetCalc.json",
+      "toolCount": 4
+    },
+    {
+      "app": "Ipam",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/Ipam.json",
+      "toolCount": 2
+    },
+    {
+      "app": "IptablesRules",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/IptablesRules.json",
+      "toolCount": 13
+    },
+    {
+      "app": "Ipv6Subnet",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/Ipv6Subnet.json",
+      "toolCount": 1
+    },
+    {
+      "app": "JSON5Formatter",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/JSON5Formatter.json",
+      "toolCount": 4
+    },
+    {
+      "app": "JSONLConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/JSONLConvert.json",
+      "toolCount": 6
+    },
+    {
+      "app": "JWTDecoder",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/JWTDecoder.json",
+      "toolCount": 5
+    },
+    {
+      "app": "JsFormatter",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/JsFormatter.json",
+      "toolCount": 17
+    },
+    {
+      "app": "JsonFormatter",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/JsonFormatter.json",
+      "toolCount": 4
+    },
+    {
+      "app": "K8sResourceCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/K8sResourceCalc.json",
+      "toolCount": 8
+    },
+    {
+      "app": "KMACCalc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/KMACCalc.json",
+      "toolCount": 7
+    },
+    {
+      "app": "KeccakHash",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/KeccakHash.json",
+      "toolCount": 1
+    },
+    {
+      "app": "KeyboardKeyInfo",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/KeyboardKeyInfo.json",
+      "toolCount": 6
+    },
+    {
+      "app": "KeywordDensity",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/KeywordDensity.json",
+      "toolCount": 7
+    },
+    {
+      "app": "LRCCheck",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/LRCCheck.json",
+      "toolCount": 11
+    },
+    {
+      "app": "LVMCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/LVMCalc.json",
+      "toolCount": 5
+    },
+    {
+      "app": "LatLngConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/LatLngConvert.json",
+      "toolCount": 11
+    },
+    {
+      "app": "LineCount",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/LineCount.json",
+      "toolCount": 2
+    },
+    {
+      "app": "LlmVram",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/LlmVram.json",
+      "toolCount": 13
+    },
+    {
+      "app": "LogCapacityCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/LogCapacityCalc.json",
+      "toolCount": 9
+    },
+    {
+      "app": "LsblkParser",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/LsblkParser.json",
+      "toolCount": 5
+    },
+    {
+      "app": "MacTool",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/MacTool.json",
+      "toolCount": 3
+    },
+    {
+      "app": "MarkdownEditor",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/MarkdownEditor.json",
+      "toolCount": 6
+    },
+    {
+      "app": "MaskBatch",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/MaskBatch.json",
+      "toolCount": 2
+    },
+    {
+      "app": "MaskBinary",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/MaskBinary.json",
+      "toolCount": 2
+    },
+    {
+      "app": "MaskNumberline",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/MaskNumberline.json",
+      "toolCount": 2
+    },
+    {
+      "app": "MediaInfo",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/MediaInfo.json",
+      "toolCount": 10
+    },
+    {
+      "app": "MermaidEditor",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/MermaidEditor.json",
+      "toolCount": 18
+    },
+    {
+      "app": "Metronome",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/Metronome.json",
+      "toolCount": 24
+    },
+    {
+      "app": "MindMap",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/MindMap.json",
+      "toolCount": 14
+    },
+    {
+      "app": "Minesweeper",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/Minesweeper.json",
+      "toolCount": 36
+    },
+    {
+      "app": "MockData",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/MockData.json",
+      "toolCount": 15
+    },
+    {
+      "app": "MorseCodec",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/MorseCodec.json",
+      "toolCount": 8
+    },
+    {
+      "app": "MtrQuery",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/MtrQuery.json",
+      "toolCount": 21
+    },
+    {
+      "app": "MtuFragment",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/MtuFragment.json",
+      "toolCount": 1
+    },
+    {
+      "app": "NVRCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/NVRCalc.json",
+      "toolCount": 4
+    },
+    {
+      "app": "NesEmulator",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/NesEmulator.json",
+      "toolCount": 36
+    },
+    {
+      "app": "NginxConfig",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/NginxConfig.json",
+      "toolCount": 11
+    },
+    {
+      "app": "NumberConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/NumberConvert.json",
+      "toolCount": 2
+    },
+    {
+      "app": "OTPGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/OTPGenerator.json",
+      "toolCount": 8
+    },
+    {
+      "app": "PBKDF2Calc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/PBKDF2Calc.json",
+      "toolCount": 3
+    },
+    {
+      "app": "PPICalc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/PPICalc.json",
+      "toolCount": 1
+    },
+    {
+      "app": "PacketHeader",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/PacketHeader.json",
+      "toolCount": 7
+    },
+    {
+      "app": "PasswordGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/PasswordGenerator.json",
+      "toolCount": 3
+    },
+    {
+      "app": "PinyinConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/PinyinConvert.json",
+      "toolCount": 3
+    },
+    {
+      "app": "PixelArt",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/PixelArt.json",
+      "toolCount": 23
+    },
+    {
+      "app": "PlaceholderImage",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/PlaceholderImage.json",
+      "toolCount": 7
+    },
+    {
+      "app": "Pomodoro",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/Pomodoro.json",
+      "toolCount": 23
+    },
+    {
+      "app": "PortDuplex",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/PortDuplex.json",
+      "toolCount": 3
+    },
+    {
+      "app": "Punycode",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/Punycode.json",
+      "toolCount": 4
+    },
+    {
+      "app": "QRCodeGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/QRCodeGenerator.json",
+      "toolCount": 4
+    },
+    {
+      "app": "QrDecode",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/QrDecode.json",
+      "toolCount": 20
+    },
+    {
+      "app": "QuotaPlanner",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/QuotaPlanner.json",
+      "toolCount": 7
+    },
+    {
+      "app": "RAIDCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/RAIDCalc.json",
+      "toolCount": 5
+    },
+    {
+      "app": "RC2Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/RC2Crypto.json",
+      "toolCount": 9
+    },
+    {
+      "app": "RC4Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/RC4Crypto.json",
+      "toolCount": 2
+    },
+    {
+      "app": "RC5Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/RC5Crypto.json",
+      "toolCount": 9
+    },
+    {
+      "app": "RC6Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/RC6Crypto.json",
+      "toolCount": 9
+    },
+    {
+      "app": "RMBConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/RMBConvert.json",
+      "toolCount": 1
+    },
+    {
+      "app": "RSACrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/RSACrypto.json",
+      "toolCount": 13
+    },
+    {
+      "app": "RabbitCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/RabbitCrypto.json",
+      "toolCount": 3
+    },
+    {
+      "app": "RailFenceCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/RailFenceCrypto.json",
+      "toolCount": 2
+    },
+    {
+      "app": "RegexTester",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/RegexTester.json",
+      "toolCount": 7
+    },
+    {
+      "app": "RobotsTxtGenerator",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/RobotsTxtGenerator.json",
+      "toolCount": 2
+    },
+    {
+      "app": "RomanNumeral",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/RomanNumeral.json",
+      "toolCount": 3
+    },
+    {
+      "app": "RouteDraw",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/RouteDraw.json",
+      "toolCount": 3
+    },
+    {
+      "app": "RoutePriority",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/RoutePriority.json",
+      "toolCount": 3
+    },
+    {
+      "app": "RouteSum",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/RouteSum.json",
+      "toolCount": 1
+    },
+    {
+      "app": "SHA3Hash",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/SHA3Hash.json",
+      "toolCount": 1
+    },
+    {
+      "app": "SM2Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/SM2Crypto.json",
+      "toolCount": 9
+    },
+    {
+      "app": "SM4Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/SM4Crypto.json",
+      "toolCount": 12
+    },
+    {
+      "app": "SM9Crypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/SM9Crypto.json",
+      "toolCount": 16
+    },
+    {
+      "app": "SQLFormatter",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/SQLFormatter.json",
+      "toolCount": 1
+    },
+    {
+      "app": "SSHKeyGen",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/SSHKeyGen.json",
+      "toolCount": 5
+    },
+    {
+      "app": "SchulteGrid",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/SchulteGrid.json",
+      "toolCount": 18
+    },
+    {
+      "app": "ScreenRecorder",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/ScreenRecorder.json",
+      "toolCount": 20
+    },
+    {
+      "app": "ScryptCalc",
+      "category": "value-calc",
+      "categoryLabel": "计算",
+      "file": "value-calc/ScryptCalc.json",
+      "toolCount": 8
+    },
+    {
+      "app": "SegaEmulator",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/SegaEmulator.json",
+      "toolCount": 25
+    },
+    {
+      "app": "SensitiveWord",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/SensitiveWord.json",
+      "toolCount": 28
+    },
+    {
+      "app": "ShieldBadgeGenerator",
+      "category": "image",
+      "categoryLabel": "图片",
+      "file": "image/ShieldBadgeGenerator.json",
+      "toolCount": 7
+    },
+    {
+      "app": "SitemapCheck",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/SitemapCheck.json",
+      "toolCount": 3
+    },
+    {
+      "app": "Snake",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/Snake.json",
+      "toolCount": 24
+    },
+    {
+      "app": "SpeedConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/SpeedConvert.json",
+      "toolCount": 4
+    },
+    {
+      "app": "SpiderSolitaire",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/SpiderSolitaire.json",
+      "toolCount": 43
+    },
+    {
+      "app": "SshdGen",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/SshdGen.json",
+      "toolCount": 3
+    },
+    {
+      "app": "SubnetBits",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/SubnetBits.json",
+      "toolCount": 1
+    },
+    {
+      "app": "SubnetCheatSheet",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/SubnetCheatSheet.json",
+      "toolCount": 2
+    },
+    {
+      "app": "SubnetTool",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/SubnetTool.json",
+      "toolCount": 2
+    },
+    {
+      "app": "SubtitleConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/SubtitleConvert.json",
+      "toolCount": 14
+    },
+    {
+      "app": "SubtitleShift",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/SubtitleShift.json",
+      "toolCount": 13
+    },
+    {
+      "app": "SudoersGenerator",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/SudoersGenerator.json",
+      "toolCount": 8
+    },
+    {
+      "app": "Sudoku",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/Sudoku.json",
+      "toolCount": 38
+    },
+    {
+      "app": "SudokuGenerator",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/SudokuGenerator.json",
+      "toolCount": 24
+    },
+    {
+      "app": "SvgFormat",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/SvgFormat.json",
+      "toolCount": 2
+    },
+    {
+      "app": "SysctlGen",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/SysctlGen.json",
+      "toolCount": 5
+    },
+    {
+      "app": "SystemdGen",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/SystemdGen.json",
+      "toolCount": 5
+    },
+    {
+      "app": "TEACrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/TEACrypto.json",
+      "toolCount": 5
+    },
+    {
+      "app": "TcRules",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/TcRules.json",
+      "toolCount": 5
+    },
+    {
+      "app": "Teleprompter",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/Teleprompter.json",
+      "toolCount": 28
+    },
+    {
+      "app": "TemperatureConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/TemperatureConvert.json",
+      "toolCount": 18
+    },
+    {
+      "app": "Tetris",
+      "category": "game",
+      "categoryLabel": "游戏",
+      "file": "game/Tetris.json",
+      "toolCount": 34
+    },
+    {
+      "app": "Time",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/Time.json",
+      "toolCount": 19
+    },
+    {
+      "app": "TreePathConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/TreePathConvert.json",
+      "toolCount": 7
+    },
+    {
+      "app": "TripleDESCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/TripleDESCrypto.json",
+      "toolCount": 5
+    },
+    {
+      "app": "URL",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/URL.json",
+      "toolCount": 5
+    },
+    {
+      "app": "UUencode",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/UUencode.json",
+      "toolCount": 4
+    },
+    {
+      "app": "UmaskCalc",
+      "category": "ops",
+      "categoryLabel": "运维",
+      "file": "ops/UmaskCalc.json",
+      "toolCount": 6
+    },
+    {
+      "app": "Unicode",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/Unicode.json",
+      "toolCount": 2
+    },
+    {
+      "app": "UrlExtract",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/UrlExtract.json",
+      "toolCount": 5
+    },
+    {
+      "app": "UserAgentParser",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/UserAgentParser.json",
+      "toolCount": 3
+    },
+    {
+      "app": "VditorMarkdown",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/VditorMarkdown.json",
+      "toolCount": 17
+    },
+    {
+      "app": "VigenereCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/VigenereCrypto.json",
+      "toolCount": 3
+    },
+    {
+      "app": "VlanCheck",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/VlanCheck.json",
+      "toolCount": 2
+    },
+    {
+      "app": "VlanPlanner",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/VlanPlanner.json",
+      "toolCount": 3
+    },
+    {
+      "app": "VlanVisualizer",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/VlanVisualizer.json",
+      "toolCount": 2
+    },
+    {
+      "app": "VlsmCalc",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/VlsmCalc.json",
+      "toolCount": 4
+    },
+    {
+      "app": "VolumeConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/VolumeConvert.json",
+      "toolCount": 4
+    },
+    {
+      "app": "WebSocketDebug",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/WebSocketDebug.json",
+      "toolCount": 7
+    },
+    {
+      "app": "WebTDKCheck",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/WebTDKCheck.json",
+      "toolCount": 6
+    },
+    {
+      "app": "WeightConvert",
+      "category": "convert",
+      "categoryLabel": "转换",
+      "file": "convert/WeightConvert.json",
+      "toolCount": 4
+    },
+    {
+      "app": "Whiteboard",
+      "category": "generator",
+      "categoryLabel": "生成",
+      "file": "generator/Whiteboard.json",
+      "toolCount": 5
+    },
+    {
+      "app": "WhoisQuery",
+      "category": "webmaster",
+      "categoryLabel": "站长",
+      "file": "webmaster/WhoisQuery.json",
+      "toolCount": 13
+    },
+    {
+      "app": "WildcardMask",
+      "category": "network",
+      "categoryLabel": "网络",
+      "file": "network/WildcardMask.json",
+      "toolCount": 3
+    },
+    {
+      "app": "XTEACrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/XTEACrypto.json",
+      "toolCount": 5
+    },
+    {
+      "app": "XXTEACrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/XXTEACrypto.json",
+      "toolCount": 5
+    },
+    {
+      "app": "XXencode",
+      "category": "codec",
+      "categoryLabel": "编码",
+      "file": "codec/XXencode.json",
+      "toolCount": 4
+    },
+    {
+      "app": "XmlFormatter",
+      "category": "formatter",
+      "categoryLabel": "格式化",
+      "file": "formatter/XmlFormatter.json",
+      "toolCount": 6
+    },
+    {
+      "app": "ZipCompress",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/ZipCompress.json",
+      "toolCount": 6
+    },
+    {
+      "app": "ZipExtract",
+      "category": "misc",
+      "categoryLabel": "其他",
+      "file": "misc/ZipExtract.json",
+      "toolCount": 13
+    },
+    {
+      "app": "ZucCrypto",
+      "category": "crypto",
+      "categoryLabel": "加密",
+      "file": "crypto/ZucCrypto.json",
+      "toolCount": 9
+    }
+  ]
+}

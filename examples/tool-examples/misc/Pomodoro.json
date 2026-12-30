@@ -1,0 +1,195 @@
+{
+  "app": "Pomodoro",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 23,
+  "examples": [
+    {
+      "tool": "Pomodoro__bgImageOf",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "opts": {},
+        "phase": {}
+      }
+    },
+    {
+      "tool": "Pomodoro__clampBlur",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__clampDim",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__clampMinutes",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test",
+        "def": 1
+      }
+    },
+    {
+      "tool": "Pomodoro__clampRepeat",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__clampRounds",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__clampVolume",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__formatClock",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Pomodoro__isSameOptions",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "Pomodoro__isToggleKey",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "Pomodoro__isTypingTarget",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "Pomodoro__nextPhaseOf",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "current": {}
+      }
+    },
+    {
+      "tool": "Pomodoro__normalizeBackground",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__normalizeBgMode",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__normalizeHex",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test",
+        "fallback": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__normalizeImageUrl",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__normalizeOptions",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "Pomodoro__normalizeSound",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Pomodoro__patchDefaultOptions",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "Pomodoro__phaseSeconds",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "phase": {},
+        "opts": {}
+      }
+    },
+    {
+      "tool": "Pomodoro__remainingOf",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "deadlineMs": 1,
+        "nowMs": 1
+      }
+    },
+    {
+      "tool": "Pomodoro__shouldLongBreak",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {
+        "completedFocusInCycle": 1,
+        "roundsBeforeLong": 1
+      }
+    },
+    {
+      "tool": "Pomodoro__trySetDefaultOptions",
+      "app": "Pomodoro",
+      "category": "其他",
+      "arguments": {}
+    }
+  ]
+}

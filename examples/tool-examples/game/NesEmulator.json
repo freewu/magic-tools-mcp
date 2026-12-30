@@ -1,0 +1,290 @@
+{
+  "app": "NesEmulator",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 36,
+  "examples": [
+    {
+      "tool": "NesEmulator__buildKeyLookup",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__clearQuickSave",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "NesEmulator__cloneKeys",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__decodeSaveState",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "NesEmulator__encodeSaveState",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "json": "{\"name\":\"magic\",\"enabled\":true}"
+      }
+    },
+    {
+      "tool": "NesEmulator__formatRomSize",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "bytes": 1
+      }
+    },
+    {
+      "tool": "NesEmulator__frameIntervalMs",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "speed": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__gamepadButtonOf",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "index": 0
+      }
+    },
+    {
+      "tool": "NesEmulator__getRecentRoms",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "NesEmulator__hotkeyOf",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "NesEmulator__isRomFileName",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "NesEmulator__isSameOptions",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__isTypingTarget",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__keyDisplayName",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "NesEmulator__keyLabel",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {},
+        "button": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__keyToPadButton",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {},
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "NesEmulator__normalizeKeys",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "NesEmulator__normalizeOptions",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "NesEmulator__normalizePadOpacity",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__normalizeSpeed",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__normalizeVolume",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__padOpacityToAlpha",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__parseRomHeader",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "bytes": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__patchDefaultOptions",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__pushRecentRom",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "list": [],
+        "entry": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__readFileBytes",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "file": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__readFileText",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "file": {}
+      }
+    },
+    {
+      "tool": "NesEmulator__readQuickSave",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "NesEmulator__rebindKey",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "keys": {},
+        "button": {},
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "NesEmulator__romBaseName",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "NesEmulator__saveRecentRoms",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "list": []
+      }
+    },
+    {
+      "tool": "NesEmulator__screenshotFileName",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "romName": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__stateFileName",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "romName": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__timestampSuffix",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "NesEmulator__volumeToGain",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "volume": "test"
+      }
+    },
+    {
+      "tool": "NesEmulator__writeQuickSave",
+      "app": "NesEmulator",
+      "category": "游戏",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

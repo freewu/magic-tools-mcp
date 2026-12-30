@@ -1,0 +1,37 @@
+{
+  "app": "RouteDraw",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "RouteDraw__lookupRoute",
+      "app": "RouteDraw",
+      "category": "网络",
+      "description": "最长前缀匹配: 返回所有匹配项 (按前缀长度降序、度量值升序) 与最佳路由",
+      "arguments": {
+        "destinationText": "test",
+        "routes": []
+      }
+    },
+    {
+      "tool": "RouteDraw__parseRouteLines",
+      "app": "RouteDraw",
+      "category": "网络",
+      "description": "解析路由表行 \"CIDR 下一跳 [度量值] [接口]\"",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "RouteDraw__routePathSteps",
+      "app": "RouteDraw",
+      "category": "网络",
+      "description": "转发路径步骤文本",
+      "arguments": {
+        "dest": "test",
+        "matched": {}
+      }
+    }
+  ]
+}

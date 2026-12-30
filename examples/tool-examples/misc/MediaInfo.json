@@ -1,0 +1,109 @@
+{
+  "app": "MediaInfo",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 10,
+  "examples": [
+    {
+      "tool": "MediaInfo__blobToSource",
+      "app": "MediaInfo",
+      "category": "其他",
+      "description": "把浏览器 File / Blob 包装为 MediaSource (只按需 slice 读取)",
+      "arguments": {
+        "blob": {}
+      }
+    },
+    {
+      "tool": "MediaInfo__buildMkvInfo",
+      "app": "MediaInfo",
+      "category": "其他",
+      "description": "由已解析的 EBML 状态组装结果",
+      "arguments": {
+        "st": {},
+        "fileSize": 16
+      }
+    },
+    {
+      "tool": "MediaInfo__describeColor",
+      "app": "MediaInfo",
+      "category": "其他",
+      "arguments": {
+        "primaries": 1,
+        "transfer": 1,
+        "matrix": 1
+      }
+    },
+    {
+      "tool": "MediaInfo__detectContainer",
+      "app": "MediaInfo",
+      "category": "其他",
+      "arguments": {
+        "head": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "MediaInfo__formatBitrate",
+      "app": "MediaInfo",
+      "category": "其他",
+      "arguments": {
+        "mbps": 1
+      }
+    },
+    {
+      "tool": "MediaInfo__formatBytes",
+      "app": "MediaInfo",
+      "category": "其他",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "MediaInfo__formatDuration",
+      "app": "MediaInfo",
+      "category": "其他",
+      "arguments": {
+        "sec": 1
+      }
+    },
+    {
+      "tool": "MediaInfo__formatFps",
+      "app": "MediaInfo",
+      "category": "其他",
+      "arguments": {
+        "fps": 1
+      }
+    },
+    {
+      "tool": "MediaInfo__parseMediaFile",
+      "app": "MediaInfo",
+      "category": "其他",
+      "description": "解析媒体文件索引 (只读容器索引, 不读画面)",
+      "arguments": {
+        "src": {}
+      }
+    },
+    {
+      "tool": "MediaInfo__parseMoov",
+      "app": "MediaInfo",
+      "category": "其他",
+      "description": "解析 moov box 内容",
+      "arguments": {
+        "moov": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "container": "test",
+        "fileSize": 16
+      }
+    }
+  ]
+}

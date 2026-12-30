@@ -1,0 +1,141 @@
+{
+  "app": "Time",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 19,
+  "examples": [
+    {
+      "tool": "Time__bdtTimeOf",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "utcMs": 1
+      }
+    },
+    {
+      "tool": "Time__daysInMonth",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "year": 2024,
+        "month": 1
+      }
+    },
+    {
+      "tool": "Time__formatDateTime",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "date": {}
+      }
+    },
+    {
+      "tool": "Time__getLastMonth",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getLastMonthBegin",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getLastMonthEnd",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getLastWeek",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getMonthBegin",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getMonthEnd",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getNextMonth",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getNextMonthBegin",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getNextMonthEnd",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__getNextWeek",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "Time__glonassTimeText",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "utcMs": 1
+      }
+    },
+    {
+      "tool": "Time__gpsTimeOf",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "utcMs": 1
+      }
+    },
+    {
+      "tool": "Time__gstTimeOf",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "utcMs": 1
+      }
+    },
+    {
+      "tool": "Time__julianDayOf",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "utcMs": 1
+      }
+    },
+    {
+      "tool": "Time__paddingZero",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "Time__taiMinusUtc",
+      "app": "Time",
+      "category": "转换",
+      "arguments": {
+        "utcMs": 1
+      }
+    }
+  ]
+}

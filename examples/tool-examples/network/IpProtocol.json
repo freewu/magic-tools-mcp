@@ -1,0 +1,26 @@
+{
+  "app": "IpProtocol",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "IpProtocol__lookupProtocol",
+      "app": "IpProtocol",
+      "category": "网络",
+      "description": "按协议号或名称/关键字查询 (空查询返回全部)",
+      "arguments": {
+        "query": "hello world"
+      }
+    },
+    {
+      "tool": "IpProtocol__protocolNameByNumber",
+      "app": "IpProtocol",
+      "category": "网络",
+      "description": "协议号 -> 名称文本",
+      "arguments": {
+        "num": 1
+      }
+    }
+  ]
+}

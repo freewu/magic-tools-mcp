@@ -1,0 +1,55 @@
+{
+  "app": "SysctlGen",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "SysctlGen__applyPreset",
+      "app": "SysctlGen",
+      "category": "运维",
+      "description": "追加预设建议值 (不取消已有选择)",
+      "arguments": {
+        "selected": {},
+        "preset": {}
+      }
+    },
+    {
+      "tool": "SysctlGen__buildSysctlCommand",
+      "app": "SysctlGen",
+      "category": "运维",
+      "description": "生成 sysctl -w 命令",
+      "arguments": {
+        "selected": {}
+      }
+    },
+    {
+      "tool": "SysctlGen__buildSysctlConfig",
+      "app": "SysctlGen",
+      "category": "运维",
+      "description": "生成 sysctl.d 配置文件内容",
+      "arguments": {
+        "selected": {}
+      }
+    },
+    {
+      "tool": "SysctlGen__validateSelection",
+      "app": "SysctlGen",
+      "category": "运维",
+      "description": "收集全部校验错误",
+      "arguments": {
+        "selected": {}
+      }
+    },
+    {
+      "tool": "SysctlGen__validateSysctlValue",
+      "app": "SysctlGen",
+      "category": "运维",
+      "description": "校验参数值, 返回错误文案或 null",
+      "arguments": {
+        "key": "secret-key",
+        "value": "hello world"
+      }
+    }
+  ]
+}

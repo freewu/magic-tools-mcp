@@ -1,0 +1,48 @@
+{
+  "app": "HtmlFormat",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "HtmlFormat__formatHtml",
+      "app": "HtmlFormat",
+      "category": "格式化",
+      "description": "HTML 代码美化格式化。非法/残缺结构尽量宽容输出; 返回字符串。",
+      "arguments": {
+        "source": "test"
+      }
+    },
+    {
+      "tool": "HtmlFormat__getHtmlIndent",
+      "app": "HtmlFormat",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "HtmlFormat__htmlFileNameOf",
+      "app": "HtmlFormat",
+      "category": "格式化",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "HtmlFormat__htmlTree",
+      "app": "HtmlFormat",
+      "category": "格式化",
+      "description": "把 HTML 解析成结构树: 元素节点标题取开标签原文, 文本节点做单行预览",
+      "arguments": {
+        "source": "test"
+      }
+    },
+    {
+      "tool": "HtmlFormat__setHtmlIndent",
+      "app": "HtmlFormat",
+      "category": "格式化",
+      "arguments": {
+        "v": 1
+      }
+    }
+  ]
+}

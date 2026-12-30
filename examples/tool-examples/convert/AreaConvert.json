@@ -1,0 +1,42 @@
+{
+  "app": "AreaConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "AreaConvert__fromSquareMeter",
+      "app": "AreaConvert",
+      "category": "转换",
+      "arguments": {
+        "m2": {},
+        "type": "test"
+      }
+    },
+    {
+      "tool": "AreaConvert__getTypeList",
+      "app": "AreaConvert",
+      "category": "转换",
+      "arguments": {
+        "ut": "test"
+      }
+    },
+    {
+      "tool": "AreaConvert__getTypePlaceholder",
+      "app": "AreaConvert",
+      "category": "转换",
+      "arguments": {
+        "type": "test"
+      }
+    },
+    {
+      "tool": "AreaConvert__toSquareMeter",
+      "app": "AreaConvert",
+      "category": "转换",
+      "arguments": {
+        "value": {},
+        "type": "test"
+      }
+    }
+  ]
+}

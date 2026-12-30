@@ -1,0 +1,26 @@
+{
+  "app": "MaskBinary",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "MaskBinary__buildMaskBinary",
+      "app": "MaskBinary",
+      "category": "网络",
+      "description": "生成 32 位逐位信息",
+      "arguments": {
+        "cidr": "192.168.1.0/24"
+      }
+    },
+    {
+      "tool": "MaskBinary__prefixForBit",
+      "app": "MaskBinary",
+      "category": "网络",
+      "description": "点击第 index 位 (0 起, 从左到右) 对应的新前缀",
+      "arguments": {
+        "index": 0
+      }
+    }
+  ]
+}

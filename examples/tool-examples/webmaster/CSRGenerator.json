@@ -1,0 +1,257 @@
+{
+  "app": "CSRGenerator",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 23,
+  "examples": [
+    {
+      "tool": "CSRGenerator__assembleCsrDer",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "cri": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "signature": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "CSRGenerator__b64ToBytes",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "b64": "aGVsbG8="
+      }
+    },
+    {
+      "tool": "CSRGenerator__buildCertificationRequestInfo",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "subjectPublicKey": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "subject": {},
+        "sanEntries": []
+      }
+    },
+    {
+      "tool": "CSRGenerator__buildExtensionsDer",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "entries": []
+      }
+    },
+    {
+      "tool": "CSRGenerator__buildSubjectDer",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "subject": {}
+      }
+    },
+    {
+      "tool": "CSRGenerator__bytesToB64",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "CSRGenerator__bytesToHex",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "CSRGenerator__bytesToHexColon",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "CSRGenerator__csrAvailable",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {}
+    },
+    {
+      "tool": "CSRGenerator__defaultSanFor",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "commonName": "test"
+      }
+    },
+    {
+      "tool": "CSRGenerator__derToPem",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "der": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "label": "test"
+      }
+    },
+    {
+      "tool": "CSRGenerator__generateCsr",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "input": {}
+      }
+    },
+    {
+      "tool": "CSRGenerator__ipToBytes",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "CSRGenerator__isDomainName",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "CSRGenerator__isIpAddress",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "s": "test"
+      }
+    },
+    {
+      "tool": "CSRGenerator__parseSanText",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "CSRGenerator__pemToDer",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "pem": "test",
+        "label": "test"
+      }
+    },
+    {
+      "tool": "CSRGenerator__pkcs8ToPkcs1",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "pkcs8": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "CSRGenerator__readTlv",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "buf": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "offset": 1
+      }
+    },
+    {
+      "tool": "CSRGenerator__readTlvBytes",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "buf": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ],
+        "offset": 1
+      }
+    },
+    {
+      "tool": "CSRGenerator__sanLabel",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "CSRGenerator__subjectLineOf",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "subject": {}
+      }
+    },
+    {
+      "tool": "CSRGenerator__validateCsrInput",
+      "app": "CSRGenerator",
+      "category": "站长",
+      "arguments": {
+        "input": {}
+      }
+    }
+  ]
+}

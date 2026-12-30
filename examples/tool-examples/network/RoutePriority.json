@@ -1,0 +1,39 @@
+{
+  "app": "RoutePriority",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "RoutePriority__findEqualPriorities",
+      "app": "RoutePriority",
+      "category": "网络",
+      "description": "找出同厂商中优先级数值冲突的项",
+      "arguments": {
+        "rows": [],
+        "vendor": {}
+      }
+    },
+    {
+      "tool": "RoutePriority__moveRouteRow",
+      "app": "RoutePriority",
+      "category": "网络",
+      "description": "拖拽移动: 把 from 位置元素移动到 to 位置",
+      "arguments": {
+        "rows": [],
+        "from": 1,
+        "to": 1
+      }
+    },
+    {
+      "tool": "RoutePriority__sortRoutePriorities",
+      "app": "RoutePriority",
+      "category": "网络",
+      "description": "按厂商优先级升序排序 (数值越小越优先, 空值排最后)",
+      "arguments": {
+        "rows": [],
+        "vendor": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "app": "DESCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "DESCrypto__genPassphraseLimitLength",
+      "app": "DESCrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "DESCrypto__getMode",
+      "app": "DESCrypto",
+      "category": "加密",
+      "arguments": {
+        "mode": "CBC"
+      }
+    },
+    {
+      "tool": "DESCrypto__getPadding",
+      "app": "DESCrypto",
+      "category": "加密",
+      "arguments": {
+        "padding": "Pkcs7"
+      }
+    },
+    {
+      "tool": "DESCrypto__encryptText",
+      "app": "DESCrypto",
+      "category": "加密",
+      "description": "DES 加密 (opts: mode/padding/code/iv)",
+      "arguments": {
+        "plainText": "hello world",
+        "passphrase": "password123"
+      }
+    },
+    {
+      "tool": "DESCrypto__decryptText",
+      "app": "DESCrypto",
+      "category": "加密",
+      "description": "DES 解密 (opts: mode/padding/code/iv)",
+      "arguments": {
+        "cipherText": "hello world",
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "app": "IpSort",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "IpSort__sortIpList",
+      "app": "IpSort",
+      "category": "网络",
+      "description": "对 IPv4 列表排序 (支持同一行多个 / 空格分隔)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "IpSort__sortedToText",
+      "app": "IpSort",
+      "category": "网络",
+      "description": "排序结果转纯文本",
+      "arguments": {
+        "rows": []
+      }
+    }
+  ]
+}

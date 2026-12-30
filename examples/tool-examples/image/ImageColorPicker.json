@@ -1,0 +1,104 @@
+{
+  "app": "ImageColorPicker",
+  "category": "image",
+  "categoryLabel": "图片",
+  "toolCount": 10,
+  "examples": [
+    {
+      "tool": "ImageColorPicker__colorAt",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "data": [],
+        "size": {},
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "tool": "ImageColorPicker__cropPixels",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "data": [],
+        "size": {},
+        "region": {}
+      }
+    },
+    {
+      "tool": "ImageColorPicker__formatHsl",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "ImageColorPicker__formatRgb",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "ImageColorPicker__loupeRegion",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "size": {},
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "tool": "ImageColorPicker__pixelIndex",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "size": {},
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "tool": "ImageColorPicker__pushRecent",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "list": [
+          "a",
+          "b"
+        ],
+        "hex": "68656c6c6f"
+      }
+    },
+    {
+      "tool": "ImageColorPicker__rgbToHex",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "ImageColorPicker__rgbToHsl",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "c": {}
+      }
+    },
+    {
+      "tool": "ImageColorPicker__toImagePoint",
+      "app": "ImageColorPicker",
+      "category": "图片",
+      "arguments": {
+        "rect": {},
+        "size": {},
+        "clientX": 1,
+        "clientY": 1
+      }
+    }
+  ]
+}

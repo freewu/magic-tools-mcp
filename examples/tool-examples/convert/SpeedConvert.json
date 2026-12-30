@@ -1,0 +1,42 @@
+{
+  "app": "SpeedConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "SpeedConvert__fromKmh",
+      "app": "SpeedConvert",
+      "category": "转换",
+      "arguments": {
+        "kmh": {},
+        "type": "test"
+      }
+    },
+    {
+      "tool": "SpeedConvert__getTypeList",
+      "app": "SpeedConvert",
+      "category": "转换",
+      "arguments": {
+        "ut": "test"
+      }
+    },
+    {
+      "tool": "SpeedConvert__getTypePlaceholder",
+      "app": "SpeedConvert",
+      "category": "转换",
+      "arguments": {
+        "type": "test"
+      }
+    },
+    {
+      "tool": "SpeedConvert__toKmh",
+      "app": "SpeedConvert",
+      "category": "转换",
+      "arguments": {
+        "value": {},
+        "type": "test"
+      }
+    }
+  ]
+}

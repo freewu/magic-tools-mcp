@@ -1,0 +1,17 @@
+{
+  "app": "SubnetBits",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "SubnetBits__buildSubnetBits",
+      "app": "SubnetBits",
+      "category": "网络",
+      "description": "自动识别 IPv4/IPv6 并生成逐位信息",
+      "arguments": {
+        "input": "hello world"
+      }
+    }
+  ]
+}

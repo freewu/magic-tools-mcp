@@ -1,0 +1,50 @@
+{
+  "app": "LsblkParser",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "LsblkParser__collectIssues",
+      "app": "LsblkParser",
+      "category": "运维",
+      "arguments": {
+        "nodes": []
+      }
+    },
+    {
+      "tool": "LsblkParser__computeStats",
+      "app": "LsblkParser",
+      "category": "运维",
+      "arguments": {
+        "nodes": []
+      }
+    },
+    {
+      "tool": "LsblkParser__formatDeviceTable",
+      "app": "LsblkParser",
+      "category": "运维",
+      "description": "输出带缩进的设备文本表",
+      "arguments": {
+        "nodes": []
+      }
+    },
+    {
+      "tool": "LsblkParser__getDeviceCommands",
+      "app": "LsblkParser",
+      "category": "运维",
+      "description": "针对选中设备生成排查/处理命令",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "LsblkParser__parseLsblk",
+      "app": "LsblkParser",
+      "category": "运维",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

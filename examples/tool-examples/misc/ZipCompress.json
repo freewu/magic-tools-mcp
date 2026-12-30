@@ -1,0 +1,61 @@
+{
+  "app": "ZipCompress",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "ZipCompress__filesFromDataTransfer",
+      "app": "ZipCompress",
+      "category": "其他",
+      "arguments": {
+        "dt": {}
+      }
+    },
+    {
+      "tool": "ZipCompress__finalPaths",
+      "app": "ZipCompress",
+      "category": "其他",
+      "arguments": {
+        "paths": [
+          "a",
+          "b"
+        ],
+        "keepPath": true
+      }
+    },
+    {
+      "tool": "ZipCompress__mergeFiles",
+      "app": "ZipCompress",
+      "category": "其他",
+      "arguments": {
+        "prev": [],
+        "incoming": []
+      }
+    },
+    {
+      "tool": "ZipCompress__readFiles",
+      "app": "ZipCompress",
+      "category": "其他",
+      "arguments": {
+        "files": []
+      }
+    },
+    {
+      "tool": "ZipCompress__summarizeFiles",
+      "app": "ZipCompress",
+      "category": "其他",
+      "arguments": {
+        "files": []
+      }
+    },
+    {
+      "tool": "ZipCompress__toLevel",
+      "app": "ZipCompress",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    }
+  ]
+}

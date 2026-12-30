@@ -1,0 +1,382 @@
+{
+  "app": "GameBoy",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 44,
+  "examples": [
+    {
+      "tool": "GameBoy__buildKeyLookup",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "keys": {}
+      }
+    },
+    {
+      "tool": "GameBoy__clearQuickSave",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__clearSram",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__cloneKeys",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "keys": {}
+      }
+    },
+    {
+      "tool": "GameBoy__decodeSaveState",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "GameBoy__encodeSaveState",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GameBoy__formatRomSize",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "bytes": 1
+      }
+    },
+    {
+      "tool": "GameBoy__frameIntervalMs",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "speed": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__gamepadButtonOf",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "index": 0
+      }
+    },
+    {
+      "tool": "GameBoy__getRecentRoms",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__getSramEntries",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__globalChecksum",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GameBoy__hasNintendoLogo",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GameBoy__headerChecksum",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GameBoy__hotkeyOf",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "GameBoy__isRomFileName",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "GameBoy__isSameOptions",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "GameBoy__isTypingTarget",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "GameBoy__keyDisplayName",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "GameBoy__keyLabel",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "keys": {},
+        "button": {}
+      }
+    },
+    {
+      "tool": "GameBoy__keyToPadButton",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "keys": {},
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "GameBoy__normalizeKeys",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__normalizeOptions",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__normalizePadOpacity",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__normalizeSpeed",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__normalizeVolume",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__padOpacityToAlpha",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "value": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__parseRomHeader",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "bytes": {}
+      }
+    },
+    {
+      "tool": "GameBoy__patchDefaultOptions",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "GameBoy__pushRecentRom",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "list": [],
+        "entry": {}
+      }
+    },
+    {
+      "tool": "GameBoy__readFileBytes",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "file": {}
+      }
+    },
+    {
+      "tool": "GameBoy__readFileText",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "file": {}
+      }
+    },
+    {
+      "tool": "GameBoy__readQuickSave",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__readSram",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__rebindKey",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "keys": {},
+        "button": {},
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "GameBoy__romBaseName",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "fileName": "example.txt"
+      }
+    },
+    {
+      "tool": "GameBoy__saveRecentRoms",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "list": []
+      }
+    },
+    {
+      "tool": "GameBoy__screenshotFileName",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "romName": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__stateFileName",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "romName": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__timestampSuffix",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "GameBoy__volumeToGain",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "volume": "test"
+      }
+    },
+    {
+      "tool": "GameBoy__writeQuickSave",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "GameBoy__writeRgba",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "rgb": {},
+        "out": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "GameBoy__writeSram",
+      "app": "GameBoy",
+      "category": "游戏",
+      "arguments": {
+        "name": "test",
+        "bytes": {}
+      }
+    }
+  ]
+}

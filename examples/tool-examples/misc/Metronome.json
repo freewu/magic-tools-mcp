@@ -1,0 +1,214 @@
+{
+  "app": "Metronome",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 24,
+  "examples": [
+    {
+      "tool": "Metronome__barsPlayed",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "tickCount": "test",
+        "beats": "test",
+        "subdivision": "test"
+      }
+    },
+    {
+      "tool": "Metronome__beatInfoAt",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "index": "test",
+        "beats": "test",
+        "subdivision": "test"
+      }
+    },
+    {
+      "tool": "Metronome__clampBeats",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Metronome__clampBpm",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Metronome__clampCountdown",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Metronome__clampSubdivision",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Metronome__clampVolume",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Metronome__collectTickTimes",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "nextTime": 1,
+        "intervalSec": 1,
+        "until": 1
+      }
+    },
+    {
+      "tool": "Metronome__dueFlashes",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "queue": [],
+        "now": 1
+      }
+    },
+    {
+      "tool": "Metronome__formatClock",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Metronome__isMainBeat",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "info": {}
+      }
+    },
+    {
+      "tool": "Metronome__isSameOptions",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "Metronome__isSliderTarget",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "Metronome__isToggleKey",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "e": {}
+      }
+    },
+    {
+      "tool": "Metronome__isTypingTarget",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "node": {}
+      }
+    },
+    {
+      "tool": "Metronome__normalizeOptions",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "Metronome__normalizeTimbre",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "v": "test"
+      }
+    },
+    {
+      "tool": "Metronome__patchDefaultOptions",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "Metronome__prepClickTimes",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "startAt": 1,
+        "seconds": "test"
+      }
+    },
+    {
+      "tool": "Metronome__prepDurationSec",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "seconds": "test"
+      }
+    },
+    {
+      "tool": "Metronome__tapTempo",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "taps": [
+          1,
+          2,
+          3
+        ],
+        "now": 1
+      }
+    },
+    {
+      "tool": "Metronome__tempoTerm",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "bpm": "test"
+      }
+    },
+    {
+      "tool": "Metronome__tickIntervalMs",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "bpm": "test",
+        "subdivision": "test"
+      }
+    },
+    {
+      "tool": "Metronome__tickIntervalSec",
+      "app": "Metronome",
+      "category": "其他",
+      "arguments": {
+        "bpm": "test",
+        "subdivision": "test"
+      }
+    }
+  ]
+}

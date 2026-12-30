@@ -1,0 +1,36 @@
+{
+  "app": "RabbitCrypto",
+  "category": "crypto",
+  "categoryLabel": "加密",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "RabbitCrypto__genPassphraseLimitLength",
+      "app": "RabbitCrypto",
+      "category": "加密",
+      "arguments": {
+        "length": 16
+      }
+    },
+    {
+      "tool": "RabbitCrypto__encryptText",
+      "app": "RabbitCrypto",
+      "category": "加密",
+      "description": "Rabbit 加密 (需要 16 字节 passphrase 与 8 字节 iv; code: Base64/HEX)",
+      "arguments": {
+        "plainText": "hello world",
+        "passphrase": "password123"
+      }
+    },
+    {
+      "tool": "RabbitCrypto__decryptText",
+      "app": "RabbitCrypto",
+      "category": "加密",
+      "description": "Rabbit 解密",
+      "arguments": {
+        "cipherText": "hello world",
+        "passphrase": "password123"
+      }
+    }
+  ]
+}

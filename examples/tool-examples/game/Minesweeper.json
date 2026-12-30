@@ -1,0 +1,325 @@
+{
+  "app": "Minesweeper",
+  "category": "game",
+  "categoryLabel": "游戏",
+  "toolCount": 36,
+  "examples": [
+    {
+      "tool": "Minesweeper__bestKey",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "mines": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__boardWithMines",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "mines": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "tool": "Minesweeper__chordCell",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "i": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__clearBestTimes",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Minesweeper__cloneBoard",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__computeAdj",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__coordsOf",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "i": 1,
+        "width": 120
+      }
+    },
+    {
+      "tool": "Minesweeper__createBoard",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "mines": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__dimsOf",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "level": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__faceOf",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "status": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__flagCount",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__formatBest",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "seconds": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__formatTime",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__getBestTime",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "mines": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__getBestTimes",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {}
+    },
+    {
+      "tool": "Minesweeper__hintCells",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "i": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__indexOf",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "x": 1,
+        "y": 1,
+        "width": 120
+      }
+    },
+    {
+      "tool": "Minesweeper__isSameOptions",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "a": {},
+        "b": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__isTypingTarget",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "el": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__isWin",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__levelOf",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "dims": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__minesLeft",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__neighbors",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "i": 1,
+        "width": 120,
+        "height": 80
+      }
+    },
+    {
+      "tool": "Minesweeper__normalizeDims",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "raw": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__normalizeOptions",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "Minesweeper__patchDefaultOptions",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "patch": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__placeMines",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "safeIndex": 0
+      }
+    },
+    {
+      "tool": "Minesweeper__revealCell",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "i": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__revealedCount",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__safeZone",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "i": 1,
+        "width": 120,
+        "height": 80
+      }
+    },
+    {
+      "tool": "Minesweeper__setBestTime",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "mines": 1,
+        "seconds": 1
+      }
+    },
+    {
+      "tool": "Minesweeper__setMark",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {},
+        "i": 1,
+        "allowQuestion": true
+      }
+    },
+    {
+      "tool": "Minesweeper__showMines",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    },
+    {
+      "tool": "Minesweeper__startGame",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "width": 120,
+        "height": 80,
+        "mines": 1,
+        "safeIndex": 0
+      }
+    },
+    {
+      "tool": "Minesweeper__toggleMark",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "cell": {},
+        "allowQuestion": true
+      }
+    },
+    {
+      "tool": "Minesweeper__wrongFlags",
+      "app": "Minesweeper",
+      "category": "游戏",
+      "arguments": {
+        "board": {}
+      }
+    }
+  ]
+}

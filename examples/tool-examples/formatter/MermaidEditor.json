@@ -1,0 +1,135 @@
+{
+  "app": "MermaidEditor",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 18,
+  "examples": [
+    {
+      "tool": "MermaidEditor__applyPeleTheme",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "svg": "test",
+        "isDark": true
+      }
+    },
+    {
+      "tool": "MermaidEditor__dataUrlToBytes",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__exportSvgFromCanvas",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__extractCode",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "MermaidEditor__fileNameOf",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "base": "test",
+        "format": {}
+      }
+    },
+    {
+      "tool": "MermaidEditor__findFencedCode",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "raw": "test"
+      }
+    },
+    {
+      "tool": "MermaidEditor__isBlankCode",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "code": "Base64"
+      }
+    },
+    {
+      "tool": "MermaidEditor__markdownFileNameOf",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "base": "test"
+      }
+    },
+    {
+      "tool": "MermaidEditor__parseRenderError",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "err": "test"
+      }
+    },
+    {
+      "tool": "MermaidEditor__parseSvgSize",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__peleOptions",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__prepareSvgForExport",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__rasterizeSvg",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__scaleSize",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__supportsWebp",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__svgToDataUrl",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MermaidEditor__toMarkdown",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {
+        "code": "Base64",
+        "source": "test"
+      }
+    },
+    {
+      "tool": "MermaidEditor__utf8ToBase64",
+      "app": "MermaidEditor",
+      "category": "格式化",
+      "arguments": {}
+    }
+  ]
+}

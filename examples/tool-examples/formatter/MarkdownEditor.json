@@ -1,0 +1,57 @@
+{
+  "app": "MarkdownEditor",
+  "category": "formatter",
+  "categoryLabel": "格式化",
+  "toolCount": 6,
+  "examples": [
+    {
+      "tool": "MarkdownEditor__htmlFileName",
+      "app": "MarkdownEditor",
+      "category": "格式化",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "MarkdownEditor__mdFileName",
+      "app": "MarkdownEditor",
+      "category": "格式化",
+      "arguments": {
+        "name": "test"
+      }
+    },
+    {
+      "tool": "MarkdownEditor__readTextFile",
+      "app": "MarkdownEditor",
+      "category": "格式化",
+      "arguments": {}
+    },
+    {
+      "tool": "MarkdownEditor__renderMarkdown",
+      "app": "MarkdownEditor",
+      "category": "格式化",
+      "description": "Markdown 文本 → HTML 字符串 (安全: 全部输入经 HTML 转义)",
+      "arguments": {
+        "mdText": "test"
+      }
+    },
+    {
+      "tool": "MarkdownEditor__texToHtml",
+      "app": "MarkdownEditor",
+      "category": "格式化",
+      "description": "LaTeX 公式子集 → HTML: \\frac{}{} \\sqrt{} 上下标 ^{} _{} 希腊字母/常用符号(见上表), \\text{} 保留普通文本。",
+      "arguments": {
+        "expr": "test"
+      }
+    },
+    {
+      "tool": "MarkdownEditor__wrapExportHtml",
+      "app": "MarkdownEditor",
+      "category": "格式化",
+      "description": "把渲染后的正文包装成可独立打开的 HTML 文档",
+      "arguments": {
+        "bodyHtml": "test"
+      }
+    }
+  ]
+}

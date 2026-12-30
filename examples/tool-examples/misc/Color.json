@@ -1,0 +1,65 @@
+{
+  "app": "Color",
+  "category": "misc",
+  "categoryLabel": "其他",
+  "toolCount": 7,
+  "examples": [
+    {
+      "tool": "Color__calcComplementaryColor",
+      "app": "Color",
+      "category": "其他",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "Color__calcReadableTextColor",
+      "app": "Color",
+      "category": "其他",
+      "arguments": {
+        "color": "test"
+      }
+    },
+    {
+      "tool": "Color__getColorString",
+      "app": "Color",
+      "category": "其他",
+      "arguments": {
+        "color": "test",
+        "label": "test",
+        "colorType": "test",
+        "opacity": 1
+      }
+    },
+    {
+      "tool": "Color__getLevitationPos",
+      "app": "Color",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "Color__isOpacityType",
+      "app": "Color",
+      "category": "其他",
+      "arguments": {
+        "colorType": "test"
+      }
+    },
+    {
+      "tool": "Color__pickColorTypeList",
+      "app": "Color",
+      "category": "其他",
+      "arguments": {}
+    },
+    {
+      "tool": "Color__setLevitationPos",
+      "app": "Color",
+      "category": "其他",
+      "arguments": {
+        "pos": {
+          "x": {}
+        }
+      }
+    }
+  ]
+}

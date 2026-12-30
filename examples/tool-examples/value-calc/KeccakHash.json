@@ -1,0 +1,16 @@
+{
+  "app": "KeccakHash",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "KeccakHash__computeKeccakHash",
+      "app": "KeccakHash",
+      "category": "计算",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

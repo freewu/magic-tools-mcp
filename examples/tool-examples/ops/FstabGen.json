@@ -1,0 +1,43 @@
+{
+  "app": "FstabGen",
+  "category": "ops",
+  "categoryLabel": "运维",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "FstabGen__buildApplyCommands",
+      "app": "FstabGen",
+      "category": "运维",
+      "description": "生成应用与验证命令",
+      "arguments": {
+        "entries": []
+      }
+    },
+    {
+      "tool": "FstabGen__buildFstab",
+      "app": "FstabGen",
+      "category": "运维",
+      "description": "生成 /etc/fstab 文本",
+      "arguments": {
+        "entries": []
+      }
+    },
+    {
+      "tool": "FstabGen__presetEntries",
+      "app": "FstabGen",
+      "category": "运维",
+      "arguments": {
+        "key": "secret-key"
+      }
+    },
+    {
+      "tool": "FstabGen__validateFstab",
+      "app": "FstabGen",
+      "category": "运维",
+      "description": "校验 fstab 条目列表",
+      "arguments": {
+        "entries": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "app": "VlsmCalc",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 4,
+  "examples": [
+    {
+      "tool": "VlsmCalc__allocateVlsm",
+      "app": "VlsmCalc",
+      "category": "网络",
+      "description": "按主机数从大到小分配 VLSM 地址块",
+      "arguments": {
+        "baseCidr": "192.168.1.0/24",
+        "requests": []
+      }
+    },
+    {
+      "tool": "VlsmCalc__parseVlsmLines",
+      "app": "VlsmCalc",
+      "category": "网络",
+      "description": "解析 \"名称 主机数\" 行 (也支持逗号/冒号分隔或纯数字)",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "VlsmCalc__prefixForHosts",
+      "app": "VlsmCalc",
+      "category": "网络",
+      "description": "主机数所需的最长前缀 (最小可容纳子网), 不超过 minPrefix",
+      "arguments": {
+        "hosts": 1,
+        "minPrefix": 24
+      }
+    },
+    {
+      "tool": "VlsmCalc__vlsmToText",
+      "app": "VlsmCalc",
+      "category": "网络",
+      "description": "规划结果转文本",
+      "arguments": {
+        "r": {}
+      }
+    }
+  ]
+}

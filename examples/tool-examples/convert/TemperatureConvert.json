@@ -1,0 +1,152 @@
+{
+  "app": "TemperatureConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 18,
+  "examples": [
+    {
+      "tool": "TemperatureConvert__c2Ra",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__c2Re",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__c2d",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__c2f",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__c2k",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__c2n",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__c2r",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__d2c",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "d": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__f2c",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "f": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__fromCelsius",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "c": {},
+        "type": "test"
+      }
+    },
+    {
+      "tool": "TemperatureConvert__getTypePlaceholder",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "type": "test"
+      }
+    },
+    {
+      "tool": "TemperatureConvert__k2c",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "k": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__n2c",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "n": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__pickTypeList",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {}
+    },
+    {
+      "tool": "TemperatureConvert__r2c",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "r": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__ra2c",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "ra": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__re2c",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "re": 1
+      }
+    },
+    {
+      "tool": "TemperatureConvert__toCelsius",
+      "app": "TemperatureConvert",
+      "category": "转换",
+      "arguments": {
+        "value": {},
+        "type": "test"
+      }
+    }
+  ]
+}

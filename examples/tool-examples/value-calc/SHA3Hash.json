@@ -1,0 +1,17 @@
+{
+  "app": "SHA3Hash",
+  "category": "value-calc",
+  "categoryLabel": "计算",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "SHA3Hash__computeSha3Hash",
+      "app": "SHA3Hash",
+      "category": "计算",
+      "arguments": {
+        "text": "hello world",
+        "shakeBits": 1
+      }
+    }
+  ]
+}

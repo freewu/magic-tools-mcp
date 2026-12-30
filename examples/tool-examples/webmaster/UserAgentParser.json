@@ -1,0 +1,36 @@
+{
+  "app": "UserAgentParser",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 3,
+  "examples": [
+    {
+      "tool": "UserAgentParser__generateUa",
+      "app": "UserAgentParser",
+      "category": "站长",
+      "description": "按平台 × 浏览器生成一条 UA 字符串。 Safari 仅支持 macOS / iOS (无 Windows/Linux/Android 版), 其它组合均返回 null。",
+      "arguments": {
+        "os": {},
+        "browser": {}
+      }
+    },
+    {
+      "tool": "UserAgentParser__generateUaList",
+      "app": "UserAgentParser",
+      "category": "站长",
+      "description": "勾选多平台 × 多浏览器 → 全部组合 (按平台 × 浏览器选项顺序)。",
+      "arguments": {
+        "oses": [],
+        "browsers": []
+      }
+    },
+    {
+      "tool": "UserAgentParser__parseUserAgent",
+      "app": "UserAgentParser",
+      "category": "站长",
+      "arguments": {
+        "uaInput": "test"
+      }
+    }
+  ]
+}

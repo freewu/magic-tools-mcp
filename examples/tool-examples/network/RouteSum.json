@@ -1,0 +1,17 @@
+{
+  "app": "RouteSum",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 1,
+  "examples": [
+    {
+      "tool": "RouteSum__summarizeRoutes",
+      "app": "RouteSum",
+      "category": "网络",
+      "description": "解析并汇总列表",
+      "arguments": {
+        "text": "hello world"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "app": "JWTDecoder",
+  "category": "codec",
+  "categoryLabel": "编码",
+  "toolCount": 5,
+  "examples": [
+    {
+      "tool": "JWTDecoder__base64UrlEncodeBytes",
+      "app": "JWTDecoder",
+      "category": "编码",
+      "arguments": {
+        "bytes": [
+          104,
+          101,
+          108,
+          108,
+          111
+        ]
+      }
+    },
+    {
+      "tool": "JWTDecoder__base64UrlEncodeText",
+      "app": "JWTDecoder",
+      "category": "编码",
+      "arguments": {
+        "text": "hello world"
+      }
+    },
+    {
+      "tool": "JWTDecoder__jwtDecode",
+      "app": "JWTDecoder",
+      "category": "编码",
+      "arguments": {
+        "token": "test"
+      }
+    },
+    {
+      "tool": "JWTDecoder__jwtEncode",
+      "app": "JWTDecoder",
+      "category": "编码",
+      "arguments": {
+        "headerText": "test",
+        "payloadText": "test",
+        "secret": "secret-key",
+        "alg": {}
+      }
+    },
+    {
+      "tool": "JWTDecoder__partText",
+      "app": "JWTDecoder",
+      "category": "编码",
+      "arguments": {
+        "p": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "app": "ConfigConvert",
+  "category": "convert",
+  "categoryLabel": "转换",
+  "toolCount": 11,
+  "examples": [
+    {
+      "tool": "ConfigConvert__guessFormat",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "filename": "example.txt"
+      }
+    },
+    {
+      "tool": "ConfigConvert__ini2json",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": "hello world"
+      }
+    },
+    {
+      "tool": "ConfigConvert__json2ini",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": {}
+      }
+    },
+    {
+      "tool": "ConfigConvert__json2properties",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": {}
+      }
+    },
+    {
+      "tool": "ConfigConvert__json2toml",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": {}
+      }
+    },
+    {
+      "tool": "ConfigConvert__json2xml",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": {}
+      }
+    },
+    {
+      "tool": "ConfigConvert__json2yaml",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": {}
+      }
+    },
+    {
+      "tool": "ConfigConvert__properties2json",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": "hello world"
+      }
+    },
+    {
+      "tool": "ConfigConvert__toml2json",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": "hello world"
+      }
+    },
+    {
+      "tool": "ConfigConvert__xml2json",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": "hello world"
+      }
+    },
+    {
+      "tool": "ConfigConvert__yaml2json",
+      "app": "ConfigConvert",
+      "category": "转换",
+      "arguments": {
+        "data": "hello world"
+      }
+    }
+  ]
+}

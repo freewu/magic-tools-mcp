@@ -1,0 +1,22 @@
+{
+  "app": "SubnetCheatSheet",
+  "category": "network",
+  "categoryLabel": "网络",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "SubnetCheatSheet__buildCheatSheet",
+      "app": "SubnetCheatSheet",
+      "category": "网络",
+      "arguments": {}
+    },
+    {
+      "tool": "SubnetCheatSheet__cheatToCsv",
+      "app": "SubnetCheatSheet",
+      "category": "网络",
+      "arguments": {
+        "rows": []
+      }
+    }
+  ]
+}

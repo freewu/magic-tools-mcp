@@ -1,0 +1,23 @@
+{
+  "app": "RobotsTxtGenerator",
+  "category": "webmaster",
+  "categoryLabel": "站长",
+  "toolCount": 2,
+  "examples": [
+    {
+      "tool": "RobotsTxtGenerator__buildRobotsTxt",
+      "app": "RobotsTxtGenerator",
+      "category": "站长",
+      "description": "组装 robots.txt 内容 (结尾带换行) 结构: User-agent 行 + 规则行 + (可选 Crawl-delay) + 空行 + Sitemap 行",
+      "arguments": {
+        "opts": {}
+      }
+    },
+    {
+      "tool": "RobotsTxtGenerator__newRuleId",
+      "app": "RobotsTxtGenerator",
+      "category": "站长",
+      "arguments": {}
+    }
+  ]
+}
