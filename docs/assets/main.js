@@ -1,7 +1,6 @@
 (function () {
   var root = document.documentElement;
   var params = new URLSearchParams(location.search);
-  if (params.get('capture') === '1') root.dataset.capture = '1';
 
   var KEY = 'magic-tools-theme';
   function preferredTheme() {
@@ -82,6 +81,100 @@
     ta.select();
     try { document.execCommand('copy'); done(); } catch (e) {}
     document.body.removeChild(ta);
+  }
+
+
+  // Local API category search
+  var localSearch = document.getElementById('api-search');
+  if (localSearch) {
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.tool-doc'));
+    var appSections = Array.prototype.slice.call(document.querySelectorAll('.api-app'));
+    var countEl = document.getElementById('api-count');
+    var total = cards.length;
+    var applyLocalSearch = function () {
+      var q = localSearch.value.trim().toLowerCase();
+      var terms = q.split(/\s+/).filter(Boolean);
+      var visible = 0;
+      cards.forEach(function (card) {
+        var text = ((card.getAttribute('data-search') || '') + ' ' + (card.textContent || '')).toLowerCase();
+        var match = terms.every(function (term) { return text.indexOf(term) !== -1; });
+        card.hidden = !match;
+        if (match) visible += 1;
+      });
+      appSections.forEach(function (section) {
+        var hasVisible = Array.prototype.some.call(section.querySelectorAll('.tool-doc'), function (card) { return !card.hidden; });
+        section.hidden = !hasVisible;
+      });
+      if (countEl) {
+        countEl.textContent = q ? '显示 ' + visible + ' / ' + total + ' 个工具' : '共 ' + total + ' 个工具';
+      }
+    };
+    localSearch.addEventListener('input', applyLocalSearch);
+  }
+
+  // Global API search on api.html
+  var globalSearch = document.getElementById('api-global-search');
+  if (globalSearch) {
+    var resultsBox = document.getElementById('api-global-results');
+    var globalCount = document.getElementById('api-global-count');
+    var indexPromise = null;
+    var getIndex = function () {
+      if (!indexPromise) {
+        indexPromise = fetch('./api/search-index.json').then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        }).catch(function () { return []; });
+      }
+      return indexPromise;
+    };
+    var renderGlobalResults = function (q) {
+      if (!resultsBox) return;
+      resultsBox.innerHTML = '';
+      if (!q) {
+        resultsBox.hidden = true;
+        if (globalCount) globalCount.textContent = '';
+        return;
+      }
+      var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+      getIndex().then(function (entries) {
+        var matches = entries.filter(function (entry) {
+          var blob = [entry.tool, entry.app, entry.appName, entry.categoryLabel, entry.description, entry.signature].join(' ').toLowerCase();
+          return terms.every(function (term) { return blob.indexOf(term) !== -1; });
+        });
+        var shown = matches.slice(0, 60);
+        if (globalCount) {
+          globalCount.textContent = matches.length
+            ? '找到 ' + matches.length + ' 个工具' + (matches.length > shown.length ? '，显示前 ' + shown.length + ' 个' : '')
+            : '未找到匹配的工具';
+        }
+        if (!shown.length) {
+          resultsBox.hidden = true;
+          return;
+        }
+        shown.forEach(function (entry) {
+          var link = document.createElement('a');
+          link.className = 'api-result-item';
+          link.href = './' + entry.href;
+          var top = document.createElement('div');
+          top.className = 'api-result-top';
+          var code = document.createElement('code');
+          code.textContent = entry.tool;
+          top.appendChild(code);
+          var meta = document.createElement('span');
+          meta.className = 'api-result-meta';
+          meta.textContent = (entry.categoryLabel || entry.category) + ' · ' + (entry.app === 'meta' ? '元工具' : entry.appName + ' (' + entry.app + ')');
+          top.appendChild(meta);
+          link.appendChild(top);
+          var desc = document.createElement('p');
+          desc.className = 'api-result-desc';
+          desc.textContent = entry.description || entry.signature || '';
+          link.appendChild(desc);
+          resultsBox.appendChild(link);
+        });
+        resultsBox.hidden = false;
+      });
+    };
+    globalSearch.addEventListener('input', function () { renderGlobalResults(globalSearch.value.trim()); });
   }
 
   var langSelect = document.getElementById('lang-select');

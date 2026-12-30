@@ -24,8 +24,9 @@
         <a href="#workflow">Workflow</a>
         <a href="#tools">Tools</a>
         <a href="#quickstart">Quick start</a>
+        <a href="#calls">MCP calls</a>
         <a href="#examples">Examples</a>
-        <a href="#screenshots">Mobile</a>
+        <a href="./api.html">API docs</a>
       </nav>
       <div class="header-actions">
         <select class="lang-select" id="lang-select" aria-label="Language">
@@ -60,14 +61,30 @@
           <div class="hero-stats"><span class="stat-chip"><strong>223</strong>apps</span><span class="stat-chip"><strong>1978</strong>MCP tools</span><span class="stat-chip"><strong>12</strong>categories</span><span class="stat-chip"><strong>100%</strong>local &amp; offline</span></div>
         </div>
         <div class="hero-visual">
-          <div>
-            <div class="phone">
-              <div class="phone-glow"></div>
-              <div class="phone-screen">
-                <img src="./images/mobile-light.png" alt="Responsive site captured on a mobile viewport" width="780" height="1688">
+          <div style="width:100%">
+            <div class="call-window">
+              <div class="call-head">
+                <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="call-head-title">MCP tools/call · Hash__hashAll</span>
+                <button class="copy-btn" type="button" data-copy="hero-call-code" data-copied="Copied">Copy</button>
               </div>
+              <div class="pre-wrap"><pre><code id="hero-call-code">// request: tools/call
+{
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;Hash__hashAll&quot;,
+    &quot;arguments&quot;: { &quot;value&quot;: &quot;hello world&quot; }
+  }
+}
+
+// response: content[0].text
+{
+  &quot;md5&quot;: &quot;5eb63bbbe01eeed093cb22bb8f5acdc3&quot;,
+  &quot;sha1&quot;: &quot;2aae6c35c94fcfb415dbe95f408b9ce91ee846ed&quot;,
+  &quot;sha256&quot;: &quot;b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9&quot;
+}</code></pre></div>
             </div>
-            <div class="phone-caption">Responsive site captured on a mobile viewport</div>
+            <div class="call-caption">Real MCP request and response: Hash__hashAll</div>
           </div>
         </div>
       </div>
@@ -232,6 +249,110 @@ npx tsx examples/run-tool-example.ts Hash__hashAll</code></pre></div>
       </div>
     </section>
 
+    <section class="section section-alt" id="calls">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">MCP calls</div>
+          <h2>Real MCP calls, end to end</h2>
+          <p class="section-desc">Call tools with the official TypeScript SDK, plain JSON-RPC over stdio, or let the model discover the right tool first.</p>
+        </div>
+        <div class="calls-panel" data-tabs>
+          <div class="tabs"><button class="tab active" type="button" data-tab="call-sdk">TypeScript SDK</button><button class="tab" type="button" data-tab="call-rpc">Raw JSON-RPC</button><button class="tab" type="button" data-tab="call-discover">Discovery flow</button></div>
+          
+        <div class="tab-panel active" data-panel="call-sdk">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">Call any tool with the official MCP SDK</span>
+            <button class="copy-btn" type="button" data-copy="code-call-sdk" data-copied="Copied">Copy</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-sdk">import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
+
+const client = new Client({ name: 'demo-client', version: '1.0.0' });
+await client.connect(new StdioClientTransport({
+  command: 'node',
+  args: ['/absolute/path/to/magic-tools-mcp/dist/index.js'],
+}));
+
+// Call any tool: &lt;AppKey&gt;__&lt;operation&gt;
+const result = await client.callTool({
+  name: 'Hash__hashAll',
+  arguments: { value: 'hello world' },
+});
+
+console.log(result.content);
+await client.close();</code></pre></div>
+        </div>
+          <p class="call-example-note">Swap Hash__hashAll and its arguments for any of the 1978 tools. Binary inputs accept base64, hex or byte arrays; binary outputs are returned as base64 text.</p>
+        </div>
+        <div class="tab-panel" data-panel="call-rpc">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">Call a tool over stdio with raw JSON-RPC</span>
+            <button class="copy-btn" type="button" data-copy="code-call-rpc" data-copied="Copied">Copy</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-rpc">// 1) Handshake
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;initialize&quot;,&quot;params&quot;:{&quot;protocolVersion&quot;:&quot;2024-11-05&quot;,&quot;capabilities&quot;:{},&quot;clientInfo&quot;:{&quot;name&quot;:&quot;demo&quot;,&quot;version&quot;:&quot;1.0.0&quot;}}}
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;method&quot;:&quot;notifications/initialized&quot;}
+
+// 2) Call Base64__encode
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:2,&quot;method&quot;:&quot;tools/call&quot;,&quot;params&quot;:{&quot;name&quot;:&quot;Base64__encode&quot;,&quot;arguments&quot;:{&quot;text&quot;:&quot;hello world&quot;}}}
+
+// 3) Response from stdout
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:2,&quot;result&quot;:{&quot;content&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;aGVsbG8gd29ybGQ=&quot;}]}}</code></pre></div>
+        </div>
+          <p class="call-example-note">Send newline-delimited JSON-RPC messages to stdin and read matching responses from stdout. A tools/list call returns the JSON Schema for every tool.</p>
+        </div>
+        <div class="tab-panel" data-panel="call-discover">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">Discover tools before calling them</span>
+            <button class="copy-btn" type="button" data-copy="code-call-discover" data-copied="Copied">Copy</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-discover">// Reuse the connected client from the SDK example
+const categories = await client.callTool({ name: 'list_categories' });
+
+const matches = await client.callTool({
+  name: 'search_tools',
+  arguments: { query: 'base64', limit: 5 },
+});
+
+const app = await client.callTool({
+  name: 'describe_app',
+  arguments: { app: 'Base64' },
+});
+
+const encoded = await client.callTool({
+  name: 'Base64__encode',
+  arguments: { text: 'hello world' },
+});
+console.log(encoded.content);</code></pre></div>
+        </div>
+          <p class="call-example-note">The agent can search_tools, inspect an app with describe_app, then call the exact AppKey__operation — all without hardcoded tool lists.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="api">
+      <div class="container">
+        <div class="api-banner">
+          <div>
+            <div class="eyebrow">API reference</div>
+            <h2>Complete interface docs for all 1978 MCP tools</h2>
+            <p>Every MCP service interface is documented: 4 discovery meta tools plus 1974 app operations with parameter tables, types, defaults, return values and copyable call examples. Search by tool name, app, parameter or description.</p>
+          </div>
+          <div class="api-banner-actions">
+            <a class="btn btn-primary" href="./api.html">Open API reference <span class="arrow">→</span></a>
+            <a class="btn" href="./api.html#categories">Browse 12 categories</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-alt" id="examples">
       <div class="container">
         <div class="section-head">
@@ -272,37 +393,13 @@ npx tsx examples/run-tool-example.ts Hash__hashAll</code></pre></div>
       </div>
     </section>
 
-    <section class="section" id="screenshots">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Mobile preview</div>
-          <h2>Designed for small screens too</h2>
-          <p class="section-desc">These screenshots are captured from this site at a 390×844 mobile viewport, in light and dark themes.</p>
-        </div>
-        <div class="screenshots-grid">
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-light.png" alt="Light mode" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">Light mode</div>
-            <div class="shot-sub">390 × 844 mobile viewport</div>
-          </div>
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-dark.png" alt="Dark mode" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">Dark mode</div>
-            <div class="shot-sub">390 × 844 mobile viewport</div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>© 2026 Magic Tools MCP · MIT License · Built from the open-source Magic Tools project.</div>
       <div class="footer-links">
+        <a href="./api.html">API docs</a>
         <a href="https://github.com/freewu/magic-tools-mcp/blob/main/README.md" target="_blank" rel="noopener">README</a>
         <a href="https://github.com/freewu/magic-tools-mcp/tree/main/examples" target="_blank" rel="noopener">Examples</a>
         <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>

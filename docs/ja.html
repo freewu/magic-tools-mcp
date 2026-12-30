@@ -24,8 +24,9 @@
         <a href="#workflow">使い方</a>
         <a href="#tools">ツール検索</a>
         <a href="#quickstart">クイックスタート</a>
+        <a href="#calls">MCP 呼び出し</a>
         <a href="#examples">サンプル</a>
-        <a href="#screenshots">モバイル</a>
+        <a href="./api.html">API ドキュメント</a>
       </nav>
       <div class="header-actions">
         <select class="lang-select" id="lang-select" aria-label="言語">
@@ -60,14 +61,30 @@
           <div class="hero-stats"><span class="stat-chip"><strong>223</strong>アプリ</span><span class="stat-chip"><strong>1978</strong>MCP ツール</span><span class="stat-chip"><strong>12</strong>カテゴリ</span><span class="stat-chip"><strong>100%</strong>ローカル・オフライン</span></div>
         </div>
         <div class="hero-visual">
-          <div>
-            <div class="phone">
-              <div class="phone-glow"></div>
-              <div class="phone-screen">
-                <img src="./images/mobile-light.png" alt="モバイル表示幅で撮影したサイト画面" width="780" height="1688">
+          <div style="width:100%">
+            <div class="call-window">
+              <div class="call-head">
+                <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="call-head-title">MCP tools/call · Hash__hashAll</span>
+                <button class="copy-btn" type="button" data-copy="hero-call-code" data-copied="コピーしました">コピー</button>
               </div>
+              <div class="pre-wrap"><pre><code id="hero-call-code">// request: tools/call
+{
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;Hash__hashAll&quot;,
+    &quot;arguments&quot;: { &quot;value&quot;: &quot;hello world&quot; }
+  }
+}
+
+// response: content[0].text
+{
+  &quot;md5&quot;: &quot;5eb63bbbe01eeed093cb22bb8f5acdc3&quot;,
+  &quot;sha1&quot;: &quot;2aae6c35c94fcfb415dbe95f408b9ce91ee846ed&quot;,
+  &quot;sha256&quot;: &quot;b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9&quot;
+}</code></pre></div>
             </div>
-            <div class="phone-caption">モバイル表示幅で撮影したサイト画面</div>
+            <div class="call-caption">実際の MCP リクエストとレスポンス：Hash__hashAll</div>
           </div>
         </div>
       </div>
@@ -232,6 +249,110 @@ npx tsx examples/run-tool-example.ts Hash__hashAll</code></pre></div>
       </div>
     </section>
 
+    <section class="section section-alt" id="calls">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">MCP 呼び出し</div>
+          <h2>実際の MCP 呼び出し例</h2>
+          <p class="section-desc">公式 TypeScript SDK、stdio 経由の生 JSON-RPC、またはモデルが先にツールを探索するフローの 3 通りを用意しました。</p>
+        </div>
+        <div class="calls-panel" data-tabs>
+          <div class="tabs"><button class="tab active" type="button" data-tab="call-sdk">TypeScript SDK</button><button class="tab" type="button" data-tab="call-rpc">生 JSON-RPC</button><button class="tab" type="button" data-tab="call-discover">探索フロー</button></div>
+          
+        <div class="tab-panel active" data-panel="call-sdk">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">公式 MCP SDK で任意のツールを呼び出す</span>
+            <button class="copy-btn" type="button" data-copy="code-call-sdk" data-copied="コピーしました">コピー</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-sdk">import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
+
+const client = new Client({ name: 'demo-client', version: '1.0.0' });
+await client.connect(new StdioClientTransport({
+  command: 'node',
+  args: ['/absolute/path/to/magic-tools-mcp/dist/index.js'],
+}));
+
+// Call any tool: &lt;AppKey&gt;__&lt;operation&gt;
+const result = await client.callTool({
+  name: 'Hash__hashAll',
+  arguments: { value: 'hello world' },
+});
+
+console.log(result.content);
+await client.close();</code></pre></div>
+        </div>
+          <p class="call-example-note">Hash__hashAll と引数を任意の 1978 ツールに置き換えるだけ。バイナリ入力は base64・hex・バイト配列に、バイナリ出力は base64 文字列になります。</p>
+        </div>
+        <div class="tab-panel" data-panel="call-rpc">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">stdio 経由で生 JSON-RPC を送る</span>
+            <button class="copy-btn" type="button" data-copy="code-call-rpc" data-copied="コピーしました">コピー</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-rpc">// 1) Handshake
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;initialize&quot;,&quot;params&quot;:{&quot;protocolVersion&quot;:&quot;2024-11-05&quot;,&quot;capabilities&quot;:{},&quot;clientInfo&quot;:{&quot;name&quot;:&quot;demo&quot;,&quot;version&quot;:&quot;1.0.0&quot;}}}
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;method&quot;:&quot;notifications/initialized&quot;}
+
+// 2) Call Base64__encode
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:2,&quot;method&quot;:&quot;tools/call&quot;,&quot;params&quot;:{&quot;name&quot;:&quot;Base64__encode&quot;,&quot;arguments&quot;:{&quot;text&quot;:&quot;hello world&quot;}}}
+
+// 3) Response from stdout
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:2,&quot;result&quot;:{&quot;content&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;aGVsbG8gd29ybGQ=&quot;}]}}</code></pre></div>
+        </div>
+          <p class="call-example-note">改行区切りの JSON-RPC メッセージを stdin に送り、stdout から対応する応答を読み取ります。tools/list で全ツールの JSON Schema を取得できます。</p>
+        </div>
+        <div class="tab-panel" data-panel="call-discover">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">ツールを探索してから呼び出す</span>
+            <button class="copy-btn" type="button" data-copy="code-call-discover" data-copied="コピーしました">コピー</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-discover">// Reuse the connected client from the SDK example
+const categories = await client.callTool({ name: 'list_categories' });
+
+const matches = await client.callTool({
+  name: 'search_tools',
+  arguments: { query: 'base64', limit: 5 },
+});
+
+const app = await client.callTool({
+  name: 'describe_app',
+  arguments: { app: 'Base64' },
+});
+
+const encoded = await client.callTool({
+  name: 'Base64__encode',
+  arguments: { text: 'hello world' },
+});
+console.log(encoded.content);</code></pre></div>
+        </div>
+          <p class="call-example-note">エージェントは search_tools、describe_app で確認し、AppKey__operation を正確に呼び出せます。ツール一覧のハードコードは不要です。</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="api">
+      <div class="container">
+        <div class="api-banner">
+          <div>
+            <div class="eyebrow">API リファレンス</div>
+            <h2>全 1978 MCP ツールの完全なインターフェース文書</h2>
+            <p>4 つの探索メタツールと 1974 のアプリ操作すべてを文書化。引数表、型、デフォルト値、戻り値、コピー可能な呼び出し例を収録し、ツール名・アプリ・引数・説明で検索できます。</p>
+          </div>
+          <div class="api-banner-actions">
+            <a class="btn btn-primary" href="./api.html">API リファレンスを開く <span class="arrow">→</span></a>
+            <a class="btn" href="./api.html#categories">12 カテゴリを見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-alt" id="examples">
       <div class="container">
         <div class="section-head">
@@ -272,37 +393,13 @@ npx tsx examples/run-tool-example.ts Hash__hashAll</code></pre></div>
       </div>
     </section>
 
-    <section class="section" id="screenshots">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">モバイルプレビュー</div>
-          <h2>小さな画面にも対応</h2>
-          <p class="section-desc">このサイトを 390×844 のモバイル表示幅で撮影したライト／ダーク両テーマのスクリーンショットです。</p>
-        </div>
-        <div class="screenshots-grid">
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-light.png" alt="ライトモード" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">ライトモード</div>
-            <div class="shot-sub">390 × 844 モバイル表示幅</div>
-          </div>
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-dark.png" alt="ダークモード" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">ダークモード</div>
-            <div class="shot-sub">390 × 844 モバイル表示幅</div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>© 2026 Magic Tools MCP · MIT ライセンス · オープンソースの Magic Tools プロジェクトから構築。</div>
       <div class="footer-links">
+        <a href="./api.html">API ドキュメント</a>
         <a href="https://github.com/freewu/magic-tools-mcp/blob/main/README.md" target="_blank" rel="noopener">README</a>
         <a href="https://github.com/freewu/magic-tools-mcp/tree/main/examples" target="_blank" rel="noopener">サンプル</a>
         <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>

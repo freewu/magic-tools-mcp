@@ -112,7 +112,7 @@ just build          # 生成目录并构建 dist/index.js
 just test           # 端到端冒烟测试
 just examples       # 构建并运行 examples/ 下全部调用示例
 just example Hash__hashAll  # 运行单个工具示例
-just website        # 本地预览 docs/ 介绍官网（默认 http://127.0.0.1:4173）
+just website        # 本地预览 docs/ 介绍官网与 API 接口文档（默认 http://127.0.0.1:4173）
 ```
 
 ### 调用示例
@@ -137,6 +137,9 @@ scripts/smoke.ts          端到端冒烟测试
 scripts/generate-examples.ts  全量工具调用示例生成器
 examples/                 MCP 客户端调用示例与 tool-examples/（按分类拆分）
 docs/                     多语言介绍官网（简/繁/英/日/西，支持深浅色）
+docs/api.html             全部 MCP 工具接口文档入口（含元工具、分类与应用索引、全局搜索）
+docs/api/                 按分类拆分的完整接口文档与搜索索引
+scripts/build-api-docs.ts 从 MCP 工具目录生成全量接口文档
 scripts/build-website.mjs 官网页面生成器
 scripts/serve-website.mjs 官网本地预览服务器
 ```

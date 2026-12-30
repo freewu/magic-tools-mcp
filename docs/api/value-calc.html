@@ -1,0 +1,2331 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Magic Tools MCP 完整接口文档：全部 1978 个 MCP 工具的用法、参数、类型、返回值与调用示例。">
+  <title>计算 接口文档 — Magic Tools MCP API</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../zh-CN.html">
+      <img class="brand-mark" src="../assets/logo.svg" alt="Magic Tools MCP">
+      <span>Magic Tools MCP</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="API navigation">
+      <a href="../api.html">API 索引</a>
+      <a href="../api.html#meta-tools">元工具</a>
+      <a href="../api.html#categories">分类</a>
+      <a href="../api.html#apps">应用</a>
+      <a href="../zh-CN.html">官网首页</a>
+      <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <div class="header-actions">
+      <select class="lang-select" id="lang-select" aria-label="语言">
+        <option value="" selected disabled>简体中文 (API)</option>
+          <option value="../index.html">English</option>
+          <option value="../zh-CN.html">简体中文首页</option>
+          <option value="../zh-TW.html">繁體中文首頁</option>
+          <option value="../ja.html">日本語ホーム</option>
+          <option value="../es.html">Inicio en español</option>
+      </select>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色模式" title="切换深浅色模式">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="api-category-hero">
+    <div class="container">
+      <div class="api-breadcrumb"><a href="../api.html">API 索引</a><span>/</span><span>计算</span></div>
+      <div class="eyebrow">Category · value-calc</div>
+      <h1>计算 接口文档</h1>
+      <p class="section-desc">该分类包含 <strong>15</strong> 个应用、<strong>78</strong> 个 MCP 工具接口。以下列出全部工具的参数、类型、必填项、默认值、返回值与调用示例。</p>
+      <div class="api-cat-pills">
+        <a class="api-cat-pill" href="../api.html#categories">全部分类</a>
+        <a class="api-cat-pill" href="codec.html">编码 <span>59</span></a><a class="api-cat-pill" href="convert.html">转换 <span>147</span></a><a class="api-cat-pill" href="crypto.html">加密 <span>154</span></a><a class="api-cat-pill active" href="value-calc.html">计算 <span>78</span></a><a class="api-cat-pill" href="formatter.html">格式化 <span>95</span></a><a class="api-cat-pill" href="image.html">图片 <span>235</span></a><a class="api-cat-pill" href="generator.html">生成 <span>213</span></a><a class="api-cat-pill" href="game.html">游戏 <span>352</span></a><a class="api-cat-pill" href="network.html">网络 <span>75</span></a><a class="api-cat-pill" href="ops.html">运维 <span>178</span></a><a class="api-cat-pill" href="webmaster.html">站长 <span>104</span></a><a class="api-cat-pill" href="misc.html">其他 <span>284</span></a>
+      </div>
+      <div class="api-search-box local-search">
+        <input id="api-search" type="search" autocomplete="off" placeholder="在本分类中搜索：工具名、应用名、参数、说明…">
+        <div id="api-count" class="api-search-count">共 78 个工具</div>
+      </div>
+    </div>
+  </section>
+  <section class="section api-tools-section">
+    <div class="container">
+      <div class="api-app-chips">
+        <a href="#BCCCheck">BCCCheck <span>10</span></a><a href="#BcryptCalc">BcryptCalc <span>4</span></a><a href="#CMACCalc">CMACCalc <span>5</span></a><a href="#ComplementCalc">ComplementCalc <span>7</span></a><a href="#CRCCheck">CRCCheck <span>7</span></a><a href="#Hash">Hash <span>4</span></a><a href="#HKDFCalc">HKDFCalc <span>8</span></a><a href="#HmacHash">HmacHash <span>1</span></a><a href="#KeccakHash">KeccakHash <span>1</span></a><a href="#KMACCalc">KMACCalc <span>7</span></a><a href="#LRCCheck">LRCCheck <span>11</span></a><a href="#PBKDF2Calc">PBKDF2Calc <span>3</span></a><a href="#PPICalc">PPICalc <span>1</span></a><a href="#ScryptCalc">ScryptCalc <span>8</span></a><a href="#SHA3Hash">SHA3Hash <span>1</span></a>
+      </div>
+      <section class="api-app" id="BCCCheck">
+  <div class="api-app-head">
+    <div>
+      <h2>BCC 校验 <code>BCCCheck</code></h2>
+      <p class="api-muted">10 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="BCCCheck__bccHex" data-search="bcccheck__bcchex bcc 校验（bcccheck）的 bcchex 操作，参数与返回值见下方签名。 bytes number[] ">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__bccHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__bccHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 bccHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>bccHex(bytes: number[]): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">number[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__bccHex-example">{
+  &quot;name&quot;: &quot;BCCCheck__bccHex&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      1,
+      2,
+      3
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__bccXor" data-search="bcccheck__bccxor bcc 校验（bcccheck）的 bccxor 操作，参数与返回值见下方签名。 bytes number[] ">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__bccXor</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__bccXor-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 bccXor 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>bccXor(bytes: number[]): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">number[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__bccXor-example">{
+  &quot;name&quot;: &quot;BCCCheck__bccXor&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      1,
+      2,
+      3
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__byteToBin" data-search="bcccheck__bytetobin bcc 校验（bcccheck）的 bytetobin 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__byteToBin</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__byteToBin-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 byteToBin 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToBin()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__byteToBin-example">{
+  &quot;name&quot;: &quot;BCCCheck__byteToBin&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__byteToDec" data-search="bcccheck__bytetodec bcc 校验（bcccheck）的 bytetodec 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__byteToDec</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__byteToDec-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 byteToDec 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToDec()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__byteToDec-example">{
+  &quot;name&quot;: &quot;BCCCheck__byteToDec&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__byteToHex" data-search="bcccheck__bytetohex bcc 校验（bcccheck）的 bytetohex 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__byteToHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__byteToHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 byteToHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToHex()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__byteToHex-example">{
+  &quot;name&quot;: &quot;BCCCheck__byteToHex&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__byteToOct" data-search="bcccheck__bytetooct bcc 校验（bcccheck）的 bytetooct 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__byteToOct</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__byteToOct-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 byteToOct 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToOct()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__byteToOct-example">{
+  &quot;name&quot;: &quot;BCCCheck__byteToOct&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__parseExpected" data-search="bcccheck__parseexpected bcc 校验（bcccheck）的 parseexpected 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__parseExpected</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__parseExpected-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 parseExpected 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseExpected()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__parseExpected-example">{
+  &quot;name&quot;: &quot;BCCCheck__parseExpected&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__parseHexBytes" data-search="bcccheck__parsehexbytes bcc 校验（bcccheck）的 parsehexbytes 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__parseHexBytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__parseHexBytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 parseHexBytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseHexBytes()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__parseHexBytes-example">{
+  &quot;name&quot;: &quot;BCCCheck__parseHexBytes&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__parseInput" data-search="bcccheck__parseinput bcc 校验（bcccheck）的 parseinput 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__parseInput</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__parseInput-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 parseInput 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseInput()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__parseInput-example">{
+  &quot;name&quot;: &quot;BCCCheck__parseInput&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BCCCheck__strToUtf8Bytes" data-search="bcccheck__strtoutf8bytes bcc 校验（bcccheck）的 strtoutf8bytes 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">BCCCheck__strToUtf8Bytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BCCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BCCCheck__strToUtf8Bytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCC 校验（BCCCheck）的 strToUtf8Bytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>strToUtf8Bytes()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BCCCheck__strToUtf8Bytes-example">{
+  &quot;name&quot;: &quot;BCCCheck__strToUtf8Bytes&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="BcryptCalc">
+  <div class="api-app-head">
+    <div>
+      <h2>BCrypt <code>BcryptCalc</code></h2>
+      <p class="api-muted">4 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BcryptCalc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="BcryptCalc__bcryptCostOf" data-search="bcryptcalc__bcryptcostof bcrypt（bcryptcalc）的 bcryptcostof 操作，参数与返回值见下方签名。 hash string ">
+  <div class="tool-head">
+    <code class="tool-name">BcryptCalc__bcryptCostOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BcryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BcryptCalc__bcryptCostOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCrypt（BcryptCalc）的 bcryptCostOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>bcryptCostOf(hash: string): number | null</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>hash</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number | null</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BcryptCalc__bcryptCostOf-example">{
+  &quot;name&quot;: &quot;BcryptCalc__bcryptCostOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;hash&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BcryptCalc__genBcrypt" data-search="bcryptcalc__genbcrypt bcrypt（bcryptcalc）的 genbcrypt 操作，参数与返回值见下方签名。 text string  cost number ">
+  <div class="tool-head">
+    <code class="tool-name">BcryptCalc__genBcrypt</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BcryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BcryptCalc__genBcrypt-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCrypt（BcryptCalc）的 genBcrypt 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>genBcrypt(text: string, cost?: number): Promise&lt;string&gt;</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>cost</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft">可选</span></td><td><code>BCRYPT_DEFAULT_COST</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Promise&lt;string&gt;</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BcryptCalc__genBcrypt-example">{
+  &quot;name&quot;: &quot;BcryptCalc__genBcrypt&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BcryptCalc__isValidBcryptHash" data-search="bcryptcalc__isvalidbcrypthash bcrypt（bcryptcalc）的 isvalidbcrypthash 操作，参数与返回值见下方签名。 hash string ">
+  <div class="tool-head">
+    <code class="tool-name">BcryptCalc__isValidBcryptHash</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BcryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BcryptCalc__isValidBcryptHash-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCrypt（BcryptCalc）的 isValidBcryptHash 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>isValidBcryptHash(hash: string): boolean</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>hash</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>boolean</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BcryptCalc__isValidBcryptHash-example">{
+  &quot;name&quot;: &quot;BcryptCalc__isValidBcryptHash&quot;,
+  &quot;arguments&quot;: {
+    &quot;hash&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="BcryptCalc__verifyBcrypt" data-search="bcryptcalc__verifybcrypt bcrypt（bcryptcalc）的 verifybcrypt 操作，参数与返回值见下方签名。 text string  hash string ">
+  <div class="tool-head">
+    <code class="tool-name">BcryptCalc__verifyBcrypt</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/BcryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="BcryptCalc__verifyBcrypt-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">BCrypt（BcryptCalc）的 verifyBcrypt 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>verifyBcrypt(text: string, hash: string): Promise&lt;boolean&gt;</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>hash</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Promise&lt;boolean&gt;</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="BcryptCalc__verifyBcrypt-example">{
+  &quot;name&quot;: &quot;BcryptCalc__verifyBcrypt&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;,
+    &quot;hash&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="CMACCalc">
+  <div class="api-app-head">
+    <div>
+      <h2>CMAC 计算 <code>CMACCalc</code></h2>
+      <p class="api-muted">5 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CMACCalc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="CMACCalc__bytesToHex" data-search="cmaccalc__bytestohex cmac 计算（cmaccalc）的 bytestohex 操作，参数与返回值见下方签名。 bytes uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">CMACCalc__bytesToHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CMACCalc__bytesToHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CMAC 计算（CMACCalc）的 bytesToHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>bytesToHex(bytes: Uint8Array): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CMACCalc__bytesToHex-example">{
+  &quot;name&quot;: &quot;CMACCalc__bytesToHex&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CMACCalc__cmac" data-search="cmaccalc__cmac cmac 计算（cmaccalc）的 cmac 操作，参数与返回值见下方签名。 key uint8array  msg uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">CMACCalc__cmac</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CMACCalc__cmac-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CMAC 计算（CMACCalc）的 cmac 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>cmac(key: Uint8Array, msg: Uint8Array): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>key</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>msg</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CMACCalc__cmac-example">{
+  &quot;name&quot;: &quot;CMACCalc__cmac&quot;,
+  &quot;arguments&quot;: {
+    &quot;key&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;msg&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CMACCalc__cmacText" data-search="cmaccalc__cmactext cmac 计算（cmaccalc）的 cmactext 操作，参数与返回值见下方签名。 keytext string  msgtext string  bitlen 128 | 192 | 256 ">
+  <div class="tool-head">
+    <code class="tool-name">CMACCalc__cmacText</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CMACCalc__cmacText-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CMAC 计算（CMACCalc）的 cmacText 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>cmacText(keyText: string, msgText: string, bitLen: 128 | 192 | 256): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>keyText</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>msgText</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>bitLen</code></td><td><code class="type-code">128 | 192 | 256</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CMACCalc__cmacText-example">{
+  &quot;name&quot;: &quot;CMACCalc__cmacText&quot;,
+  &quot;arguments&quot;: {
+    &quot;keyText&quot;: &quot;secret-key&quot;,
+    &quot;msgText&quot;: &quot;test&quot;,
+    &quot;bitLen&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CMACCalc__hexToBytes" data-search="cmaccalc__hextobytes cmac 计算（cmaccalc）的 hextobytes 操作，参数与返回值见下方签名。 hex string ">
+  <div class="tool-head">
+    <code class="tool-name">CMACCalc__hexToBytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CMACCalc__hexToBytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CMAC 计算（CMACCalc）的 hexToBytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hexToBytes(hex: string): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>hex</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CMACCalc__hexToBytes-example">{
+  &quot;name&quot;: &quot;CMACCalc__hexToBytes&quot;,
+  &quot;arguments&quot;: {
+    &quot;hex&quot;: &quot;68656c6c6f&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CMACCalc__utf8Bytes" data-search="cmaccalc__utf8bytes cmac 计算（cmaccalc）的 utf8bytes 操作，参数与返回值见下方签名。 s string ">
+  <div class="tool-head">
+    <code class="tool-name">CMACCalc__utf8Bytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CMACCalc__utf8Bytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CMAC 计算（CMACCalc）的 utf8Bytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>utf8Bytes(s: string): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>s</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CMACCalc__utf8Bytes-example">{
+  &quot;name&quot;: &quot;CMACCalc__utf8Bytes&quot;,
+  &quot;arguments&quot;: {
+    &quot;s&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="ComplementCalc">
+  <div class="api-app-head">
+    <div>
+      <h2>原码/反码/补码计算 <code>ComplementCalc</code></h2>
+      <p class="api-muted">7 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="ComplementCalc__decodeNumber" data-search="complementcalc__decodenumber 原码/反码/补码计算（complementcalc）的 decodenumber 操作，参数与返回值见下方签名。 text string  bits number  kind decodekind ">
+  <div class="tool-head">
+    <code class="tool-name">ComplementCalc__decodeNumber</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ComplementCalc__decodeNumber-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">原码/反码/补码计算（ComplementCalc）的 decodeNumber 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>decodeNumber(text: string, bits: number, kind: DecodeKind): DecodeOut</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>bits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>kind</code></td><td><code class="type-code">DecodeKind</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>DecodeOut</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ComplementCalc__decodeNumber-example">{
+  &quot;name&quot;: &quot;ComplementCalc__decodeNumber&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;,
+    &quot;bits&quot;: 1,
+    &quot;kind&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ComplementCalc__encodeNumber" data-search="complementcalc__encodenumber 原码/反码/补码计算（complementcalc）的 encodenumber 操作，参数与返回值见下方签名。 text string  bits number ">
+  <div class="tool-head">
+    <code class="tool-name">ComplementCalc__encodeNumber</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ComplementCalc__encodeNumber-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">原码/反码/补码计算（ComplementCalc）的 encodeNumber 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>encodeNumber(text: string, bits: number): EncodeOut</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>bits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>EncodeOut</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ComplementCalc__encodeNumber-example">{
+  &quot;name&quot;: &quot;ComplementCalc__encodeNumber&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;,
+    &quot;bits&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ComplementCalc__maxSigned" data-search="complementcalc__maxsigned 原码/反码/补码计算（complementcalc）的 maxsigned 操作，参数与返回值见下方签名。 bits number ">
+  <div class="tool-head">
+    <code class="tool-name">ComplementCalc__maxSigned</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ComplementCalc__maxSigned-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">原码/反码/补码计算（ComplementCalc）的 maxSigned 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>maxSigned(bits: number): bigint</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>bigint</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ComplementCalc__maxSigned-example">{
+  &quot;name&quot;: &quot;ComplementCalc__maxSigned&quot;,
+  &quot;arguments&quot;: {
+    &quot;bits&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ComplementCalc__maxUnsigned" data-search="complementcalc__maxunsigned 原码/反码/补码计算（complementcalc）的 maxunsigned 操作，参数与返回值见下方签名。 bits number ">
+  <div class="tool-head">
+    <code class="tool-name">ComplementCalc__maxUnsigned</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ComplementCalc__maxUnsigned-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">原码/反码/补码计算（ComplementCalc）的 maxUnsigned 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>maxUnsigned(bits: number): bigint</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>bigint</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ComplementCalc__maxUnsigned-example">{
+  &quot;name&quot;: &quot;ComplementCalc__maxUnsigned&quot;,
+  &quot;arguments&quot;: {
+    &quot;bits&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ComplementCalc__minSigned" data-search="complementcalc__minsigned 原码/反码/补码计算（complementcalc）的 minsigned 操作，参数与返回值见下方签名。 bits number ">
+  <div class="tool-head">
+    <code class="tool-name">ComplementCalc__minSigned</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ComplementCalc__minSigned-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">原码/反码/补码计算（ComplementCalc）的 minSigned 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>minSigned(bits: number): bigint</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>bigint</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ComplementCalc__minSigned-example">{
+  &quot;name&quot;: &quot;ComplementCalc__minSigned&quot;,
+  &quot;arguments&quot;: {
+    &quot;bits&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ComplementCalc__signedRangeText" data-search="complementcalc__signedrangetext 原码/反码/补码计算（complementcalc）的 signedrangetext 操作，参数与返回值见下方签名。 bits number ">
+  <div class="tool-head">
+    <code class="tool-name">ComplementCalc__signedRangeText</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ComplementCalc__signedRangeText-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">原码/反码/补码计算（ComplementCalc）的 signedRangeText 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>signedRangeText(bits: number): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ComplementCalc__signedRangeText-example">{
+  &quot;name&quot;: &quot;ComplementCalc__signedRangeText&quot;,
+  &quot;arguments&quot;: {
+    &quot;bits&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ComplementCalc__unsignedRangeText" data-search="complementcalc__unsignedrangetext 原码/反码/补码计算（complementcalc）的 unsignedrangetext 操作，参数与返回值见下方签名。 bits number ">
+  <div class="tool-head">
+    <code class="tool-name">ComplementCalc__unsignedRangeText</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ComplementCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ComplementCalc__unsignedRangeText-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">原码/反码/补码计算（ComplementCalc）的 unsignedRangeText 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>unsignedRangeText(bits: number): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ComplementCalc__unsignedRangeText-example">{
+  &quot;name&quot;: &quot;ComplementCalc__unsignedRangeText&quot;,
+  &quot;arguments&quot;: {
+    &quot;bits&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="CRCCheck">
+  <div class="api-app-head">
+    <div>
+      <h2>CRC 校验 <code>CRCCheck</code></h2>
+      <p class="api-muted">7 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="CRCCheck__algoSummary" data-search="crccheck__algosummary crc 校验（crccheck）的 algosummary 操作，参数与返回值见下方签名。 p crcparam ">
+  <div class="tool-head">
+    <code class="tool-name">CRCCheck__algoSummary</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CRCCheck__algoSummary-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CRC 校验（CRCCheck）的 algoSummary 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>algoSummary(p: CRCParam): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>p</code></td><td><code class="type-code">CRCParam</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CRCCheck__algoSummary-example">{
+  &quot;name&quot;: &quot;CRCCheck__algoSummary&quot;,
+  &quot;arguments&quot;: {
+    &quot;p&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CRCCheck__computeCrc" data-search="crccheck__computecrc crc 校验（crccheck）的 computecrc 操作，参数与返回值见下方签名。 bytes number[]  p crcparam ">
+  <div class="tool-head">
+    <code class="tool-name">CRCCheck__computeCrc</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CRCCheck__computeCrc-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CRC 校验（CRCCheck）的 computeCrc 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>computeCrc(bytes: number[], p: CRCParam): bigint</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">number[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>p</code></td><td><code class="type-code">CRCParam</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>bigint</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CRCCheck__computeCrc-example">{
+  &quot;name&quot;: &quot;CRCCheck__computeCrc&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      1,
+      2,
+      3
+    ],
+    &quot;p&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CRCCheck__crcOf" data-search="crccheck__crcof crc 校验（crccheck）的 crcof 操作，参数与返回值见下方签名。 input string  mode 'hex' | 'ascii'  algoname string ">
+  <div class="tool-head">
+    <code class="tool-name">CRCCheck__crcOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CRCCheck__crcOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CRC 校验（CRCCheck）的 crcOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>crcOf(input: string, mode: 'hex' | 'ascii', algoName: string): CRCResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>input</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>mode</code></td><td><code class="type-code">'hex' | 'ascii'</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>algoName</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>CRCResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CRCCheck__crcOf-example">{
+  &quot;name&quot;: &quot;CRCCheck__crcOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;input&quot;: &quot;hello world&quot;,
+    &quot;mode&quot;: &quot;hex&quot;,
+    &quot;algoName&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CRCCheck__crcOfAscii" data-search="crccheck__crcofascii crc 校验（crccheck）的 crcofascii 操作，参数与返回值见下方签名。 text string  algoname string ">
+  <div class="tool-head">
+    <code class="tool-name">CRCCheck__crcOfAscii</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CRCCheck__crcOfAscii-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CRC 校验（CRCCheck）的 crcOfAscii 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>crcOfAscii(text: string, algoName: string): CRCResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>algoName</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>CRCResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CRCCheck__crcOfAscii-example">{
+  &quot;name&quot;: &quot;CRCCheck__crcOfAscii&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;,
+    &quot;algoName&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CRCCheck__findAlgo" data-search="crccheck__findalgo crc 校验（crccheck）的 findalgo 操作，参数与返回值见下方签名。 name string ">
+  <div class="tool-head">
+    <code class="tool-name">CRCCheck__findAlgo</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CRCCheck__findAlgo-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CRC 校验（CRCCheck）的 findAlgo 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>findAlgo(name: string): CRCParam</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>name</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>CRCParam</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CRCCheck__findAlgo-example">{
+  &quot;name&quot;: &quot;CRCCheck__findAlgo&quot;,
+  &quot;arguments&quot;: {
+    &quot;name&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CRCCheck__formatCrc" data-search="crccheck__formatcrc crc 校验（crccheck）的 formatcrc 操作，参数与返回值见下方签名。 v bigint  width number ">
+  <div class="tool-head">
+    <code class="tool-name">CRCCheck__formatCrc</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CRCCheck__formatCrc-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CRC 校验（CRCCheck）的 formatCrc 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>formatCrc(v: bigint, width: number): CRCResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>v</code></td><td><code class="type-code">bigint</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>width</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>CRCResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CRCCheck__formatCrc-example">{
+  &quot;name&quot;: &quot;CRCCheck__formatCrc&quot;,
+  &quot;arguments&quot;: {
+    &quot;v&quot;: &quot;123456789&quot;,
+    &quot;width&quot;: 120
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="CRCCheck__polyFormula" data-search="crccheck__polyformula crc 校验（crccheck）的 polyformula 操作，参数与返回值见下方签名。 p crcparam ">
+  <div class="tool-head">
+    <code class="tool-name">CRCCheck__polyFormula</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/CRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CRCCheck__polyFormula-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">CRC 校验（CRCCheck）的 polyFormula 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>polyFormula(p: CRCParam): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>p</code></td><td><code class="type-code">CRCParam</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CRCCheck__polyFormula-example">{
+  &quot;name&quot;: &quot;CRCCheck__polyFormula&quot;,
+  &quot;arguments&quot;: {
+    &quot;p&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="Hash">
+  <div class="api-app-head">
+    <div>
+      <h2>Hash 值计算 <code>Hash</code></h2>
+      <p class="api-muted">4 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/Hash.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="Hash__getPasswordList" data-search="hash__getpasswordlist hash 值计算（hash）的 getpasswordlist 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">Hash__getPasswordList</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/Hash.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="Hash__getPasswordList-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Hash 值计算（Hash）的 getPasswordList 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>getPasswordList(): Array&lt;string&gt;</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Array&lt;string&gt;</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="Hash__getPasswordList-example">{
+  &quot;name&quot;: &quot;Hash__getPasswordList&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="Hash__setPasswordList" data-search="hash__setpasswordlist hash 值计算（hash）的 setpasswordlist 操作，参数与返回值见下方签名。 list array&lt;string&gt; ">
+  <div class="tool-head">
+    <code class="tool-name">Hash__setPasswordList</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/Hash.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="Hash__setPasswordList-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Hash 值计算（Hash）的 setPasswordList 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>setPasswordList(list: Array&lt;string&gt;): void</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>list</code></td><td><code class="type-code">Array&lt;string&gt;</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="Hash__setPasswordList-example">{
+  &quot;name&quot;: &quot;Hash__setPasswordList&quot;,
+  &quot;arguments&quot;: {
+    &quot;list&quot;: [
+      &quot;a&quot;,
+      &quot;b&quot;
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="Hash__hashAll" data-search="hash__hashall 计算 md5(32/16位)/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160/sm3 摘要 value string  uppercase boolean  trim boolean ">
+  <div class="tool-head">
+    <code class="tool-name">Hash__hashAll</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/Hash.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="Hash__hashAll-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">计算 MD5(32/16位)/SHA1/SHA224/SHA256/SHA384/SHA512/SHA3/RipeMD160/SM3 摘要</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hashAll(value: string, uppercase?: boolean, trim?: boolean): HashAll</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>uppercase</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>false</code></td></tr><tr><td><code>trim</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>true</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>HashAll</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="Hash__hashAll-example">{
+  &quot;name&quot;: &quot;Hash__hashAll&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="Hash__hmacAll" data-search="hash__hmacall 计算 hmac 摘要 (md5/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160) value string  passphrase string  uppercase boolean  trim boolean ">
+  <div class="tool-head">
+    <code class="tool-name">Hash__hmacAll</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/Hash.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="Hash__hmacAll-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">计算 HMAC 摘要 (md5/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hmacAll(value: string, passphrase: string, uppercase?: boolean, trim?: boolean): HmacAll</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>passphrase</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>uppercase</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>false</code></td></tr><tr><td><code>trim</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>true</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>HmacAll</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="Hash__hmacAll-example">{
+  &quot;name&quot;: &quot;Hash__hmacAll&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: &quot;hello world&quot;,
+    &quot;passphrase&quot;: &quot;password123&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="HKDFCalc">
+  <div class="api-app-head">
+    <div>
+      <h2>HKDF 计算 <code>HKDFCalc</code></h2>
+      <p class="api-muted">8 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="HKDFCalc__bytesToHex" data-search="hkdfcalc__bytestohex hkdf 计算（hkdfcalc）的 bytestohex 操作，参数与返回值见下方签名。 bytes uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__bytesToHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__bytesToHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 bytesToHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>bytesToHex(bytes: Uint8Array): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__bytesToHex-example">{
+  &quot;name&quot;: &quot;HKDFCalc__bytesToHex&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HKDFCalc__getHashLen" data-search="hkdfcalc__gethashlen hkdf 计算（hkdfcalc）的 gethashlen 操作，参数与返回值见下方签名。 algo string ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__getHashLen</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__getHashLen-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 getHashLen 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>getHashLen(algo: string): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>algo</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__getHashLen-example">{
+  &quot;name&quot;: &quot;HKDFCalc__getHashLen&quot;,
+  &quot;arguments&quot;: {
+    &quot;algo&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HKDFCalc__hexToBytes" data-search="hkdfcalc__hextobytes hkdf 计算（hkdfcalc）的 hextobytes 操作，参数与返回值见下方签名。 hex string ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__hexToBytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__hexToBytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 hexToBytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hexToBytes(hex: string): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>hex</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__hexToBytes-example">{
+  &quot;name&quot;: &quot;HKDFCalc__hexToBytes&quot;,
+  &quot;arguments&quot;: {
+    &quot;hex&quot;: &quot;68656c6c6f&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HKDFCalc__hkdf" data-search="hkdfcalc__hkdf hkdf 计算（hkdfcalc）的 hkdf 操作，参数与返回值见下方签名。 algo string  ikm uint8array  salt uint8array  info uint8array  outlen number ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__hkdf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__hkdf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 hkdf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hkdf(algo: string, ikm: Uint8Array, salt: Uint8Array, info: Uint8Array, outLen: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>algo</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>ikm</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>salt</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>info</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>outLen</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__hkdf-example">{
+  &quot;name&quot;: &quot;HKDFCalc__hkdf&quot;,
+  &quot;arguments&quot;: {
+    &quot;algo&quot;: &quot;test&quot;,
+    &quot;ikm&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;salt&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;info&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;outLen&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HKDFCalc__hkdfExpand" data-search="hkdfcalc__hkdfexpand hkdf 计算（hkdfcalc）的 hkdfexpand 操作，参数与返回值见下方签名。 algo string  prk uint8array  info uint8array  outlen number ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__hkdfExpand</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__hkdfExpand-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 hkdfExpand 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hkdfExpand(algo: string, prk: Uint8Array, info: Uint8Array, outLen: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>algo</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>prk</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>info</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>outLen</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__hkdfExpand-example">{
+  &quot;name&quot;: &quot;HKDFCalc__hkdfExpand&quot;,
+  &quot;arguments&quot;: {
+    &quot;algo&quot;: &quot;test&quot;,
+    &quot;prk&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;info&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;outLen&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HKDFCalc__hkdfExtract" data-search="hkdfcalc__hkdfextract hkdf 计算（hkdfcalc）的 hkdfextract 操作，参数与返回值见下方签名。 algo string  ikm uint8array  salt uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__hkdfExtract</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__hkdfExtract-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 hkdfExtract 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hkdfExtract(algo: string, ikm: Uint8Array, salt: Uint8Array): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>algo</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>ikm</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>salt</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__hkdfExtract-example">{
+  &quot;name&quot;: &quot;HKDFCalc__hkdfExtract&quot;,
+  &quot;arguments&quot;: {
+    &quot;algo&quot;: &quot;test&quot;,
+    &quot;ikm&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;salt&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HKDFCalc__isHashAlgo" data-search="hkdfcalc__ishashalgo hkdf 计算（hkdfcalc）的 ishashalgo 操作，参数与返回值见下方签名。 algo string ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__isHashAlgo</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__isHashAlgo-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 isHashAlgo 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>isHashAlgo(algo: string): algo is keyof typeof ALGO_TABLE</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>algo</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>algo is keyof typeof ALGO_TABLE</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__isHashAlgo-example">{
+  &quot;name&quot;: &quot;HKDFCalc__isHashAlgo&quot;,
+  &quot;arguments&quot;: {
+    &quot;algo&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HKDFCalc__utf8Bytes" data-search="hkdfcalc__utf8bytes hkdf 计算（hkdfcalc）的 utf8bytes 操作，参数与返回值见下方签名。 s string ">
+  <div class="tool-head">
+    <code class="tool-name">HKDFCalc__utf8Bytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HKDFCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HKDFCalc__utf8Bytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HKDF 计算（HKDFCalc）的 utf8Bytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>utf8Bytes(s: string): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>s</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HKDFCalc__utf8Bytes-example">{
+  &quot;name&quot;: &quot;HKDFCalc__utf8Bytes&quot;,
+  &quot;arguments&quot;: {
+    &quot;s&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="HmacHash">
+  <div class="api-app-head">
+    <div>
+      <h2>HmacHash 值计算 <code>HmacHash</code></h2>
+      <p class="api-muted">1 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HmacHash.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="HmacHash__hmacAll" data-search="hmachash__hmacall 计算 hmac 摘要 (md5/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160) value string  passphrase string  uppercase boolean  trim boolean ">
+  <div class="tool-head">
+    <code class="tool-name">HmacHash__hmacAll</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/HmacHash.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HmacHash__hmacAll-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">计算 HMAC 摘要 (md5/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hmacAll(value: string, passphrase: string, uppercase?: boolean, trim?: boolean): HmacAll</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>passphrase</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>uppercase</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>false</code></td></tr><tr><td><code>trim</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>true</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>HmacAll</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HmacHash__hmacAll-example">{
+  &quot;name&quot;: &quot;HmacHash__hmacAll&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: &quot;hello world&quot;,
+    &quot;passphrase&quot;: &quot;password123&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="KeccakHash">
+  <div class="api-app-head">
+    <div>
+      <h2>Keccak Hash 值计算 <code>KeccakHash</code></h2>
+      <p class="api-muted">1 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KeccakHash.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="KeccakHash__computeKeccakHash" data-search="keccakhash__computekeccakhash keccak hash 值计算（keccakhash）的 computekeccakhash 操作，参数与返回值见下方签名。 text string ">
+  <div class="tool-head">
+    <code class="tool-name">KeccakHash__computeKeccakHash</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KeccakHash.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KeccakHash__computeKeccakHash-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Keccak Hash 值计算（KeccakHash）的 computeKeccakHash 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>computeKeccakHash(text: string): KeccakHashResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>KeccakHashResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KeccakHash__computeKeccakHash-example">{
+  &quot;name&quot;: &quot;KeccakHash__computeKeccakHash&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="KMACCalc">
+  <div class="api-app-head">
+    <div>
+      <h2>KMAC 计算 <code>KMACCalc</code></h2>
+      <p class="api-muted">7 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="KMACCalc__bytesToHex" data-search="kmaccalc__bytestohex kmac 计算（kmaccalc）的 bytestohex 操作，参数与返回值见下方签名。 bytes uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">KMACCalc__bytesToHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KMACCalc__bytesToHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">KMAC 计算（KMACCalc）的 bytesToHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>bytesToHex(bytes: Uint8Array): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KMACCalc__bytesToHex-example">{
+  &quot;name&quot;: &quot;KMACCalc__bytesToHex&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="KMACCalc__hexToBytes" data-search="kmaccalc__hextobytes kmac 计算（kmaccalc）的 hextobytes 操作，参数与返回值见下方签名。 hex string ">
+  <div class="tool-head">
+    <code class="tool-name">KMACCalc__hexToBytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KMACCalc__hexToBytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">KMAC 计算（KMACCalc）的 hexToBytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hexToBytes(hex: string): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>hex</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KMACCalc__hexToBytes-example">{
+  &quot;name&quot;: &quot;KMACCalc__hexToBytes&quot;,
+  &quot;arguments&quot;: {
+    &quot;hex&quot;: &quot;68656c6c6f&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="KMACCalc__kmac" data-search="kmaccalc__kmac kmac 计算（kmaccalc）的 kmac 操作，参数与返回值见下方签名。 opts kmacoptions ">
+  <div class="tool-head">
+    <code class="tool-name">KMACCalc__kmac</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KMACCalc__kmac-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">KMAC 计算（KMACCalc）的 kmac 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>kmac(opts: KmacOptions): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>opts</code></td><td><code class="type-code">KmacOptions</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KMACCalc__kmac-example">{
+  &quot;name&quot;: &quot;KMACCalc__kmac&quot;,
+  &quot;arguments&quot;: {
+    &quot;opts&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="KMACCalc__kmacHex" data-search="kmaccalc__kmachex kmac 计算（kmaccalc）的 kmachex 操作，参数与返回值见下方签名。 opts omit&lt;kmacoptions, 'key' | 'data'&gt; &amp; { key :string | uint8array; data :string | uint8array } ">
+  <div class="tool-head">
+    <code class="tool-name">KMACCalc__kmacHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KMACCalc__kmacHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">KMAC 计算（KMACCalc）的 kmacHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>kmacHex(opts: Omit&lt;KmacOptions, 'key' | 'data'&gt; &amp; { key :string | Uint8Array; data :string | Uint8Array }): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>opts</code></td><td><code class="type-code">Omit&lt;KmacOptions, 'key' | 'data'&gt; &amp; { key :string | Uint8Array; data :string | Uint8Array }</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KMACCalc__kmacHex-example">{
+  &quot;name&quot;: &quot;KMACCalc__kmacHex&quot;,
+  &quot;arguments&quot;: {
+    &quot;opts&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="KMACCalc__leftEncode" data-search="kmaccalc__leftencode kmac 计算（kmaccalc）的 leftencode 操作，参数与返回值见下方签名。 x number ">
+  <div class="tool-head">
+    <code class="tool-name">KMACCalc__leftEncode</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KMACCalc__leftEncode-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">KMAC 计算（KMACCalc）的 leftEncode 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>leftEncode(x: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>x</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KMACCalc__leftEncode-example">{
+  &quot;name&quot;: &quot;KMACCalc__leftEncode&quot;,
+  &quot;arguments&quot;: {
+    &quot;x&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="KMACCalc__rightEncode" data-search="kmaccalc__rightencode kmac 计算（kmaccalc）的 rightencode 操作，参数与返回值见下方签名。 x number ">
+  <div class="tool-head">
+    <code class="tool-name">KMACCalc__rightEncode</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KMACCalc__rightEncode-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">KMAC 计算（KMACCalc）的 rightEncode 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>rightEncode(x: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>x</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KMACCalc__rightEncode-example">{
+  &quot;name&quot;: &quot;KMACCalc__rightEncode&quot;,
+  &quot;arguments&quot;: {
+    &quot;x&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="KMACCalc__utf8Bytes" data-search="kmaccalc__utf8bytes kmac 计算（kmaccalc）的 utf8bytes 操作，参数与返回值见下方签名。 s string ">
+  <div class="tool-head">
+    <code class="tool-name">KMACCalc__utf8Bytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/KMACCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="KMACCalc__utf8Bytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">KMAC 计算（KMACCalc）的 utf8Bytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>utf8Bytes(s: string): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>s</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="KMACCalc__utf8Bytes-example">{
+  &quot;name&quot;: &quot;KMACCalc__utf8Bytes&quot;,
+  &quot;arguments&quot;: {
+    &quot;s&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="LRCCheck">
+  <div class="api-app-head">
+    <div>
+      <h2>LRC 校验 <code>LRCCheck</code></h2>
+      <p class="api-muted">11 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="LRCCheck__byteToBin" data-search="lrccheck__bytetobin lrc 校验（lrccheck）的 bytetobin 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__byteToBin</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__byteToBin-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 byteToBin 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToBin()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__byteToBin-example">{
+  &quot;name&quot;: &quot;LRCCheck__byteToBin&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__byteToDec" data-search="lrccheck__bytetodec lrc 校验（lrccheck）的 bytetodec 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__byteToDec</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__byteToDec-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 byteToDec 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToDec()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__byteToDec-example">{
+  &quot;name&quot;: &quot;LRCCheck__byteToDec&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__byteToHex" data-search="lrccheck__bytetohex lrc 校验（lrccheck）的 bytetohex 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__byteToHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__byteToHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 byteToHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToHex()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__byteToHex-example">{
+  &quot;name&quot;: &quot;LRCCheck__byteToHex&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__byteToOct" data-search="lrccheck__bytetooct lrc 校验（lrccheck）的 bytetooct 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__byteToOct</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__byteToOct-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 byteToOct 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>byteToOct()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__byteToOct-example">{
+  &quot;name&quot;: &quot;LRCCheck__byteToOct&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__computeLrc" data-search="lrccheck__computelrc lrc 校验（lrccheck）的 computelrc 操作，参数与返回值见下方签名。 bytes number[]  algo 'twos' | 'sum' ">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__computeLrc</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__computeLrc-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 computeLrc 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>computeLrc(bytes: number[], algo: 'twos' | 'sum'): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">number[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>algo</code></td><td><code class="type-code">'twos' | 'sum'</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__computeLrc-example">{
+  &quot;name&quot;: &quot;LRCCheck__computeLrc&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      1,
+      2,
+      3
+    ],
+    &quot;algo&quot;: &quot;twos&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__lrcSum" data-search="lrccheck__lrcsum lrc 校验（lrccheck）的 lrcsum 操作，参数与返回值见下方签名。 bytes number[] ">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__lrcSum</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__lrcSum-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 lrcSum 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>lrcSum(bytes: number[]): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">number[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__lrcSum-example">{
+  &quot;name&quot;: &quot;LRCCheck__lrcSum&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      1,
+      2,
+      3
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__lrcTwos" data-search="lrccheck__lrctwos lrc 校验（lrccheck）的 lrctwos 操作，参数与返回值见下方签名。 bytes number[] ">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__lrcTwos</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__lrcTwos-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 lrcTwos 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>lrcTwos(bytes: number[]): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">number[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__lrcTwos-example">{
+  &quot;name&quot;: &quot;LRCCheck__lrcTwos&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      1,
+      2,
+      3
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__parseExpected" data-search="lrccheck__parseexpected lrc 校验（lrccheck）的 parseexpected 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__parseExpected</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__parseExpected-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 parseExpected 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseExpected()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__parseExpected-example">{
+  &quot;name&quot;: &quot;LRCCheck__parseExpected&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__parseHexBytes" data-search="lrccheck__parsehexbytes lrc 校验（lrccheck）的 parsehexbytes 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__parseHexBytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__parseHexBytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 parseHexBytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseHexBytes()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__parseHexBytes-example">{
+  &quot;name&quot;: &quot;LRCCheck__parseHexBytes&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__parseInput" data-search="lrccheck__parseinput lrc 校验（lrccheck）的 parseinput 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__parseInput</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__parseInput-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 parseInput 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseInput()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__parseInput-example">{
+  &quot;name&quot;: &quot;LRCCheck__parseInput&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="LRCCheck__strToUtf8Bytes" data-search="lrccheck__strtoutf8bytes lrc 校验（lrccheck）的 strtoutf8bytes 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">LRCCheck__strToUtf8Bytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/LRCCheck.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="LRCCheck__strToUtf8Bytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LRC 校验（LRCCheck）的 strToUtf8Bytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>strToUtf8Bytes()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="LRCCheck__strToUtf8Bytes-example">{
+  &quot;name&quot;: &quot;LRCCheck__strToUtf8Bytes&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="PBKDF2Calc">
+  <div class="api-app-head">
+    <div>
+      <h2>PBKDF2 值计算 <code>PBKDF2Calc</code></h2>
+      <p class="api-muted">3 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/PBKDF2Calc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="PBKDF2Calc__genValuePlaceholder" data-search="pbkdf2calc__genvalueplaceholder pbkdf2 值计算（pbkdf2calc）的 genvalueplaceholder 操作，参数与返回值见下方签名。 algo string ">
+  <div class="tool-head">
+    <code class="tool-name">PBKDF2Calc__genValuePlaceholder</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/PBKDF2Calc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="PBKDF2Calc__genValuePlaceholder-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">PBKDF2 值计算（PBKDF2Calc）的 genValuePlaceholder 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>genValuePlaceholder(algo: string)</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>algo</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="PBKDF2Calc__genValuePlaceholder-example">{
+  &quot;name&quot;: &quot;PBKDF2Calc__genValuePlaceholder&quot;,
+  &quot;arguments&quot;: {
+    &quot;algo&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="PBKDF2Calc__getHashAlgo" data-search="pbkdf2calc__gethashalgo pbkdf2 值计算（pbkdf2calc）的 gethashalgo 操作，参数与返回值见下方签名。 hash string ">
+  <div class="tool-head">
+    <code class="tool-name">PBKDF2Calc__getHashAlgo</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/PBKDF2Calc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="PBKDF2Calc__getHashAlgo-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">PBKDF2 值计算（PBKDF2Calc）的 getHashAlgo 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>getHashAlgo(hash: string)</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>hash</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="PBKDF2Calc__getHashAlgo-example">{
+  &quot;name&quot;: &quot;PBKDF2Calc__getHashAlgo&quot;,
+  &quot;arguments&quot;: {
+    &quot;hash&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="PBKDF2Calc__pbkdf2" data-search="pbkdf2calc__pbkdf2 计算 pbkdf2 派生密钥 (hex 输出; keylength 单位 bit; hashalgo: md5/sha1/sha224/sha256/sha384/sha512/sha3/ripemd160) value string  salt string  iterations number  keylength number  hashalgo string  uppercase boolean ">
+  <div class="tool-head">
+    <code class="tool-name">PBKDF2Calc__pbkdf2</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/PBKDF2Calc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="PBKDF2Calc__pbkdf2-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">计算 PBKDF2 派生密钥 (Hex 输出; keyLength 单位 bit; hashAlgo: MD5/SHA1/SHA224/SHA256/SHA384/SHA512/SHA3/RIPEMD160)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>pbkdf2(value: string, salt: string, iterations?: number, keyLength?: number, hashAlgo?: string, uppercase?: boolean): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>salt</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>iterations</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft">可选</span></td><td><code>1000</code></td></tr><tr><td><code>keyLength</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft">可选</span></td><td><code>128</code></td></tr><tr><td><code>hashAlgo</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'SHA256'</code></td></tr><tr><td><code>uppercase</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>false</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="PBKDF2Calc__pbkdf2-example">{
+  &quot;name&quot;: &quot;PBKDF2Calc__pbkdf2&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: &quot;hello world&quot;,
+    &quot;salt&quot;: &quot;salt&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="PPICalc">
+  <div class="api-app-head">
+    <div>
+      <h2>PPI计算 <code>PPICalc</code></h2>
+      <p class="api-muted">1 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/PPICalc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="PPICalc__calcPpi" data-search="ppicalc__calcppi ppi计算（ppicalc）的 calcppi 操作，参数与返回值见下方签名。 { widthpx, heightpx, diaginch } ppiparams ">
+  <div class="tool-head">
+    <code class="tool-name">PPICalc__calcPpi</code>
+    <div class="tool-badges"><span class="badge-soft">单对象参数</span><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/PPICalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="PPICalc__calcPpi-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">PPI计算（PPICalc）的 calcPpi 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>calcPpi({ widthPx, heightPx, diagInch }: PpiParams): PpiResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>{ widthPx, heightPx, diagInch }</code></td><td><code class="type-code">PpiParams</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>PpiResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="PPICalc__calcPpi-example">{
+  &quot;name&quot;: &quot;PPICalc__calcPpi&quot;,
+  &quot;arguments&quot;: {
+    &quot;{ widthPx, heightPx, diagInch }&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="ScryptCalc">
+  <div class="api-app-head">
+    <div>
+      <h2>Scrypt <code>ScryptCalc</code></h2>
+      <p class="api-muted">8 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="ScryptCalc__blockMix" data-search="scryptcalc__blockmix scrypt（scryptcalc）的 blockmix 操作，参数与返回值见下方签名。 b uint8array  r number ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__blockMix</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__blockMix-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 blockMix 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>blockMix(b: Uint8Array, r: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>b</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>r</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__blockMix-example">{
+  &quot;name&quot;: &quot;ScryptCalc__blockMix&quot;,
+  &quot;arguments&quot;: {
+    &quot;b&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;r&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ScryptCalc__hmacSha256" data-search="scryptcalc__hmacsha256 scrypt（scryptcalc）的 hmacsha256 操作，参数与返回值见下方签名。 key uint8array  msg uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__hmacSha256</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__hmacSha256-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 hmacSha256 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hmacSha256(key: Uint8Array, msg: Uint8Array): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>key</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>msg</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__hmacSha256-example">{
+  &quot;name&quot;: &quot;ScryptCalc__hmacSha256&quot;,
+  &quot;arguments&quot;: {
+    &quot;key&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;msg&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ScryptCalc__pbkdf2Sha256" data-search="scryptcalc__pbkdf2sha256 scrypt（scryptcalc）的 pbkdf2sha256 操作，参数与返回值见下方签名。 password uint8array  salt uint8array  iterations number  dklen number ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__pbkdf2Sha256</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__pbkdf2Sha256-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 pbkdf2Sha256 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>pbkdf2Sha256(password: Uint8Array, salt: Uint8Array, iterations: number, dkLen: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>password</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>salt</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>iterations</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>dkLen</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__pbkdf2Sha256-example">{
+  &quot;name&quot;: &quot;ScryptCalc__pbkdf2Sha256&quot;,
+  &quot;arguments&quot;: {
+    &quot;password&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;salt&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;iterations&quot;: 1000,
+    &quot;dkLen&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ScryptCalc__romix" data-search="scryptcalc__romix scrypt（scryptcalc）的 romix 操作，参数与返回值见下方签名。 b uint8array  n number  r number ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__romix</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__romix-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 romix 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>romix(b: Uint8Array, n: number, r: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>b</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>n</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>r</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__romix-example">{
+  &quot;name&quot;: &quot;ScryptCalc__romix&quot;,
+  &quot;arguments&quot;: {
+    &quot;b&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;n&quot;: 1,
+    &quot;r&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ScryptCalc__salsa208" data-search="scryptcalc__salsa208 scrypt（scryptcalc）的 salsa208 操作，参数与返回值见下方签名。 input uint8array  output uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__salsa208</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__salsa208-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 salsa208 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>salsa208(input: Uint8Array, output: Uint8Array): void</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>input</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>output</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__salsa208-example">{
+  &quot;name&quot;: &quot;ScryptCalc__salsa208&quot;,
+  &quot;arguments&quot;: {
+    &quot;input&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ],
+    &quot;output&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ScryptCalc__scrypt" data-search="scryptcalc__scrypt scrypt（scryptcalc）的 scrypt 操作，参数与返回值见下方签名。 password string | uint8array  salt string | uint8array  params scryptparams  dklen number ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__scrypt</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__scrypt-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 scrypt 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>scrypt(password: string | Uint8Array, salt: string | Uint8Array, params: ScryptParams, dkLen: number): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>password</code></td><td><code class="type-code">string | Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>salt</code></td><td><code class="type-code">string | Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>params</code></td><td><code class="type-code">ScryptParams</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>dkLen</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__scrypt-example">{
+  &quot;name&quot;: &quot;ScryptCalc__scrypt&quot;,
+  &quot;arguments&quot;: {
+    &quot;password&quot;: {},
+    &quot;salt&quot;: {},
+    &quot;params&quot;: {},
+    &quot;dkLen&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ScryptCalc__sha256" data-search="scryptcalc__sha256 scrypt（scryptcalc）的 sha256 操作，参数与返回值见下方签名。 data uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__sha256</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__sha256-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 sha256 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>sha256(data: Uint8Array): Uint8Array</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>data</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Uint8Array</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__sha256-example">{
+  &quot;name&quot;: &quot;ScryptCalc__sha256&quot;,
+  &quot;arguments&quot;: {
+    &quot;data&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="ScryptCalc__toHex" data-search="scryptcalc__tohex scrypt（scryptcalc）的 tohex 操作，参数与返回值见下方签名。 bytes uint8array ">
+  <div class="tool-head">
+    <code class="tool-name">ScryptCalc__toHex</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/ScryptCalc.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="ScryptCalc__toHex-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Scrypt（ScryptCalc）的 toHex 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>toHex(bytes: Uint8Array): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bytes</code></td><td><code class="type-code">Uint8Array</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="ScryptCalc__toHex-example">{
+  &quot;name&quot;: &quot;ScryptCalc__toHex&quot;,
+  &quot;arguments&quot;: {
+    &quot;bytes&quot;: [
+      104,
+      101,
+      108,
+      108,
+      111
+    ]
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="SHA3Hash">
+  <div class="api-app-head">
+    <div>
+      <h2>SHA3 Hash 值计算 <code>SHA3Hash</code></h2>
+      <p class="api-muted">1 个接口 · 分类 计算 (<code>value-calc</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/SHA3Hash.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="SHA3Hash__computeSha3Hash" data-search="sha3hash__computesha3hash sha3 hash 值计算（sha3hash）的 computesha3hash 操作，参数与返回值见下方签名。 text string  shakebits number ">
+  <div class="tool-head">
+    <code class="tool-name">SHA3Hash__computeSha3Hash</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/value-calc/SHA3Hash.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="SHA3Hash__computeSha3Hash-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">SHA3 Hash 值计算（SHA3Hash）的 computeSha3Hash 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>computeSha3Hash(text: string, shakeBits: number): Sha3HashResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>shakeBits</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Sha3HashResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="SHA3Hash__computeSha3Hash-example">{
+  &quot;name&quot;: &quot;SHA3Hash__computeSha3Hash&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;,
+    &quot;shakeBits&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© 2026 Magic Tools MCP · MIT License · v1.0.0</div>
+    <div class="footer-links">
+      <a href="../api.html">API 文档</a>
+      <a href="https://github.com/freewu/magic-tools-mcp/blob/main/README.md" target="_blank" rel="noopener">README</a>
+      <a href="https://github.com/freewu/magic-tools-mcp/tree/main/examples" target="_blank" rel="noopener">Examples</a>
+      <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>
+      <a href="../zh-CN.html">官网首页</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/main.js"></script>
+</body>
+</html>

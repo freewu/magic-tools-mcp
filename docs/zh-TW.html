@@ -24,8 +24,9 @@
         <a href="#workflow">呼叫流程</a>
         <a href="#tools">工具探索</a>
         <a href="#quickstart">快速開始</a>
+        <a href="#calls">MCP 呼叫</a>
         <a href="#examples">範例</a>
-        <a href="#screenshots">行動裝置</a>
+        <a href="./api.html">API 文件</a>
       </nav>
       <div class="header-actions">
         <select class="lang-select" id="lang-select" aria-label="語言">
@@ -60,14 +61,30 @@
           <div class="hero-stats"><span class="stat-chip"><strong>223</strong>個應用</span><span class="stat-chip"><strong>1978</strong>個 MCP 工具</span><span class="stat-chip"><strong>12</strong>個分類</span><span class="stat-chip"><strong>100%</strong>本地離線</span></div>
         </div>
         <div class="hero-visual">
-          <div>
-            <div class="phone">
-              <div class="phone-glow"></div>
-              <div class="phone-screen">
-                <img src="./images/mobile-light.png" alt="本站行動裝置視窗截圖" width="780" height="1688">
+          <div style="width:100%">
+            <div class="call-window">
+              <div class="call-head">
+                <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="call-head-title">MCP tools/call · Hash__hashAll</span>
+                <button class="copy-btn" type="button" data-copy="hero-call-code" data-copied="已複製">複製</button>
               </div>
+              <div class="pre-wrap"><pre><code id="hero-call-code">// request: tools/call
+{
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;Hash__hashAll&quot;,
+    &quot;arguments&quot;: { &quot;value&quot;: &quot;hello world&quot; }
+  }
+}
+
+// response: content[0].text
+{
+  &quot;md5&quot;: &quot;5eb63bbbe01eeed093cb22bb8f5acdc3&quot;,
+  &quot;sha1&quot;: &quot;2aae6c35c94fcfb415dbe95f408b9ce91ee846ed&quot;,
+  &quot;sha256&quot;: &quot;b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9&quot;
+}</code></pre></div>
             </div>
-            <div class="phone-caption">本站行動裝置視窗截圖</div>
+            <div class="call-caption">真實 MCP 請求和回應：Hash__hashAll</div>
           </div>
         </div>
       </div>
@@ -232,6 +249,110 @@ npx tsx examples/run-tool-example.ts Hash__hashAll</code></pre></div>
       </div>
     </section>
 
+    <section class="section section-alt" id="calls">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">MCP 呼叫</div>
+          <h2>真實的 MCP 呼叫範例</h2>
+          <p class="section-desc">可用官方 TypeScript SDK 呼叫工具、以原生 JSON-RPC 透過 stdio 呼叫，或讓模型先探索合適工具再呼叫。</p>
+        </div>
+        <div class="calls-panel" data-tabs>
+          <div class="tabs"><button class="tab active" type="button" data-tab="call-sdk">TypeScript SDK</button><button class="tab" type="button" data-tab="call-rpc">原生 JSON-RPC</button><button class="tab" type="button" data-tab="call-discover">探索流程</button></div>
+          
+        <div class="tab-panel active" data-panel="call-sdk">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">使用官方 MCP SDK 呼叫任意工具</span>
+            <button class="copy-btn" type="button" data-copy="code-call-sdk" data-copied="已複製">複製</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-sdk">import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
+
+const client = new Client({ name: 'demo-client', version: '1.0.0' });
+await client.connect(new StdioClientTransport({
+  command: 'node',
+  args: ['/absolute/path/to/magic-tools-mcp/dist/index.js'],
+}));
+
+// Call any tool: &lt;AppKey&gt;__&lt;operation&gt;
+const result = await client.callTool({
+  name: 'Hash__hashAll',
+  arguments: { value: 'hello world' },
+});
+
+console.log(result.content);
+await client.close();</code></pre></div>
+        </div>
+          <p class="call-example-note">把 Hash__hashAll 與參數換成任意 1978 個工具即可。二進位輸入支援 base64、hex 或位元組陣列，二進位輸出統一為 base64 文字。</p>
+        </div>
+        <div class="tab-panel" data-panel="call-rpc">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">透過 stdio 傳送原生 JSON-RPC 呼叫</span>
+            <button class="copy-btn" type="button" data-copy="code-call-rpc" data-copied="已複製">複製</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-rpc">// 1) Handshake
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;initialize&quot;,&quot;params&quot;:{&quot;protocolVersion&quot;:&quot;2024-11-05&quot;,&quot;capabilities&quot;:{},&quot;clientInfo&quot;:{&quot;name&quot;:&quot;demo&quot;,&quot;version&quot;:&quot;1.0.0&quot;}}}
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;method&quot;:&quot;notifications/initialized&quot;}
+
+// 2) Call Base64__encode
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:2,&quot;method&quot;:&quot;tools/call&quot;,&quot;params&quot;:{&quot;name&quot;:&quot;Base64__encode&quot;,&quot;arguments&quot;:{&quot;text&quot;:&quot;hello world&quot;}}}
+
+// 3) Response from stdout
+{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:2,&quot;result&quot;:{&quot;content&quot;:[{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;aGVsbG8gd29ybGQ=&quot;}]}}</code></pre></div>
+        </div>
+          <p class="call-example-note">向 stdin 寫入以換行分隔的 JSON-RPC 訊息，並從 stdout 讀取對應回應；tools/list 可取得全部工具的 JSON Schema。</p>
+        </div>
+        <div class="tab-panel" data-panel="call-discover">
+        
+        <div class="code-card">
+          <div class="code-head">
+            <span class="code-title">先探索工具再發起呼叫</span>
+            <button class="copy-btn" type="button" data-copy="code-call-discover" data-copied="已複製">複製</button>
+          </div>
+          <div class="pre-wrap"><pre><code id="code-call-discover">// Reuse the connected client from the SDK example
+const categories = await client.callTool({ name: 'list_categories' });
+
+const matches = await client.callTool({
+  name: 'search_tools',
+  arguments: { query: 'base64', limit: 5 },
+});
+
+const app = await client.callTool({
+  name: 'describe_app',
+  arguments: { app: 'Base64' },
+});
+
+const encoded = await client.callTool({
+  name: 'Base64__encode',
+  arguments: { text: 'hello world' },
+});
+console.log(encoded.content);</code></pre></div>
+        </div>
+          <p class="call-example-note">模型可以先 search_tools，再用 describe_app 查看應用詳情，最後呼叫精確的 AppKey__operation，無需硬編碼工具清單。</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="api">
+      <div class="container">
+        <div class="api-banner">
+          <div>
+            <div class="eyebrow">API 文件</div>
+            <h2>全部 1978 個 MCP 工具的完整介面文件</h2>
+            <p>所有 MCP 服務介面均已收錄：4 個探索中繼工具 + 1974 個應用操作，包含參數表、型別、預設值、回傳值與可複製的呼叫範例，支援依工具名、應用、參數與說明搜尋。</p>
+          </div>
+          <div class="api-banner-actions">
+            <a class="btn btn-primary" href="./api.html">查看介面文件 <span class="arrow">→</span></a>
+            <a class="btn" href="./api.html#categories">瀏覽 12 個分類</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-alt" id="examples">
       <div class="container">
         <div class="section-head">
@@ -272,37 +393,13 @@ npx tsx examples/run-tool-example.ts Hash__hashAll</code></pre></div>
       </div>
     </section>
 
-    <section class="section" id="screenshots">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">行動裝置預覽</div>
-          <h2>小螢幕同樣好用</h2>
-          <p class="section-desc">以下截圖取自本站 390×844 行動裝置視窗，包含淺色與深色兩種模式。</p>
-        </div>
-        <div class="screenshots-grid">
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-light.png" alt="淺色模式" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">淺色模式</div>
-            <div class="shot-sub">390 × 844 行動裝置視窗</div>
-          </div>
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-dark.png" alt="深色模式" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">深色模式</div>
-            <div class="shot-sub">390 × 844 行動裝置視窗</div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>© 2026 Magic Tools MCP · MIT 授權 · 基於開源的 Magic Tools 專案建置。</div>
       <div class="footer-links">
+        <a href="./api.html">API 文件</a>
         <a href="https://github.com/freewu/magic-tools-mcp/blob/main/README.md" target="_blank" rel="noopener">README</a>
         <a href="https://github.com/freewu/magic-tools-mcp/tree/main/examples" target="_blank" rel="noopener">範例</a>
         <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>

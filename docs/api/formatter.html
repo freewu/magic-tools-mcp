@@ -1,0 +1,2549 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Magic Tools MCP 完整接口文档：全部 1978 个 MCP 工具的用法、参数、类型、返回值与调用示例。">
+  <title>格式化 接口文档 — Magic Tools MCP API</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../zh-CN.html">
+      <img class="brand-mark" src="../assets/logo.svg" alt="Magic Tools MCP">
+      <span>Magic Tools MCP</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="API navigation">
+      <a href="../api.html">API 索引</a>
+      <a href="../api.html#meta-tools">元工具</a>
+      <a href="../api.html#categories">分类</a>
+      <a href="../api.html#apps">应用</a>
+      <a href="../zh-CN.html">官网首页</a>
+      <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <div class="header-actions">
+      <select class="lang-select" id="lang-select" aria-label="语言">
+        <option value="" selected disabled>简体中文 (API)</option>
+          <option value="../index.html">English</option>
+          <option value="../zh-CN.html">简体中文首页</option>
+          <option value="../zh-TW.html">繁體中文首頁</option>
+          <option value="../ja.html">日本語ホーム</option>
+          <option value="../es.html">Inicio en español</option>
+      </select>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色模式" title="切换深浅色模式">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="api-category-hero">
+    <div class="container">
+      <div class="api-breadcrumb"><a href="../api.html">API 索引</a><span>/</span><span>格式化</span></div>
+      <div class="eyebrow">Category · formatter</div>
+      <h1>格式化 接口文档</h1>
+      <p class="section-desc">该分类包含 <strong>12</strong> 个应用、<strong>95</strong> 个 MCP 工具接口。以下列出全部工具的参数、类型、必填项、默认值、返回值与调用示例。</p>
+      <div class="api-cat-pills">
+        <a class="api-cat-pill" href="../api.html#categories">全部分类</a>
+        <a class="api-cat-pill" href="codec.html">编码 <span>59</span></a><a class="api-cat-pill" href="convert.html">转换 <span>147</span></a><a class="api-cat-pill" href="crypto.html">加密 <span>154</span></a><a class="api-cat-pill" href="value-calc.html">计算 <span>78</span></a><a class="api-cat-pill active" href="formatter.html">格式化 <span>95</span></a><a class="api-cat-pill" href="image.html">图片 <span>235</span></a><a class="api-cat-pill" href="generator.html">生成 <span>213</span></a><a class="api-cat-pill" href="game.html">游戏 <span>352</span></a><a class="api-cat-pill" href="network.html">网络 <span>75</span></a><a class="api-cat-pill" href="ops.html">运维 <span>178</span></a><a class="api-cat-pill" href="webmaster.html">站长 <span>104</span></a><a class="api-cat-pill" href="misc.html">其他 <span>284</span></a>
+      </div>
+      <div class="api-search-box local-search">
+        <input id="api-search" type="search" autocomplete="off" placeholder="在本分类中搜索：工具名、应用名、参数、说明…">
+        <div id="api-count" class="api-search-count">共 95 个工具</div>
+      </div>
+    </div>
+  </section>
+  <section class="section api-tools-section">
+    <div class="container">
+      <div class="api-app-chips">
+        <a href="#CnEnSpacing">CnEnSpacing <span>1</span></a><a href="#HtmlFormat">HtmlFormat <span>5</span></a><a href="#JsFormatter">JsFormatter <span>17</span></a><a href="#JSON5Formatter">JSON5Formatter <span>4</span></a><a href="#JsonFormatter">JsonFormatter <span>4</span></a><a href="#MarkdownEditor">MarkdownEditor <span>6</span></a><a href="#MermaidEditor">MermaidEditor <span>18</span></a><a href="#MindMap">MindMap <span>14</span></a><a href="#SQLFormatter">SQLFormatter <span>1</span></a><a href="#SvgFormat">SvgFormat <span>2</span></a><a href="#VditorMarkdown">VditorMarkdown <span>17</span></a><a href="#XmlFormatter">XmlFormatter <span>6</span></a>
+      </div>
+      <section class="api-app" id="CnEnSpacing">
+  <div class="api-app-head">
+    <div>
+      <h2>中英文自动排版 <code>CnEnSpacing</code></h2>
+      <p class="api-muted">1 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/CnEnSpacing.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="CnEnSpacing__spaceCnEn" data-search="cnenspacing__spacecnen 中英混排自动加空格 input string ">
+  <div class="tool-head">
+    <code class="tool-name">CnEnSpacing__spaceCnEn</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/CnEnSpacing.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="CnEnSpacing__spaceCnEn-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">中英混排自动加空格</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>spaceCnEn(input: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>input</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="CnEnSpacing__spaceCnEn-example">{
+  &quot;name&quot;: &quot;CnEnSpacing__spaceCnEn&quot;,
+  &quot;arguments&quot;: {
+    &quot;input&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="HtmlFormat">
+  <div class="api-app-head">
+    <div>
+      <h2>HTML 格式化 <code>HtmlFormat</code></h2>
+      <p class="api-muted">5 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/HtmlFormat.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="HtmlFormat__formatHtml" data-search="htmlformat__formathtml html 代码美化格式化。非法/残缺结构尽量宽容输出; 返回字符串。 source string  options formatoptions ">
+  <div class="tool-head">
+    <code class="tool-name">HtmlFormat__formatHtml</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/HtmlFormat.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HtmlFormat__formatHtml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HTML 代码美化格式化。非法/残缺结构尽量宽容输出; 返回字符串。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>formatHtml(source: string, options?: FormatOptions): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>source</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>options</code></td><td><code class="type-code">FormatOptions</code></td><td><span class="badge-soft">可选</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HtmlFormat__formatHtml-example">{
+  &quot;name&quot;: &quot;HtmlFormat__formatHtml&quot;,
+  &quot;arguments&quot;: {
+    &quot;source&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HtmlFormat__getHtmlIndent" data-search="htmlformat__gethtmlindent html 格式化（htmlformat）的 gethtmlindent 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">HtmlFormat__getHtmlIndent</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/HtmlFormat.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HtmlFormat__getHtmlIndent-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HTML 格式化（HtmlFormat）的 getHtmlIndent 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>getHtmlIndent(): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HtmlFormat__getHtmlIndent-example">{
+  &quot;name&quot;: &quot;HtmlFormat__getHtmlIndent&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HtmlFormat__htmlFileNameOf" data-search="htmlformat__htmlfilenameof html 格式化（htmlformat）的 htmlfilenameof 操作，参数与返回值见下方签名。 name string ">
+  <div class="tool-head">
+    <code class="tool-name">HtmlFormat__htmlFileNameOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/HtmlFormat.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HtmlFormat__htmlFileNameOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HTML 格式化（HtmlFormat）的 htmlFileNameOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>htmlFileNameOf(name: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>name</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HtmlFormat__htmlFileNameOf-example">{
+  &quot;name&quot;: &quot;HtmlFormat__htmlFileNameOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;name&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HtmlFormat__htmlTree" data-search="htmlformat__htmltree 把 html 解析成结构树: 元素节点标题取开标签原文, 文本节点做单行预览 source string ">
+  <div class="tool-head">
+    <code class="tool-name">HtmlFormat__htmlTree</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/HtmlFormat.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HtmlFormat__htmlTree-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">把 HTML 解析成结构树: 元素节点标题取开标签原文, 文本节点做单行预览</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>htmlTree(source: string): HtmlTreeResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>source</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>HtmlTreeResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HtmlFormat__htmlTree-example">{
+  &quot;name&quot;: &quot;HtmlFormat__htmlTree&quot;,
+  &quot;arguments&quot;: {
+    &quot;source&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="HtmlFormat__setHtmlIndent" data-search="htmlformat__sethtmlindent html 格式化（htmlformat）的 sethtmlindent 操作，参数与返回值见下方签名。 v number ">
+  <div class="tool-head">
+    <code class="tool-name">HtmlFormat__setHtmlIndent</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/HtmlFormat.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="HtmlFormat__setHtmlIndent-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HTML 格式化（HtmlFormat）的 setHtmlIndent 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>setHtmlIndent(v: number): void</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>v</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="HtmlFormat__setHtmlIndent-example">{
+  &quot;name&quot;: &quot;HtmlFormat__setHtmlIndent&quot;,
+  &quot;arguments&quot;: {
+    &quot;v&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="JsFormatter">
+  <div class="api-app-head">
+    <div>
+      <h2>JavaScript 格式化 <code>JsFormatter</code></h2>
+      <p class="api-muted">17 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="JsFormatter__asiHazard" data-search="jsformatter__asihazard javascript 格式化（jsformatter）的 asihazard 操作，参数与返回值见下方签名。 prev jstoken | undefined  cur jstoken ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__asiHazard</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__asiHazard-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JavaScript 格式化（JsFormatter）的 asiHazard 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>asiHazard(prev: JsToken | undefined, cur: JsToken): boolean</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>prev</code></td><td><code class="type-code">JsToken | undefined</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>cur</code></td><td><code class="type-code">JsToken</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>boolean</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__asiHazard-example">{
+  &quot;name&quot;: &quot;JsFormatter__asiHazard&quot;,
+  &quot;arguments&quot;: {
+    &quot;prev&quot;: {},
+    &quot;cur&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__beautifyJs" data-search="jsformatter__beautifyjs javascript 格式化（jsformatter）的 beautifyjs 操作，参数与返回值见下方签名。 code string  opts beautifyoptions ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__beautifyJs</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__beautifyJs-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JavaScript 格式化（JsFormatter）的 beautifyJs 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>beautifyJs(code: string, opts?: BeautifyOptions): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>opts</code></td><td><code class="type-code">BeautifyOptions</code></td><td><span class="badge-soft">可选</span></td><td><code>{}</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__beautifyJs-example">{
+  &quot;name&quot;: &quot;JsFormatter__beautifyJs&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__decodeEscapes" data-search="jsformatter__decodeescapes 还原字符串中的 \xnn / \unnnn / \u{...} 转义 (escapejsstrings 的逆操作) code string ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__decodeEscapes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__decodeEscapes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">还原字符串中的 \xNN / \uNNNN / \u{...} 转义 (escapeJsStrings 的逆操作)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>decodeEscapes(code: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__decodeEscapes-example">{
+  &quot;name&quot;: &quot;JsFormatter__decodeEscapes&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__escapeJsStrings" data-search="jsformatter__escapejsstrings 字符串转义加密 mode = 'escape': 每个字符都转成 \xnn / \unnnn mode = 'unicode': 仅转义非 ascii 字符 只处理单/双引号字符串 (模板字符串与注释保持原样, 避免改变语义) code string  mode 'escape' | 'unicode' ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__escapeJsStrings</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__escapeJsStrings-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">字符串转义加密 mode = 'escape': 每个字符都转成 \xNN / \uNNNN mode = 'unicode': 仅转义非 ASCII 字符 只处理单/双引号字符串 (模板字符串与注释保持原样, 避免改变语义)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>escapeJsStrings(code: string, mode?: 'escape' | 'unicode'): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>mode</code></td><td><code class="type-code">'escape' | 'unicode'</code></td><td><span class="badge-soft">可选</span></td><td><code>'escape'</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__escapeJsStrings-example">{
+  &quot;name&quot;: &quot;JsFormatter__escapeJsStrings&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__exprEnd" data-search="jsformatter__exprend javascript 格式化（jsformatter）的 exprend 操作，参数与返回值见下方签名。 t jstoken | undefined ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__exprEnd</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__exprEnd-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JavaScript 格式化（JsFormatter）的 exprEnd 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>exprEnd(t: JsToken | undefined): boolean</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>t</code></td><td><code class="type-code">JsToken | undefined</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>boolean</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__exprEnd-example">{
+  &quot;name&quot;: &quot;JsFormatter__exprEnd&quot;,
+  &quot;arguments&quot;: {
+    &quot;t&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__extractCallArgs" data-search="jsformatter__extractcallargs 取得 openidx 处 '(' 起、括号配平的实参原文列表 text string  openidx number ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__extractCallArgs</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__extractCallArgs-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">取得 openIdx 处 '(' 起、括号配平的实参原文列表</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>extractCallArgs(text: string, openIdx: number): string[] | null</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>openIdx</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string[] | null</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__extractCallArgs-example">{
+  &quot;name&quot;: &quot;JsFormatter__extractCallArgs&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;,
+    &quot;openIdx&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__jsSignature" data-search="jsformatter__jssignature token 指纹: 用于校验「美化 / 压缩」前后代码的词法序列完全一致 (即只改了空白与注释, 没有增删改任何 token) code string  keepcomments boolean ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__jsSignature</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__jsSignature-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">token 指纹: 用于校验「美化 / 压缩」前后代码的词法序列完全一致 (即只改了空白与注释, 没有增删改任何 token)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>jsSignature(code: string, keepComments?: boolean): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>keepComments</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft">可选</span></td><td><code>false</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__jsSignature-example">{
+  &quot;name&quot;: &quot;JsFormatter__jsSignature&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__matchBracket" data-search="jsformatter__matchbracket 从 openidx 处的 '{' / '(' / '[' 起, 找到配对的闭合位置 (跳过字符串/模板/注释), 失败返回 -1 text string  openidx number ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__matchBracket</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__matchBracket-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">从 openIdx 处的 '{' / '(' / '[' 起, 找到配对的闭合位置 (跳过字符串/模板/注释), 失败返回 -1</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>matchBracket(text: string, openIdx: number): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>openIdx</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__matchBracket-example">{
+  &quot;name&quot;: &quot;JsFormatter__matchBracket&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;,
+    &quot;openIdx&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__minifyJs" data-search="jsformatter__minifyjs javascript 格式化（jsformatter）的 minifyjs 操作，参数与返回值见下方签名。 code string  opts minifyoptions ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__minifyJs</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__minifyJs-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JavaScript 格式化（JsFormatter）的 minifyJs 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>minifyJs(code: string, opts?: MinifyOptions): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>opts</code></td><td><code class="type-code">MinifyOptions</code></td><td><span class="badge-soft">可选</span></td><td><code>{}</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__minifyJs-example">{
+  &quot;name&quot;: &quot;JsFormatter__minifyJs&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__needsSpace" data-search="jsformatter__needsspace 两个 token 相邻拼接时是否需要插入空格 out string  token jstoken ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__needsSpace</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__needsSpace-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">两个 token 相邻拼接时是否需要插入空格</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>needsSpace(out: string, token: JsToken): boolean</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>out</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>token</code></td><td><code class="type-code">JsToken</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>boolean</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__needsSpace-example">{
+  &quot;name&quot;: &quot;JsFormatter__needsSpace&quot;,
+  &quot;arguments&quot;: {
+    &quot;out&quot;: &quot;test&quot;,
+    &quot;token&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__packJs" data-search="jsformatter__packjs 词表打包混淆: 把源码里所有「单词」(标识符/数字/字符串内的词) 换成数字编号, 词表以 | 分隔放在末尾。输出可直接运行: eval(function(m,d){...}('payload','dict')) code string ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__packJs</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__packJs-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">词表打包混淆: 把源码里所有「单词」(标识符/数字/字符串内的词) 换成数字编号, 词表以 | 分隔放在末尾。输出可直接运行: eval(function(m,d){...}('payload','dict'))</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>packJs(code: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__packJs-example">{
+  &quot;name&quot;: &quot;JsFormatter__packJs&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__parseStringLiteral" data-search="jsformatter__parsestringliteral 解析一段 js 字符串字面量 (支持 \xnn \unnnn \u{...} \\ \' 等), 失败返回 null text string  start number ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__parseStringLiteral</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__parseStringLiteral-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">解析一段 JS 字符串字面量 (支持 \xNN \uNNNN \u{...} \\ \' 等), 失败返回 null</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseStringLiteral(text: string, start?: number): { value: string; end: number } | null</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>start</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft">可选</span></td><td><code>0</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>{ value: string; end: number } | null</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__parseStringLiteral-example">{
+  &quot;name&quot;: &quot;JsFormatter__parseStringLiteral&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__quoteJsString" data-search="jsformatter__quotejsstring 把字符串内容转成 js 字符串字面量 (最小转义) value string  quote string ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__quoteJsString</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__quoteJsString-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">把字符串内容转成 JS 字符串字面量 (最小转义)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>quoteJsString(value: string, quote?: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>quote</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'\''</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__quoteJsString-example">{
+  &quot;name&quot;: &quot;JsFormatter__quoteJsString&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__significant" data-search="jsformatter__significant 有效 token (去掉注释) tokens jstoken[] ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__significant</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__significant-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">有效 token (去掉注释)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>significant(tokens: JsToken[]): JsToken[]</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>tokens</code></td><td><code class="type-code">JsToken[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>JsToken[]</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__significant-example">{
+  &quot;name&quot;: &quot;JsFormatter__significant&quot;,
+  &quot;arguments&quot;: {
+    &quot;tokens&quot;: []
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__significantAt" data-search="jsformatter__significantat javascript 格式化（jsformatter）的 significantat 操作，参数与返回值见下方签名。 toks jstoken[]  from number  step number ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__significantAt</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__significantAt-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JavaScript 格式化（JsFormatter）的 significantAt 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>significantAt(toks: JsToken[], from: number, step: number): JsToken | undefined</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>toks</code></td><td><code class="type-code">JsToken[]</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>from</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>step</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>JsToken | undefined</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__significantAt-example">{
+  &quot;name&quot;: &quot;JsFormatter__significantAt&quot;,
+  &quot;arguments&quot;: {
+    &quot;toks&quot;: [],
+    &quot;from&quot;: 1,
+    &quot;step&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__tokenizeJs" data-search="jsformatter__tokenizejs javascript 格式化（jsformatter）的 tokenizejs 操作，参数与返回值见下方签名。 code string ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__tokenizeJs</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__tokenizeJs-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JavaScript 格式化（JsFormatter）的 tokenizeJs 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>tokenizeJs(code: string): JsToken[]</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>JsToken[]</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__tokenizeJs-example">{
+  &quot;name&quot;: &quot;JsFormatter__tokenizeJs&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsFormatter__unpackJs" data-search="jsformatter__unpackjs 自动识别并还原混淆代码 支持: 本工具词表打包 / 经典 eval packer / eval 字符串包裹 / 字符串转义 逐层还原, kinds 记录实际命中的每一层; 无法识别时原样返回, kinds 为空 input string ">
+  <div class="tool-head">
+    <code class="tool-name">JsFormatter__unpackJs</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsFormatter__unpackJs-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">自动识别并还原混淆代码 支持: 本工具词表打包 / 经典 eval packer / eval 字符串包裹 / 字符串转义 逐层还原, kinds 记录实际命中的每一层; 无法识别时原样返回, kinds 为空</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>unpackJs(input: string): UnpackResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>input</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>UnpackResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsFormatter__unpackJs-example">{
+  &quot;name&quot;: &quot;JsFormatter__unpackJs&quot;,
+  &quot;arguments&quot;: {
+    &quot;input&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="JSON5Formatter">
+  <div class="api-app-head">
+    <div>
+      <h2>JSON5 格式化 <code>JSON5Formatter</code></h2>
+      <p class="api-muted">4 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JSON5Formatter.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="JSON5Formatter__j5Compact" data-search="json5formatter__j5compact json5 格式化（json5formatter）的 j5compact 操作，参数与返回值见下方签名。 text string ">
+  <div class="tool-head">
+    <code class="tool-name">JSON5Formatter__j5Compact</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JSON5Formatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JSON5Formatter__j5Compact-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON5 格式化（JSON5Formatter）的 j5Compact 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>j5Compact(text: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JSON5Formatter__j5Compact-example">{
+  &quot;name&quot;: &quot;JSON5Formatter__j5Compact&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JSON5Formatter__j5Parse" data-search="json5formatter__j5parse json5 格式化（json5formatter）的 j5parse 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">JSON5Formatter__j5Parse</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JSON5Formatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JSON5Formatter__j5Parse-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON5 格式化（JSON5Formatter）的 j5Parse 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>j5Parse()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JSON5Formatter__j5Parse-example">{
+  &quot;name&quot;: &quot;JSON5Formatter__j5Parse&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JSON5Formatter__j5ParseValue" data-search="json5formatter__j5parsevalue json5 格式化（json5formatter）的 j5parsevalue 操作，参数与返回值见下方签名。 text string ">
+  <div class="tool-head">
+    <code class="tool-name">JSON5Formatter__j5ParseValue</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JSON5Formatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JSON5Formatter__j5ParseValue-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON5 格式化（JSON5Formatter）的 j5ParseValue 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>j5ParseValue(text: string): unknown</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>unknown</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JSON5Formatter__j5ParseValue-example">{
+  &quot;name&quot;: &quot;JSON5Formatter__j5ParseValue&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JSON5Formatter__j5Pretty" data-search="json5formatter__j5pretty json5 格式化（json5formatter）的 j5pretty 操作，参数与返回值见下方签名。 text string ">
+  <div class="tool-head">
+    <code class="tool-name">JSON5Formatter__j5Pretty</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JSON5Formatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JSON5Formatter__j5Pretty-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON5 格式化（JSON5Formatter）的 j5Pretty 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>j5Pretty(text: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JSON5Formatter__j5Pretty-example">{
+  &quot;name&quot;: &quot;JSON5Formatter__j5Pretty&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="JsonFormatter">
+  <div class="api-app-head">
+    <div>
+      <h2>JSON 格式化 <code>JsonFormatter</code></h2>
+      <p class="api-muted">4 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsonFormatter.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="JsonFormatter__jsonCompact" data-search="jsonformatter__jsoncompact json 格式化（jsonformatter）的 jsoncompact 操作，参数与返回值见下方签名。 text string ">
+  <div class="tool-head">
+    <code class="tool-name">JsonFormatter__jsonCompact</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsonFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsonFormatter__jsonCompact-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON 格式化（JsonFormatter）的 jsonCompact 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>jsonCompact(text: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsonFormatter__jsonCompact-example">{
+  &quot;name&quot;: &quot;JsonFormatter__jsonCompact&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsonFormatter__jsonPretty" data-search="jsonformatter__jsonpretty json 格式化（jsonformatter）的 jsonpretty 操作，参数与返回值见下方签名。 text string ">
+  <div class="tool-head">
+    <code class="tool-name">JsonFormatter__jsonPretty</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsonFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsonFormatter__jsonPretty-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON 格式化（JsonFormatter）的 jsonPretty 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>jsonPretty(text: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsonFormatter__jsonPretty-example">{
+  &quot;name&quot;: &quot;JsonFormatter__jsonPretty&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsonFormatter__jsonToTree" data-search="jsonformatter__jsontotree json 格式化（jsonformatter）的 jsontotree 操作，参数与返回值见下方签名。 text string ">
+  <div class="tool-head">
+    <code class="tool-name">JsonFormatter__jsonToTree</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsonFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsonFormatter__jsonToTree-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON 格式化（JsonFormatter）的 jsonToTree 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>jsonToTree(text: string): JsonTreeNode</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>JsonTreeNode</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsonFormatter__jsonToTree-example">{
+  &quot;name&quot;: &quot;JsonFormatter__jsonToTree&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="JsonFormatter__jsonValueToTree" data-search="jsonformatter__jsonvaluetotree json 格式化（jsonformatter）的 jsonvaluetotree 操作，参数与返回值见下方签名。 value unknown  label string ">
+  <div class="tool-head">
+    <code class="tool-name">JsonFormatter__jsonValueToTree</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/JsonFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="JsonFormatter__jsonValueToTree-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">JSON 格式化（JsonFormatter）的 jsonValueToTree 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>jsonValueToTree(value: unknown, label?: string): JsonTreeNode</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">unknown</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>label</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'$'</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>JsonTreeNode</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="JsonFormatter__jsonValueToTree-example">{
+  &quot;name&quot;: &quot;JsonFormatter__jsonValueToTree&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="MarkdownEditor">
+  <div class="api-app-head">
+    <div>
+      <h2>Markdown 编辑器 <code>MarkdownEditor</code></h2>
+      <p class="api-muted">6 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MarkdownEditor.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="MarkdownEditor__htmlFileName" data-search="markdowneditor__htmlfilename markdown 编辑器（markdowneditor）的 htmlfilename 操作，参数与返回值见下方签名。 name string ">
+  <div class="tool-head">
+    <code class="tool-name">MarkdownEditor__htmlFileName</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MarkdownEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MarkdownEditor__htmlFileName-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Markdown 编辑器（MarkdownEditor）的 htmlFileName 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>htmlFileName(name: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>name</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MarkdownEditor__htmlFileName-example">{
+  &quot;name&quot;: &quot;MarkdownEditor__htmlFileName&quot;,
+  &quot;arguments&quot;: {
+    &quot;name&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MarkdownEditor__mdFileName" data-search="markdowneditor__mdfilename markdown 编辑器（markdowneditor）的 mdfilename 操作，参数与返回值见下方签名。 name string ">
+  <div class="tool-head">
+    <code class="tool-name">MarkdownEditor__mdFileName</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MarkdownEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MarkdownEditor__mdFileName-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Markdown 编辑器（MarkdownEditor）的 mdFileName 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>mdFileName(name: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>name</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MarkdownEditor__mdFileName-example">{
+  &quot;name&quot;: &quot;MarkdownEditor__mdFileName&quot;,
+  &quot;arguments&quot;: {
+    &quot;name&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MarkdownEditor__readTextFile" data-search="markdowneditor__readtextfile markdown 编辑器（markdowneditor）的 readtextfile 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MarkdownEditor__readTextFile</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MarkdownEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MarkdownEditor__readTextFile-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Markdown 编辑器（MarkdownEditor）的 readTextFile 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>readTextFile()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MarkdownEditor__readTextFile-example">{
+  &quot;name&quot;: &quot;MarkdownEditor__readTextFile&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MarkdownEditor__renderMarkdown" data-search="markdowneditor__rendermarkdown markdown 文本 → html 字符串 (安全: 全部输入经 html 转义) mdtext string ">
+  <div class="tool-head">
+    <code class="tool-name">MarkdownEditor__renderMarkdown</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MarkdownEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MarkdownEditor__renderMarkdown-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Markdown 文本 → HTML 字符串 (安全: 全部输入经 HTML 转义)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>renderMarkdown(mdText: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>mdText</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MarkdownEditor__renderMarkdown-example">{
+  &quot;name&quot;: &quot;MarkdownEditor__renderMarkdown&quot;,
+  &quot;arguments&quot;: {
+    &quot;mdText&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MarkdownEditor__texToHtml" data-search="markdowneditor__textohtml latex 公式子集 → html: \frac{}{} \sqrt{} 上下标 ^{} _{} 希腊字母/常用符号(见上表), \text{} 保留普通文本。 expr string ">
+  <div class="tool-head">
+    <code class="tool-name">MarkdownEditor__texToHtml</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MarkdownEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MarkdownEditor__texToHtml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">LaTeX 公式子集 → HTML: \frac{}{} \sqrt{} 上下标 ^{} _{} 希腊字母/常用符号(见上表), \text{} 保留普通文本。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>texToHtml(expr: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>expr</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MarkdownEditor__texToHtml-example">{
+  &quot;name&quot;: &quot;MarkdownEditor__texToHtml&quot;,
+  &quot;arguments&quot;: {
+    &quot;expr&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MarkdownEditor__wrapExportHtml" data-search="markdowneditor__wrapexporthtml 把渲染后的正文包装成可独立打开的 html 文档 bodyhtml string  title string ">
+  <div class="tool-head">
+    <code class="tool-name">MarkdownEditor__wrapExportHtml</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MarkdownEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MarkdownEditor__wrapExportHtml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">把渲染后的正文包装成可独立打开的 HTML 文档</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>wrapExportHtml(bodyHtml: string, title?: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>bodyHtml</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>title</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'Markdown 预览'</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MarkdownEditor__wrapExportHtml-example">{
+  &quot;name&quot;: &quot;MarkdownEditor__wrapExportHtml&quot;,
+  &quot;arguments&quot;: {
+    &quot;bodyHtml&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="MermaidEditor">
+  <div class="api-app-head">
+    <div>
+      <h2>Mermaid 编辑器 <code>MermaidEditor</code></h2>
+      <p class="api-muted">18 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="MermaidEditor__applyPeleTheme" data-search="mermaideditor__applypeletheme mermaid 编辑器（mermaideditor）的 applypeletheme 操作，参数与返回值见下方签名。 svg string  isdark boolean ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__applyPeleTheme</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__applyPeleTheme-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 applyPeleTheme 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>applyPeleTheme(svg: string, isDark: boolean): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>svg</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>isDark</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__applyPeleTheme-example">{
+  &quot;name&quot;: &quot;MermaidEditor__applyPeleTheme&quot;,
+  &quot;arguments&quot;: {
+    &quot;svg&quot;: &quot;test&quot;,
+    &quot;isDark&quot;: true
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__dataUrlToBytes" data-search="mermaideditor__dataurltobytes mermaid 编辑器（mermaideditor）的 dataurltobytes 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__dataUrlToBytes</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__dataUrlToBytes-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 dataUrlToBytes 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>dataUrlToBytes()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__dataUrlToBytes-example">{
+  &quot;name&quot;: &quot;MermaidEditor__dataUrlToBytes&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__exportSvgFromCanvas" data-search="mermaideditor__exportsvgfromcanvas mermaid 编辑器（mermaideditor）的 exportsvgfromcanvas 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__exportSvgFromCanvas</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__exportSvgFromCanvas-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 exportSvgFromCanvas 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>exportSvgFromCanvas()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__exportSvgFromCanvas-example">{
+  &quot;name&quot;: &quot;MermaidEditor__exportSvgFromCanvas&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__extractCode" data-search="mermaideditor__extractcode mermaid 编辑器（mermaideditor）的 extractcode 操作，参数与返回值见下方签名。 raw string  lang string ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__extractCode</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__extractCode-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 extractCode 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>extractCode(raw: string, lang?: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>raw</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>lang</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'mermaid'</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__extractCode-example">{
+  &quot;name&quot;: &quot;MermaidEditor__extractCode&quot;,
+  &quot;arguments&quot;: {
+    &quot;raw&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__fileNameOf" data-search="mermaideditor__filenameof mermaid 编辑器（mermaideditor）的 filenameof 操作，参数与返回值见下方签名。 base string  format mermaidformat ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__fileNameOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__fileNameOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 fileNameOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>fileNameOf(base: string, format: MermaidFormat): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>base</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>format</code></td><td><code class="type-code">MermaidFormat</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__fileNameOf-example">{
+  &quot;name&quot;: &quot;MermaidEditor__fileNameOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;base&quot;: &quot;test&quot;,
+    &quot;format&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__findFencedCode" data-search="mermaideditor__findfencedcode mermaid 编辑器（mermaideditor）的 findfencedcode 操作，参数与返回值见下方签名。 raw string  lang string ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__findFencedCode</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__findFencedCode-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 findFencedCode 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>findFencedCode(raw: string, lang?: string): FencedBlock | null</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>raw</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>lang</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'mermaid'</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>FencedBlock | null</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__findFencedCode-example">{
+  &quot;name&quot;: &quot;MermaidEditor__findFencedCode&quot;,
+  &quot;arguments&quot;: {
+    &quot;raw&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__isBlankCode" data-search="mermaideditor__isblankcode mermaid 编辑器（mermaideditor）的 isblankcode 操作，参数与返回值见下方签名。 code string ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__isBlankCode</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__isBlankCode-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 isBlankCode 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>isBlankCode(code: string): boolean</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>boolean</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__isBlankCode-example">{
+  &quot;name&quot;: &quot;MermaidEditor__isBlankCode&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__markdownFileNameOf" data-search="mermaideditor__markdownfilenameof mermaid 编辑器（mermaideditor）的 markdownfilenameof 操作，参数与返回值见下方签名。 base string ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__markdownFileNameOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__markdownFileNameOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 markdownFileNameOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>markdownFileNameOf(base: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>base</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__markdownFileNameOf-example">{
+  &quot;name&quot;: &quot;MermaidEditor__markdownFileNameOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;base&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__parseRenderError" data-search="mermaideditor__parserendererror mermaid 编辑器（mermaideditor）的 parserendererror 操作，参数与返回值见下方签名。 err unknown ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__parseRenderError</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__parseRenderError-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 parseRenderError 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseRenderError(err: unknown): RenderErrorInfo</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>err</code></td><td><code class="type-code">unknown</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>RenderErrorInfo</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__parseRenderError-example">{
+  &quot;name&quot;: &quot;MermaidEditor__parseRenderError&quot;,
+  &quot;arguments&quot;: {
+    &quot;err&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__parseSvgSize" data-search="mermaideditor__parsesvgsize mermaid 编辑器（mermaideditor）的 parsesvgsize 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__parseSvgSize</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__parseSvgSize-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 parseSvgSize 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>parseSvgSize()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__parseSvgSize-example">{
+  &quot;name&quot;: &quot;MermaidEditor__parseSvgSize&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__peleOptions" data-search="mermaideditor__peleoptions mermaid 编辑器（mermaideditor）的 peleoptions 操作，参数与返回值见下方签名。 opts peleoptions ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__peleOptions</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__peleOptions-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 peleOptions 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>peleOptions(opts?: PeleOptions): RenderOptions</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>opts</code></td><td><code class="type-code">PeleOptions</code></td><td><span class="badge-soft">可选</span></td><td><code>{}</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>RenderOptions</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__peleOptions-example">{
+  &quot;name&quot;: &quot;MermaidEditor__peleOptions&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__prepareSvgForExport" data-search="mermaideditor__preparesvgforexport mermaid 编辑器（mermaideditor）的 preparesvgforexport 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__prepareSvgForExport</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__prepareSvgForExport-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 prepareSvgForExport 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>prepareSvgForExport()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__prepareSvgForExport-example">{
+  &quot;name&quot;: &quot;MermaidEditor__prepareSvgForExport&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__rasterizeSvg" data-search="mermaideditor__rasterizesvg mermaid 编辑器（mermaideditor）的 rasterizesvg 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__rasterizeSvg</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__rasterizeSvg-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 rasterizeSvg 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>rasterizeSvg()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__rasterizeSvg-example">{
+  &quot;name&quot;: &quot;MermaidEditor__rasterizeSvg&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__scaleSize" data-search="mermaideditor__scalesize mermaid 编辑器（mermaideditor）的 scalesize 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__scaleSize</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__scaleSize-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 scaleSize 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>scaleSize()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__scaleSize-example">{
+  &quot;name&quot;: &quot;MermaidEditor__scaleSize&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__supportsWebp" data-search="mermaideditor__supportswebp mermaid 编辑器（mermaideditor）的 supportswebp 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__supportsWebp</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__supportsWebp-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 supportsWebp 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>supportsWebp()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__supportsWebp-example">{
+  &quot;name&quot;: &quot;MermaidEditor__supportsWebp&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__svgToDataUrl" data-search="mermaideditor__svgtodataurl mermaid 编辑器（mermaideditor）的 svgtodataurl 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__svgToDataUrl</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__svgToDataUrl-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 svgToDataUrl 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>svgToDataUrl()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__svgToDataUrl-example">{
+  &quot;name&quot;: &quot;MermaidEditor__svgToDataUrl&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__toMarkdown" data-search="mermaideditor__tomarkdown mermaid 编辑器（mermaideditor）的 tomarkdown 操作，参数与返回值见下方签名。 code string  source string  lang string ">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__toMarkdown</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__toMarkdown-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 toMarkdown 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>toMarkdown(code: string, source: string, lang?: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>code</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>source</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>lang</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'mermaid'</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__toMarkdown-example">{
+  &quot;name&quot;: &quot;MermaidEditor__toMarkdown&quot;,
+  &quot;arguments&quot;: {
+    &quot;code&quot;: &quot;Base64&quot;,
+    &quot;source&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MermaidEditor__utf8ToBase64" data-search="mermaideditor__utf8tobase64 mermaid 编辑器（mermaideditor）的 utf8tobase64 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MermaidEditor__utf8ToBase64</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MermaidEditor.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MermaidEditor__utf8ToBase64-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Mermaid 编辑器（MermaidEditor）的 utf8ToBase64 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>utf8ToBase64()</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void / 无返回值</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MermaidEditor__utf8ToBase64-example">{
+  &quot;name&quot;: &quot;MermaidEditor__utf8ToBase64&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="MindMap">
+  <div class="api-app-head">
+    <div>
+      <h2>思维导图 <code>MindMap</code></h2>
+      <p class="api-muted">14 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="MindMap____resetMarkmapCache" data-search="mindmap____resetmarkmapcache 思维导图（mindmap）的 __resetmarkmapcache 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MindMap____resetMarkmapCache</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap____resetMarkmapCache-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 __resetMarkmapCache 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>resetMarkmapCache(): void</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap____resetMarkmapCache-example">{
+  &quot;name&quot;: &quot;MindMap____resetMarkmapCache&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__clampFontSize" data-search="mindmap__clampfontsize 思维导图（mindmap）的 clampfontsize 操作，参数与返回值见下方签名。 value number ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__clampFontSize</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__clampFontSize-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 clampFontSize 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>clampFontSize(value: number): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__clampFontSize-example">{
+  &quot;name&quot;: &quot;MindMap__clampFontSize&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__exportBaseName" data-search="mindmap__exportbasename 思维导图（mindmap）的 exportbasename 操作，参数与返回值见下方签名。 md string  sampleid string ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__exportBaseName</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__exportBaseName-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 exportBaseName 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>exportBaseName(md: string, sampleId?: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>sampleId</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__exportBaseName-example">{
+  &quot;name&quot;: &quot;MindMap__exportBaseName&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__exportBoxOf" data-search="mindmap__exportboxof 思维导图（mindmap）的 exportboxof 操作，参数与返回值见下方签名。 rect rect | null | undefined  pad unknown ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__exportBoxOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__exportBoxOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 exportBoxOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>exportBoxOf(rect: Rect | null | undefined, pad?: unknown): SvgBox | null</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>rect</code></td><td><code class="type-code">Rect | null | undefined</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>pad</code></td><td><code class="type-code">unknown</code></td><td><span class="badge-soft">可选</span></td><td><code>EXPORT_PADDING</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>SvgBox | null</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__exportBoxOf-example">{
+  &quot;name&quot;: &quot;MindMap__exportBoxOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;rect&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__firstHeading" data-search="mindmap__firstheading 思维导图（mindmap）的 firstheading 操作，参数与返回值见下方签名。 md string ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__firstHeading</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__firstHeading-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 firstHeading 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>firstHeading(md: string): string | null</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string | null</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__firstHeading-example">{
+  &quot;name&quot;: &quot;MindMap__firstHeading&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__isBlankMarkdown" data-search="mindmap__isblankmarkdown 思维导图（mindmap）的 isblankmarkdown 操作，参数与返回值见下方签名。 md string ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__isBlankMarkdown</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__isBlankMarkdown-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 isBlankMarkdown 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>isBlankMarkdown(md: string): boolean</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>boolean</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__isBlankMarkdown-example">{
+  &quot;name&quot;: &quot;MindMap__isBlankMarkdown&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__loadMarkmap" data-search="mindmap__loadmarkmap 思维导图（mindmap）的 loadmarkmap 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__loadMarkmap</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__loadMarkmap-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 loadMarkmap 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>loadMarkmap(): Promise&lt;MarkmapLibBundle&gt;</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Promise&lt;MarkmapLibBundle&gt;</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__loadMarkmap-example">{
+  &quot;name&quot;: &quot;MindMap__loadMarkmap&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__markdownStats" data-search="mindmap__markdownstats 思维导图（mindmap）的 markdownstats 操作，参数与返回值见下方签名。 md string ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__markdownStats</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__markdownStats-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 markdownStats 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>markdownStats(md: string): MarkdownStats</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>MarkdownStats</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__markdownStats-example">{
+  &quot;name&quot;: &quot;MindMap__markdownStats&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__markmapStyle" data-search="mindmap__markmapstyle 思维导图（mindmap）的 markmapstyle 操作，参数与返回值见下方签名。 fontsize number  darkbg boolean ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__markmapStyle</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__markmapStyle-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 markmapStyle 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>markmapStyle(fontSize: number, darkBg: boolean): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>fontSize</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>darkBg</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__markmapStyle-example">{
+  &quot;name&quot;: &quot;MindMap__markmapStyle&quot;,
+  &quot;arguments&quot;: {
+    &quot;fontSize&quot;: 16,
+    &quot;darkBg&quot;: true
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__mdFileNameOf" data-search="mindmap__mdfilenameof 思维导图（mindmap）的 mdfilenameof 操作，参数与返回值见下方签名。 name string  fallback unknown ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__mdFileNameOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__mdFileNameOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 mdFileNameOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>mdFileNameOf(name: string, fallback?: unknown): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>name</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>fallback</code></td><td><code class="type-code">unknown</code></td><td><span class="badge-soft">可选</span></td><td><code>DEFAULT_FILE_BASE</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__mdFileNameOf-example">{
+  &quot;name&quot;: &quot;MindMap__mdFileNameOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;name&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__normalizeColorScheme" data-search="mindmap__normalizecolorscheme 思维导图（mindmap）的 normalizecolorscheme 操作，参数与返回值见下方签名。 value string | null | undefined ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__normalizeColorScheme</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__normalizeColorScheme-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 normalizeColorScheme 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>normalizeColorScheme(value: string | null | undefined): ColorSchemeKey</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">string | null | undefined</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>ColorSchemeKey</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__normalizeColorScheme-example">{
+  &quot;name&quot;: &quot;MindMap__normalizeColorScheme&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__normalizeDepth" data-search="mindmap__normalizedepth 思维导图（mindmap）的 normalizedepth 操作，参数与返回值见下方签名。 value number | null | undefined ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__normalizeDepth</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__normalizeDepth-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 normalizeDepth 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>normalizeDepth(value: number | null | undefined): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>value</code></td><td><code class="type-code">number | null | undefined</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__normalizeDepth-example">{
+  &quot;name&quot;: &quot;MindMap__normalizeDepth&quot;,
+  &quot;arguments&quot;: {
+    &quot;value&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__outlineInfo" data-search="mindmap__outlineinfo 思维导图（mindmap）的 outlineinfo 操作，参数与返回值见下方签名。 root outlinenode | null | undefined ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__outlineInfo</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__outlineInfo-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 outlineInfo 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>outlineInfo(root: OutlineNode | null | undefined): OutlineInfo</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>root</code></td><td><code class="type-code">OutlineNode | null | undefined</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>OutlineInfo</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__outlineInfo-example">{
+  &quot;name&quot;: &quot;MindMap__outlineInfo&quot;,
+  &quot;arguments&quot;: {
+    &quot;root&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="MindMap__viewOptions" data-search="mindmap__viewoptions 思维导图（mindmap）的 viewoptions 操作，参数与返回值见下方签名。 deriveoptions markmaplibbundle['deriveoptions']  input viewinput  frontmatter record&lt;string, unknown&gt; ">
+  <div class="tool-head">
+    <code class="tool-name">MindMap__viewOptions</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/MindMap.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="MindMap__viewOptions-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">思维导图（MindMap）的 viewOptions 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>viewOptions(deriveOptions: MarkmapLibBundle['deriveOptions'], input: ViewInput, frontmatter?: Record&lt;string, unknown&gt;): Record&lt;string, unknown&gt;</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>deriveOptions</code></td><td><code class="type-code">MarkmapLibBundle['deriveOptions']</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>input</code></td><td><code class="type-code">ViewInput</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>frontmatter</code></td><td><code class="type-code">Record&lt;string, unknown&gt;</code></td><td><span class="badge-soft">可选</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Record&lt;string, unknown&gt;</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="MindMap__viewOptions-example">{
+  &quot;name&quot;: &quot;MindMap__viewOptions&quot;,
+  &quot;arguments&quot;: {
+    &quot;deriveOptions&quot;: {},
+    &quot;input&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="SQLFormatter">
+  <div class="api-app-head">
+    <div>
+      <h2>SQL 格式化 <code>SQLFormatter</code></h2>
+      <p class="api-muted">1 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/SQLFormatter.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="SQLFormatter__formatSql" data-search="sqlformatter__formatsql 格式化 sql 语句 (language 如 mysql/postgresql/sqlite, keywordcase, indentstyle) sql string  language string  keywordcase 'upper' | 'lower' | 'preserve'  indentstyle 'standard' | 'tabularleft' | 'tabularright' ">
+  <div class="tool-head">
+    <code class="tool-name">SQLFormatter__formatSql</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/SQLFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="SQLFormatter__formatSql-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">格式化 SQL 语句 (language 如 mysql/postgresql/sqlite, keywordCase, indentStyle)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>formatSql(sql: string, language?: string, keywordCase?: 'upper' | 'lower' | 'preserve', indentStyle?: 'standard' | 'tabularLeft' | 'tabularRight'): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>sql</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>language</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft">可选</span></td><td><code>'mysql'</code></td></tr><tr><td><code>keywordCase</code></td><td><code class="type-code">'upper' | 'lower' | 'preserve'</code></td><td><span class="badge-soft">可选</span></td><td><code>'upper'</code></td></tr><tr><td><code>indentStyle</code></td><td><code class="type-code">'standard' | 'tabularLeft' | 'tabularRight'</code></td><td><span class="badge-soft">可选</span></td><td><code>'standard'</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="SQLFormatter__formatSql-example">{
+  &quot;name&quot;: &quot;SQLFormatter__formatSql&quot;,
+  &quot;arguments&quot;: {
+    &quot;sql&quot;: &quot;select id, name from users where id = 1&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="SvgFormat">
+  <div class="api-app-head">
+    <div>
+      <h2>SVG 格式化 <code>SvgFormat</code></h2>
+      <p class="api-muted">2 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/SvgFormat.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="SvgFormat__optimizeSvgXml" data-search="svgformat__optimizesvgxml svg 格式化（svgformat）的 optimizesvgxml 操作，参数与返回值见下方签名。 source string  mode svgmode  indent number ">
+  <div class="tool-head">
+    <code class="tool-name">SvgFormat__optimizeSvgXml</code>
+    <div class="tool-badges"><span class="badge-soft">async</span><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/SvgFormat.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="SvgFormat__optimizeSvgXml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">SVG 格式化（SvgFormat）的 optimizeSvgXml 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>optimizeSvgXml(source: string, mode: SvgMode, indent?: number): Promise&lt;SvgResult&gt;</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>source</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>mode</code></td><td><code class="type-code">SvgMode</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>indent</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft">可选</span></td><td><code>2</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Promise&lt;SvgResult&gt;</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="SvgFormat__optimizeSvgXml-example">{
+  &quot;name&quot;: &quot;SvgFormat__optimizeSvgXml&quot;,
+  &quot;arguments&quot;: {
+    &quot;source&quot;: &quot;test&quot;,
+    &quot;mode&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="SvgFormat__svgoConfigFor" data-search="svgformat__svgoconfigfor 依据模式构建 svgo 配置 mode svgmode  indent number ">
+  <div class="tool-head">
+    <code class="tool-name">SvgFormat__svgoConfigFor</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/SvgFormat.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="SvgFormat__svgoConfigFor-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">依据模式构建 SVGO 配置</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>svgoConfigFor(mode: SvgMode, indent?: number): Config</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>mode</code></td><td><code class="type-code">SvgMode</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>indent</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft">可选</span></td><td><code>2</code></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Config</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="SvgFormat__svgoConfigFor-example">{
+  &quot;name&quot;: &quot;SvgFormat__svgoConfigFor&quot;,
+  &quot;arguments&quot;: {
+    &quot;mode&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="VditorMarkdown">
+  <div class="api-app-head">
+    <div>
+      <h2>即时渲染 Markdown <code>VditorMarkdown</code></h2>
+      <p class="api-muted">17 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="VditorMarkdown__assetBase" data-search="vditormarkdown__assetbase 把文档 url (或 vite base) 归一化成目录 url (恒以 / 结尾)。 例: 'http://localhost/index.html' -&gt; 'http://localhost/', '/a/b/' -&gt; '/a/b/' ref string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__assetBase</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__assetBase-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">把文档 URL (或 Vite base) 归一化成目录 URL (恒以 / 结尾)。 例: 'http://localhost/index.html' -&gt; 'http://localhost/', '/a/b/' -&gt; '/a/b/'</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>assetBase(ref: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>ref</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__assetBase-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__assetBase&quot;,
+  &quot;arguments&quot;: {
+    &quot;ref&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__buildToc" data-search="vditormarkdown__buildtoc 生成 markdown 目录 (跳过 h1 文档标题与代码块), 无内容时返回空串 md string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__buildToc</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__buildToc-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">生成 Markdown 目录 (跳过 h1 文档标题与代码块), 无内容时返回空串</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>buildToc(md: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__buildToc-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__buildToc&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__contentTheme" data-search="vditormarkdown__contenttheme 浅色 / 深色对应的内容主题名 (dist/css/content-theme/&lt;name&gt;.css) isdark boolean ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__contentTheme</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__contentTheme-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">浅色 / 深色对应的内容主题名 (dist/css/content-theme/&lt;name&gt;.css)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>contentTheme(isDark: boolean): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>isDark</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__contentTheme-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__contentTheme&quot;,
+  &quot;arguments&quot;: {
+    &quot;isDark&quot;: true
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__countFences" data-search="vditormarkdown__countfences 围栏代码块数量 (按开启围栏计数, 未闭合也算一块) md string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__countFences</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__countFences-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">围栏代码块数量 (按开启围栏计数, 未闭合也算一块)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>countFences(md: string): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__countFences-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__countFences&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__countWords" data-search="vditormarkdown__countwords 词数统计: 中日韩字符逐字计, 其余按空白/标点切分 text string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__countWords</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__countWords-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">词数统计: 中日韩字符逐字计, 其余按空白/标点切分</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>countWords(text: string): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>text</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__countWords-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__countWords&quot;,
+  &quot;arguments&quot;: {
+    &quot;text&quot;: &quot;hello world&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__docTitle" data-search="vditormarkdown__doctitle 文档标题: 首个一级标题, 没有则回退第一个标题 / 'markdown' md string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__docTitle</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__docTitle-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">文档标题: 首个一级标题, 没有则回退第一个标题 / 'Markdown'</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>docTitle(md: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__docTitle-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__docTitle&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__escapeHtml" data-search="vditormarkdown__escapehtml html 转义 (标题 / 语言等由用户内容决定的片段) s string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__escapeHtml</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__escapeHtml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">HTML 转义 (标题 / 语言等由用户内容决定的片段)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>escapeHtml(s: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>s</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__escapeHtml-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__escapeHtml&quot;,
+  &quot;arguments&quot;: {
+    &quot;s&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__exportFileName" data-search="vditormarkdown__exportfilename 导出文件名 (去掉非法字符, 空标题回退 markdown) title string  ext string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__exportFileName</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__exportFileName-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">导出文件名 (去掉非法字符, 空标题回退 markdown)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>exportFileName(title: string, ext: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>title</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>ext</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__exportFileName-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__exportFileName&quot;,
+  &quot;arguments&quot;: {
+    &quot;title&quot;: &quot;test&quot;,
+    &quot;ext&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__fenceMask" data-search="vditormarkdown__fencemask 逐行标记是否位于围栏代码块内 (含围栏行自身)。 未闭合的围栏视为一直延伸到文末 (与 commonmark 一致)。 md string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__fenceMask</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__fenceMask-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">逐行标记是否位于围栏代码块内 (含围栏行自身)。 未闭合的围栏视为一直延伸到文末 (与 CommonMark 一致)。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>fenceMask(md: string): boolean[]</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>boolean[]</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__fenceMask-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__fenceMask&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__headings" data-search="vditormarkdown__headings 提取所有 atx 标题 (`# x`), 跳过围栏代码块内的内容 md string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__headings</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__headings-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">提取所有 ATX 标题 (`# x`), 跳过围栏代码块内的内容</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>headings(md: string): Heading[]</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>Heading[]</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__headings-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__headings&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__hljsStyle" data-search="vditormarkdown__hljsstyle 浅色 / 深色对应的代码高亮主题名 (dist/js/highlight.js/styles/&lt;name&gt;.min.css) isdark boolean ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__hljsStyle</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__hljsStyle-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">浅色 / 深色对应的代码高亮主题名 (dist/js/highlight.js/styles/&lt;name&gt;.min.css)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>hljsStyle(isDark: boolean): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>isDark</code></td><td><code class="type-code">boolean</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__hljsStyle-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__hljsStyle&quot;,
+  &quot;arguments&quot;: {
+    &quot;isDark&quot;: true
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__inlineText" data-search="vditormarkdown__inlinetext 去掉行内标记 (粗体 / 链接 / 行内代码等), 保留可读文本 s string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__inlineText</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__inlineText-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">去掉行内标记 (粗体 / 链接 / 行内代码等), 保留可读文本</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>inlineText(s: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>s</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__inlineText-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__inlineText&quot;,
+  &quot;arguments&quot;: {
+    &quot;s&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__markdownStats" data-search="vditormarkdown__markdownstats markdown 统计 (跳过代码块, 行内代码不计入词数) md string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__markdownStats</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__markdownStats-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Markdown 统计 (跳过代码块, 行内代码不计入词数)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>markdownStats(md: string): MarkdownStats</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>MarkdownStats</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__markdownStats-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__markdownStats&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__stripCode" data-search="vditormarkdown__stripcode 去掉围栏代码块与行内代码后的文本 (用于统计与目录扫描) md string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__stripCode</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__stripCode-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">去掉围栏代码块与行内代码后的文本 (用于统计与目录扫描)</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>stripCode(md: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>md</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__stripCode-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__stripCode&quot;,
+  &quot;arguments&quot;: {
+    &quot;md&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__vditorCdn" data-search="vditormarkdown__vditorcdn vditor 的 cdn 选项前缀: 运行时资源 (lute 引擎 / 图标 / 语言包 / 高亮主题 / katex / 表情图) 由 vite.config.mts 的插件按需拷到 &lt;base&gt;/vditor, 因此这里恒拼成 &lt;base&gt;/vditor。 base string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__vditorCdn</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__vditorCdn-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">Vditor 的 cdn 选项前缀: 运行时资源 (lute 引擎 / 图标 / 语言包 / 高亮主题 / katex / 表情图) 由 vite.config.mts 的插件按需拷到 &lt;base&gt;/vditor, 因此这里恒拼成 &lt;base&gt;/vditor。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>vditorCdn(base: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>base</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__vditorCdn-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__vditorCdn&quot;,
+  &quot;arguments&quot;: {
+    &quot;base&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__vditorLang" data-search="vditormarkdown__vditorlang 应用语言 -&gt; vditor 界面语言 locale string ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__vditorLang</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__vditorLang-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">应用语言 -&gt; Vditor 界面语言</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>vditorLang(locale: string): VditorLang</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>locale</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>VditorLang</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__vditorLang-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__vditorLang&quot;,
+  &quot;arguments&quot;: {
+    &quot;locale&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="VditorMarkdown__wrapExportHtml" data-search="vditormarkdown__wrapexporthtml 把 vditor(md2html) 渲染出的正文包装成可直接双击打开的完整 html 文档 body string  options exporthtmloptions ">
+  <div class="tool-head">
+    <code class="tool-name">VditorMarkdown__wrapExportHtml</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/VditorMarkdown.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="VditorMarkdown__wrapExportHtml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">把 Vditor(md2html) 渲染出的正文包装成可直接双击打开的完整 HTML 文档</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>wrapExportHtml(body: string, options: ExportHtmlOptions): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>body</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>options</code></td><td><code class="type-code">ExportHtmlOptions</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="VditorMarkdown__wrapExportHtml-example">{
+  &quot;name&quot;: &quot;VditorMarkdown__wrapExportHtml&quot;,
+  &quot;arguments&quot;: {
+    &quot;body&quot;: &quot;test&quot;,
+    &quot;options&quot;: {}
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+<section class="api-app" id="XmlFormatter">
+  <div class="api-app-head">
+    <div>
+      <h2>XML 格式化 <code>XmlFormatter</code></h2>
+      <p class="api-muted">6 个接口 · 分类 格式化 (<code>formatter</code>)</p>
+    </div>
+    <a class="btn small-btn" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/XmlFormatter.json" target="_blank" rel="noopener">查看示例 JSON</a>
+  </div>
+  <div class="tool-list"><article class="tool-doc" id="XmlFormatter__formatXml" data-search="xmlformatter__formatxml xml 代码美化。标签不合法时抛出带行号的 error。 source string  options xmlformatoptions ">
+  <div class="tool-head">
+    <code class="tool-name">XmlFormatter__formatXml</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/XmlFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="XmlFormatter__formatXml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">XML 代码美化。标签不合法时抛出带行号的 Error。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>formatXml(source: string, options?: XmlFormatOptions): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>source</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr><tr><td><code>options</code></td><td><code class="type-code">XmlFormatOptions</code></td><td><span class="badge-soft">可选</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="XmlFormatter__formatXml-example">{
+  &quot;name&quot;: &quot;XmlFormatter__formatXml&quot;,
+  &quot;arguments&quot;: {
+    &quot;source&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="XmlFormatter__getXmlIndent" data-search="xmlformatter__getxmlindent xml 格式化（xmlformatter）的 getxmlindent 操作，参数与返回值见下方签名。">
+  <div class="tool-head">
+    <code class="tool-name">XmlFormatter__getXmlIndent</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/XmlFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="XmlFormatter__getXmlIndent-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">XML 格式化（XmlFormatter）的 getXmlIndent 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>getXmlIndent(): number</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <p class="api-muted">无参数</p>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>number</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="XmlFormatter__getXmlIndent-example">{
+  &quot;name&quot;: &quot;XmlFormatter__getXmlIndent&quot;,
+  &quot;arguments&quot;: {}
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="XmlFormatter__minifyXml" data-search="xmlformatter__minifyxml xml 压缩: 去掉元素间纯空白文本与多余换行, 保留可读文本与注释内容原样。 source string ">
+  <div class="tool-head">
+    <code class="tool-name">XmlFormatter__minifyXml</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/XmlFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="XmlFormatter__minifyXml-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">XML 压缩: 去掉元素间纯空白文本与多余换行, 保留可读文本与注释内容原样。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>minifyXml(source: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>source</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="XmlFormatter__minifyXml-example">{
+  &quot;name&quot;: &quot;XmlFormatter__minifyXml&quot;,
+  &quot;arguments&quot;: {
+    &quot;source&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="XmlFormatter__setXmlIndent" data-search="xmlformatter__setxmlindent xml 格式化（xmlformatter）的 setxmlindent 操作，参数与返回值见下方签名。 v number ">
+  <div class="tool-head">
+    <code class="tool-name">XmlFormatter__setXmlIndent</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/XmlFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="XmlFormatter__setXmlIndent-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">XML 格式化（XmlFormatter）的 setXmlIndent 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>setXmlIndent(v: number): void</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>v</code></td><td><code class="type-code">number</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>void</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="XmlFormatter__setXmlIndent-example">{
+  &quot;name&quot;: &quot;XmlFormatter__setXmlIndent&quot;,
+  &quot;arguments&quot;: {
+    &quot;v&quot;: 1
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="XmlFormatter__xmlFileNameOf" data-search="xmlformatter__xmlfilenameof xml 格式化（xmlformatter）的 xmlfilenameof 操作，参数与返回值见下方签名。 name string ">
+  <div class="tool-head">
+    <code class="tool-name">XmlFormatter__xmlFileNameOf</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/XmlFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="XmlFormatter__xmlFileNameOf-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">XML 格式化（XmlFormatter）的 xmlFileNameOf 操作，参数与返回值见下方签名。</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>xmlFileNameOf(name: string): string</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>name</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>string</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="XmlFormatter__xmlFileNameOf-example">{
+  &quot;name&quot;: &quot;XmlFormatter__xmlFileNameOf&quot;,
+  &quot;arguments&quot;: {
+    &quot;name&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article>
+<article class="tool-doc" id="XmlFormatter__xmlTree" data-search="xmlformatter__xmltree 把 xml 解析成结构树: 元素节点标题取开标签原文, 文本 / 注释做单行预览 source string ">
+  <div class="tool-head">
+    <code class="tool-name">XmlFormatter__xmlTree</code>
+    <div class="tool-badges"><a class="badge-soft" href="https://github.com/freewu/magic-tools-mcp/blob/main/examples/tool-examples/formatter/XmlFormatter.json" target="_blank" rel="noopener">示例 JSON</a><button class="copy-btn" type="button" data-copy="XmlFormatter__xmlTree-example" data-copied="已复制">复制示例</button></div>
+  </div>
+  <p class="tool-desc">把 XML 解析成结构树: 元素节点标题取开标签原文, 文本 / 注释做单行预览</p>
+  <div class="tool-signature"><span class="sig-label">签名</span><code>xmlTree(source: string): XmlTreeResult</code></div>
+  <div class="tool-body">
+    <div class="tool-col">
+      <h4>参数</h4>
+      <div class="table-wrap mini"><table class="api-table"><thead><tr><th>参数</th><th>类型</th><th>必填</th><th>默认值</th></tr></thead><tbody><tr><td><code>source</code></td><td><code class="type-code">string</code></td><td><span class="badge-soft badge-required">必填</span></td><td><span class="api-muted">—</span></td></tr></tbody></table></div>
+    </div>
+    <div class="tool-col">
+      <h4>返回值</h4>
+      <div class="returns-box"><code>XmlTreeResult</code></div>
+      <h4>调用示例 <span class="hint">tools/call params</span></h4>
+      <div class="pre-wrap mini"><pre><code id="XmlFormatter__xmlTree-example">{
+  &quot;name&quot;: &quot;XmlFormatter__xmlTree&quot;,
+  &quot;arguments&quot;: {
+    &quot;source&quot;: &quot;test&quot;
+  }
+}</code></pre></div>
+    </div>
+  </div>
+</article></div>
+</section>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© 2026 Magic Tools MCP · MIT License · v1.0.0</div>
+    <div class="footer-links">
+      <a href="../api.html">API 文档</a>
+      <a href="https://github.com/freewu/magic-tools-mcp/blob/main/README.md" target="_blank" rel="noopener">README</a>
+      <a href="https://github.com/freewu/magic-tools-mcp/tree/main/examples" target="_blank" rel="noopener">Examples</a>
+      <a href="https://github.com/freewu/magic-tools-mcp" target="_blank" rel="noopener">GitHub</a>
+      <a href="../zh-CN.html">官网首页</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/main.js"></script>
+</body>
+</html>

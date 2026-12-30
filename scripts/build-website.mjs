@@ -30,19 +30,82 @@ const CODE = {
   cli: `just build\njust test\njust examples\njust website\nnpx tsx examples/run-tool-example.ts Hash__hashAll`,
 };
 
+const CALL_CODE = {
+  sdk: `import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
+
+const client = new Client({ name: 'demo-client', version: '1.0.0' });
+await client.connect(new StdioClientTransport({
+  command: 'node',
+  args: ['/absolute/path/to/magic-tools-mcp/dist/index.js'],
+}));
+
+// Call any tool: <AppKey>__<operation>
+const result = await client.callTool({
+  name: 'Hash__hashAll',
+  arguments: { value: 'hello world' },
+});
+
+console.log(result.content);
+await client.close();`,
+  rpc: `// 1) Handshake
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"demo","version":"1.0.0"}}}
+{"jsonrpc":"2.0","method":"notifications/initialized"}
+
+// 2) Call Base64__encode
+{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"Base64__encode","arguments":{"text":"hello world"}}}
+
+// 3) Response from stdout
+{"jsonrpc":"2.0","id":2,"result":{"content":[{"type":"text","text":"aGVsbG8gd29ybGQ="}]}}`,
+  discover: `// Reuse the connected client from the SDK example
+const categories = await client.callTool({ name: 'list_categories' });
+
+const matches = await client.callTool({
+  name: 'search_tools',
+  arguments: { query: 'base64', limit: 5 },
+});
+
+const app = await client.callTool({
+  name: 'describe_app',
+  arguments: { app: 'Base64' },
+});
+
+const encoded = await client.callTool({
+  name: 'Base64__encode',
+  arguments: { text: 'hello world' },
+});
+console.log(encoded.content);`,
+};
+
+const HERO_CALL_CODE = `// request: tools/call
+{
+  "method": "tools/call",
+  "params": {
+    "name": "Hash__hashAll",
+    "arguments": { "value": "hello world" }
+  }
+}
+
+// response: content[0].text
+{
+  "md5": "5eb63bbbe01eeed093cb22bb8f5acdc3",
+  "sha1": "2aae6c35c94fcfb415dbe95f408b9ce91ee846ed",
+  "sha256": "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9"
+}`;
+
 const translations = {
   en: {
     htmlLang: 'en', label: 'English', file: 'index.html',
     metaTitle: 'Magic Tools MCP — 1978 developer utilities for AI clients',
     metaDesc: 'Expose 223 Magic Tools apps (1978 tools) to Claude Desktop, Cursor, Windsurf, Cline and any MCP client over local stdio.',
-    nav: { features: 'Features', workflow: 'Workflow', tools: 'Tools', quickstart: 'Quick start', examples: 'Examples', screenshots: 'Mobile' },
+    nav: { features: 'Features', workflow: 'Workflow', tools: 'Tools', quickstart: 'Quick start', calls: 'MCP calls', examples: 'Examples', api: 'API docs' },
     hero: {
       badge: 'MCP stdio server · Node + TypeScript',
       titlePre: 'Magic Tools,', titleGradient: 'ready for your AI client.', titlePost: '',
       desc: 'A local Model Context Protocol server that exposes 223 practical tools from Magic Tools — encoding, crypto, networking, formatters, generators and more — to Claude Desktop, Cursor, Windsurf, Cline and any MCP-compatible client.',
       primary: 'Quick start', secondary: 'View on GitHub',
       stats: [['223', 'apps'], ['1978', 'MCP tools'], ['12', 'categories'], ['100%', 'local & offline']],
-      phoneCaption: 'Responsive site captured on a mobile viewport',
+      callCaption: 'Real MCP request and response: Hash__hashAll',
     },
     features: {
       eyebrow: 'Why Magic Tools MCP',
@@ -98,10 +161,24 @@ const translations = {
         ['All tools', '1978 generated examples', 'Every tool has a sample argument object under examples/tool-examples/, split by category.', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
-    screenshots: {
-      eyebrow: 'Mobile preview', title: 'Designed for small screens too',
-      desc: 'These screenshots are captured from this site at a 390×844 mobile viewport, in light and dark themes.',
-      light: 'Light mode', dark: 'Dark mode', sub: '390 × 844 mobile viewport',
+    calls: {
+      eyebrow: 'MCP calls',
+      title: 'Real MCP calls, end to end',
+      desc: 'Call tools with the official TypeScript SDK, plain JSON-RPC over stdio, or let the model discover the right tool first.',
+      tabs: [['sdk', 'TypeScript SDK'], ['rpc', 'Raw JSON-RPC'], ['discover', 'Discovery flow']],
+      titles: ['Call any tool with the official MCP SDK', 'Call a tool over stdio with raw JSON-RPC', 'Discover tools before calling them'],
+      notes: [
+        'Swap Hash__hashAll and its arguments for any of the 1978 tools. Binary inputs accept base64, hex or byte arrays; binary outputs are returned as base64 text.',
+        'Send newline-delimited JSON-RPC messages to stdin and read matching responses from stdout. A tools/list call returns the JSON Schema for every tool.',
+        'The agent can search_tools, inspect an app with describe_app, then call the exact AppKey__operation — all without hardcoded tool lists.',
+      ],
+    },
+    api: {
+      eyebrow: 'API reference',
+      title: 'Complete interface docs for all 1978 MCP tools',
+      desc: 'Every MCP service interface is documented: 4 discovery meta tools plus 1974 app operations with parameter tables, types, defaults, return values and copyable call examples. Search by tool name, app, parameter or description.',
+      cta: 'Open API reference',
+      secondary: 'Browse 12 categories',
     },
     footer: {
       license: 'MIT License', built: 'Built from the open-source Magic Tools project.',
@@ -114,14 +191,14 @@ const translations = {
     htmlLang: 'zh-CN', label: '简体中文', file: 'zh-CN.html',
     metaTitle: 'Magic Tools MCP — 为 AI 客户端准备的 1978 个开发工具',
     metaDesc: '把 Magic Tools 的 223 个应用（1978 个工具）通过本地 stdio MCP 服务接入 Claude Desktop、Cursor、Windsurf、Cline 等客户端。',
-    nav: { features: '特性', workflow: '调用流程', tools: '工具发现', quickstart: '快速开始', examples: '示例', screenshots: '移动端' },
+    nav: { features: '特性', workflow: '调用流程', tools: '工具发现', quickstart: '快速开始', calls: 'MCP 调用', examples: '示例', api: 'API 文档' },
     hero: {
       badge: 'MCP stdio 服务 · Node + TypeScript',
       titlePre: 'Magic Tools，', titleGradient: '为你的 AI 客户端准备就绪。', titlePost: '',
       desc: '一个本地运行的 Model Context Protocol 服务，把 Magic Tools 中 223 个实用应用（编码、加解密、网络计算、格式化、生成器等）封装为 MCP 工具，接入 Claude Desktop、Cursor、Windsurf、Cline 等任意兼容客户端。',
       primary: '快速开始', secondary: '在 GitHub 查看',
       stats: [['223', '个应用'], ['1978', '个 MCP 工具'], ['12', '个分类'], ['100%', '本地离线']],
-      phoneCaption: '本站移动端视口截图',
+      callCaption: '真实 MCP 请求与响应：Hash__hashAll',
     },
     features: {
       eyebrow: '为什么选择 Magic Tools MCP',
@@ -177,10 +254,24 @@ const translations = {
         ['全量工具', '1978 条自动生成示例', '每个工具在 examples/tool-examples/ 中都有一条示例参数，按分类目录拆分。', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
-    screenshots: {
-      eyebrow: '移动端预览', title: '小屏幕同样好用',
-      desc: '以下截图取自本站 390×844 移动端视口，包含浅色与深色两种模式。',
-      light: '浅色模式', dark: '深色模式', sub: '390 × 844 移动端视口',
+    calls: {
+      eyebrow: 'MCP 调用',
+      title: '真实的 MCP 调用示例',
+      desc: '可以用官方 TypeScript SDK 调用工具、用原生 JSON-RPC 走 stdio，或让模型先发现合适的工具再调用。',
+      tabs: [['sdk', 'TypeScript SDK'], ['rpc', '原生 JSON-RPC'], ['discover', '发现流程']],
+      titles: ['使用官方 MCP SDK 调用任意工具', '通过 stdio 发送原生 JSON-RPC 调用', '先发现工具再发起调用'],
+      notes: [
+        '把 Hash__hashAll 与参数换成任意 1978 个工具即可。二进制输入支持 base64、hex 或字节数组，二进制输出统一为 base64 文本。',
+        '向 stdin 写入按行分隔的 JSON-RPC 消息，并从 stdout 读取对应响应；tools/list 可获取全部工具的 JSON Schema。',
+        '模型可以先 search_tools，再用 describe_app 查看应用详情，最后调用精确的 AppKey__operation，无需硬编码工具列表。',
+      ],
+    },
+    api: {
+      eyebrow: 'API 文档',
+      title: '全部 1978 个 MCP 工具的完整接口文档',
+      desc: '所有 MCP 服务接口均已收录：4 个发现元工具 + 1974 个应用操作，包含参数表、类型、默认值、返回值与可复制的调用示例，支持按工具名、应用、参数与说明搜索。',
+      cta: '查看接口文档',
+      secondary: '浏览 12 个分类',
     },
     footer: {
       license: 'MIT 许可证', built: '基于开源的 Magic Tools 项目构建。',
@@ -193,14 +284,14 @@ const translations = {
     htmlLang: 'zh-TW', label: '繁體中文', file: 'zh-TW.html',
     metaTitle: 'Magic Tools MCP — 為 AI 用戶端準備的 1978 個開發工具',
     metaDesc: '透過本地 stdio MCP 服務，把 Magic Tools 的 223 個應用（1978 個工具）接入 Claude Desktop、Cursor、Windsurf、Cline 等用戶端。',
-    nav: { features: '特色', workflow: '呼叫流程', tools: '工具探索', quickstart: '快速開始', examples: '範例', screenshots: '行動裝置' },
+    nav: { features: '特色', workflow: '呼叫流程', tools: '工具探索', quickstart: '快速開始', calls: 'MCP 呼叫', examples: '範例', api: 'API 文件' },
     hero: {
       badge: 'MCP stdio 服務 · Node + TypeScript',
       titlePre: 'Magic Tools，', titleGradient: '為你的 AI 用戶端準備就緒。', titlePost: '',
       desc: '一個本地執行的 Model Context Protocol 服務，將 Magic Tools 中 223 個實用應用（編碼、加解密、網路計算、格式化、產生器等）封裝為 MCP 工具，接入 Claude Desktop、Cursor、Windsurf、Cline 等任意相容用戶端。',
       primary: '快速開始', secondary: '在 GitHub 查看',
       stats: [['223', '個應用'], ['1978', '個 MCP 工具'], ['12', '個分類'], ['100%', '本地離線']],
-      phoneCaption: '本站行動裝置視窗截圖',
+      callCaption: '真實 MCP 請求和回應：Hash__hashAll',
     },
     features: {
       eyebrow: '為什麼選擇 Magic Tools MCP',
@@ -256,10 +347,24 @@ const translations = {
         ['全量工具', '1978 條自動產生範例', '每個工具在 examples/tool-examples/ 中都有一條範例參數，依分類目錄拆分。', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
-    screenshots: {
-      eyebrow: '行動裝置預覽', title: '小螢幕同樣好用',
-      desc: '以下截圖取自本站 390×844 行動裝置視窗，包含淺色與深色兩種模式。',
-      light: '淺色模式', dark: '深色模式', sub: '390 × 844 行動裝置視窗',
+    calls: {
+      eyebrow: 'MCP 呼叫',
+      title: '真實的 MCP 呼叫範例',
+      desc: '可用官方 TypeScript SDK 呼叫工具、以原生 JSON-RPC 透過 stdio 呼叫，或讓模型先探索合適工具再呼叫。',
+      tabs: [['sdk', 'TypeScript SDK'], ['rpc', '原生 JSON-RPC'], ['discover', '探索流程']],
+      titles: ['使用官方 MCP SDK 呼叫任意工具', '透過 stdio 傳送原生 JSON-RPC 呼叫', '先探索工具再發起呼叫'],
+      notes: [
+        '把 Hash__hashAll 與參數換成任意 1978 個工具即可。二進位輸入支援 base64、hex 或位元組陣列，二進位輸出統一為 base64 文字。',
+        '向 stdin 寫入以換行分隔的 JSON-RPC 訊息，並從 stdout 讀取對應回應；tools/list 可取得全部工具的 JSON Schema。',
+        '模型可以先 search_tools，再用 describe_app 查看應用詳情，最後呼叫精確的 AppKey__operation，無需硬編碼工具清單。',
+      ],
+    },
+    api: {
+      eyebrow: 'API 文件',
+      title: '全部 1978 個 MCP 工具的完整介面文件',
+      desc: '所有 MCP 服務介面均已收錄：4 個探索中繼工具 + 1974 個應用操作，包含參數表、型別、預設值、回傳值與可複製的呼叫範例，支援依工具名、應用、參數與說明搜尋。',
+      cta: '查看介面文件',
+      secondary: '瀏覽 12 個分類',
     },
     footer: {
       license: 'MIT 授權', built: '基於開源的 Magic Tools 專案建置。',
@@ -272,14 +377,14 @@ const translations = {
     htmlLang: 'ja', label: '日本語', file: 'ja.html',
     metaTitle: 'Magic Tools MCP — AI クライアントのための 1978 個の開発ツール',
     metaDesc: 'Magic Tools の 223 アプリ（1978 ツール）をローカル stdio MCP サーバーとして Claude Desktop、Cursor、Windsurf、Cline などに公開します。',
-    nav: { features: '特徴', workflow: '使い方', tools: 'ツール検索', quickstart: 'クイックスタート', examples: 'サンプル', screenshots: 'モバイル' },
+    nav: { features: '特徴', workflow: '使い方', tools: 'ツール検索', quickstart: 'クイックスタート', calls: 'MCP 呼び出し', examples: 'サンプル', api: 'API ドキュメント' },
     hero: {
       badge: 'MCP stdio サーバー · Node + TypeScript',
       titlePre: 'Magic Tools を、', titleGradient: 'AI クライアントですぐ使える形に。', titlePost: '',
       desc: 'Magic Tools の実用的な 223 アプリ（エンコード、暗号化、ネットワーク計算、フォーマット、生成ツールなど）を MCP ツール化するローカル Model Context Protocol サーバー。Claude Desktop、Cursor、Windsurf、Cline など対応クライアントから利用できます。',
       primary: 'クイックスタート', secondary: 'GitHub で見る',
       stats: [['223', 'アプリ'], ['1978', 'MCP ツール'], ['12', 'カテゴリ'], ['100%', 'ローカル・オフライン']],
-      phoneCaption: 'モバイル表示幅で撮影したサイト画面',
+      callCaption: '実際の MCP リクエストとレスポンス：Hash__hashAll',
     },
     features: {
       eyebrow: 'Magic Tools MCP の特徴',
@@ -335,10 +440,24 @@ const translations = {
         ['全ツール', '1978 件の自動生成例', '各ツールのサンプル引数が examples/tool-examples/ にカテゴリ別であります。', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
-    screenshots: {
-      eyebrow: 'モバイルプレビュー', title: '小さな画面にも対応',
-      desc: 'このサイトを 390×844 のモバイル表示幅で撮影したライト／ダーク両テーマのスクリーンショットです。',
-      light: 'ライトモード', dark: 'ダークモード', sub: '390 × 844 モバイル表示幅',
+    calls: {
+      eyebrow: 'MCP 呼び出し',
+      title: '実際の MCP 呼び出し例',
+      desc: '公式 TypeScript SDK、stdio 経由の生 JSON-RPC、またはモデルが先にツールを探索するフローの 3 通りを用意しました。',
+      tabs: [['sdk', 'TypeScript SDK'], ['rpc', '生 JSON-RPC'], ['discover', '探索フロー']],
+      titles: ['公式 MCP SDK で任意のツールを呼び出す', 'stdio 経由で生 JSON-RPC を送る', 'ツールを探索してから呼び出す'],
+      notes: [
+        'Hash__hashAll と引数を任意の 1978 ツールに置き換えるだけ。バイナリ入力は base64・hex・バイト配列に、バイナリ出力は base64 文字列になります。',
+        '改行区切りの JSON-RPC メッセージを stdin に送り、stdout から対応する応答を読み取ります。tools/list で全ツールの JSON Schema を取得できます。',
+        'エージェントは search_tools、describe_app で確認し、AppKey__operation を正確に呼び出せます。ツール一覧のハードコードは不要です。',
+      ],
+    },
+    api: {
+      eyebrow: 'API リファレンス',
+      title: '全 1978 MCP ツールの完全なインターフェース文書',
+      desc: '4 つの探索メタツールと 1974 のアプリ操作すべてを文書化。引数表、型、デフォルト値、戻り値、コピー可能な呼び出し例を収録し、ツール名・アプリ・引数・説明で検索できます。',
+      cta: 'API リファレンスを開く',
+      secondary: '12 カテゴリを見る',
     },
     footer: {
       license: 'MIT ライセンス', built: 'オープンソースの Magic Tools プロジェクトから構築。',
@@ -351,14 +470,14 @@ const translations = {
     htmlLang: 'es', label: 'Español', file: 'es.html',
     metaTitle: 'Magic Tools MCP — 1978 utilidades de desarrollo para clientes de IA',
     metaDesc: 'Expón 223 aplicaciones de Magic Tools (1978 herramientas) a Claude Desktop, Cursor, Windsurf, Cline y cualquier cliente MCP mediante stdio local.',
-    nav: { features: 'Funciones', workflow: 'Flujo', tools: 'Herramientas', quickstart: 'Inicio rápido', examples: 'Ejemplos', screenshots: 'Móvil' },
+    nav: { features: 'Funciones', workflow: 'Flujo', tools: 'Herramientas', quickstart: 'Inicio rápido', calls: 'Llamadas MCP', examples: 'Ejemplos', api: 'Documentación API' },
     hero: {
       badge: 'Servidor MCP stdio · Node + TypeScript',
       titlePre: 'Magic Tools,', titleGradient: 'listo para tu cliente de IA.', titlePost: '',
       desc: 'Un servidor local de Model Context Protocol que expone 223 aplicaciones prácticas de Magic Tools — codificación, criptografía, redes, formateadores, generadores y más — a Claude Desktop, Cursor, Windsurf, Cline y cualquier cliente compatible con MCP.',
       primary: 'Inicio rápido', secondary: 'Ver en GitHub',
       stats: [['223', 'aplicaciones'], ['1978', 'herramientas MCP'], ['12', 'categorías'], ['100%', 'local y sin conexión']],
-      phoneCaption: 'Sitio capturado en un viewport móvil',
+      callCaption: 'Solicitud y respuesta MCP reales: Hash__hashAll',
     },
     features: {
       eyebrow: 'Por qué Magic Tools MCP',
@@ -414,10 +533,24 @@ const translations = {
         ['Todas las herramientas', '1978 ejemplos generados', 'Cada herramienta tiene un objeto de argumentos de ejemplo en examples/tool-examples/, separado por categoría.', 'examples/tool-examples/index.json', `${REPO}/tree/main/examples/tool-examples`],
       ],
     },
-    screenshots: {
-      eyebrow: 'Vista móvil', title: 'También pensado para pantallas pequeñas',
-      desc: 'Estas capturas provienen de este sitio en un viewport móvil de 390×844, en tema claro y oscuro.',
-      light: 'Modo claro', dark: 'Modo oscuro', sub: 'Viewport móvil 390 × 844',
+    calls: {
+      eyebrow: 'Llamadas MCP',
+      title: 'Llamadas MCP reales, de principio a fin',
+      desc: 'Llama herramientas con el SDK oficial de TypeScript, con JSON-RPC puro sobre stdio, o deja que el modelo descubra primero la herramienta adecuada.',
+      tabs: [['sdk', 'SDK TypeScript'], ['rpc', 'JSON-RPC puro'], ['discover', 'Flujo de descubrimiento']],
+      titles: ['Llama cualquier herramienta con el SDK oficial de MCP', 'Llama una herramienta por stdio con JSON-RPC puro', 'Descubre herramientas antes de llamarlas'],
+      notes: [
+        'Sustituye Hash__hashAll y sus argumentos por cualquiera de las 1978 herramientas. Las entradas binarias aceptan base64, hex o arreglos de bytes; las salidas binarias se devuelven como texto base64.',
+        'Envía mensajes JSON-RPC delimitados por saltos de línea a stdin y lee las respuestas correspondientes en stdout. tools/list devuelve el JSON Schema de cada herramienta.',
+        'El agente puede usar search_tools, revisar una app con describe_app y llamar después al AppKey__operation exacto, sin listas de herramientas fijas.',
+      ],
+    },
+    api: {
+      eyebrow: 'Documentación API',
+      title: 'Documentación completa de las 1978 herramientas MCP',
+      desc: 'Todas las interfaces MCP están documentadas: 4 meta-herramientas de descubrimiento y 1974 operaciones de apps con tablas de parámetros, tipos, valores por defecto, retornos y ejemplos copiables. Busca por herramienta, app, parámetro o descripción.',
+      cta: 'Abrir documentación API',
+      secondary: 'Ver 12 categorías',
     },
     footer: {
       license: 'Licencia MIT', built: 'Construido a partir del proyecto open source Magic Tools.',
@@ -484,6 +617,15 @@ function buildPage(t, localeKey, codeSet) {
     `<span class="stat-chip"><strong>${escapeHtml(value)}</strong>${escapeHtml(label)}</span>`
   ).join('');
 
+  const callTabs = t.calls.tabs.map(([id, label], i) =>
+    `<button class="tab${i === 0 ? ' active' : ''}" type="button" data-tab="call-${escapeHtml(id)}">${escapeHtml(label)}</button>`
+  ).join('');
+  const callPanels = t.calls.tabs.map(([id], i) => `
+        <div class="tab-panel${i === 0 ? ' active' : ''}" data-panel="call-${escapeHtml(id)}">
+        ${preBlock(t.calls.titles[i], CALL_CODE[id], id === 'rpc' ? 'json' : 'ts', t, `code-call-${id}`)}
+          <p class="call-example-note">${escapeHtml(t.calls.notes[i])}</p>
+        </div>`).join('');
+
   const lang = t.htmlLang;
   return `<!doctype html>
 <html lang="${lang}" data-theme="light">
@@ -511,8 +653,9 @@ function buildPage(t, localeKey, codeSet) {
         <a href="#workflow">${escapeHtml(t.nav.workflow)}</a>
         <a href="#tools">${escapeHtml(t.nav.tools)}</a>
         <a href="#quickstart">${escapeHtml(t.nav.quickstart)}</a>
+        <a href="#calls">${escapeHtml(t.nav.calls)}</a>
         <a href="#examples">${escapeHtml(t.nav.examples)}</a>
-        <a href="#screenshots">${escapeHtml(t.nav.screenshots)}</a>
+        <a href="./api.html">${escapeHtml(t.nav.api)}</a>
       </nav>
       <div class="header-actions">
         <select class="lang-select" id="lang-select" aria-label="${escapeHtml(t.ui.language)}">
@@ -543,14 +686,16 @@ function buildPage(t, localeKey, codeSet) {
           <div class="hero-stats">${stats}</div>
         </div>
         <div class="hero-visual">
-          <div>
-            <div class="phone">
-              <div class="phone-glow"></div>
-              <div class="phone-screen">
-                <img src="./images/mobile-light.png" alt="${escapeHtml(t.hero.phoneCaption)}" width="780" height="1688">
+          <div style="width:100%">
+            <div class="call-window">
+              <div class="call-head">
+                <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="call-head-title">MCP tools/call · Hash__hashAll</span>
+                <button class="copy-btn" type="button" data-copy="hero-call-code" data-copied="${escapeHtml(t.quickstart.copied)}">${escapeHtml(t.quickstart.copy)}</button>
               </div>
+              <div class="pre-wrap"><pre><code id="hero-call-code">${escapeHtml(HERO_CALL_CODE)}</code></pre></div>
             </div>
-            <div class="phone-caption">${escapeHtml(t.hero.phoneCaption)}</div>
+            <div class="call-caption">${escapeHtml(t.hero.callCaption)}</div>
           </div>
         </div>
       </div>
@@ -618,6 +763,36 @@ function buildPage(t, localeKey, codeSet) {
       </div>
     </section>
 
+    <section class="section section-alt" id="calls">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">${escapeHtml(t.calls.eyebrow)}</div>
+          <h2>${escapeHtml(t.calls.title)}</h2>
+          <p class="section-desc">${escapeHtml(t.calls.desc)}</p>
+        </div>
+        <div class="calls-panel" data-tabs>
+          <div class="tabs">${callTabs}</div>
+          ${callPanels}
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="api">
+      <div class="container">
+        <div class="api-banner">
+          <div>
+            <div class="eyebrow">${escapeHtml(t.api.eyebrow)}</div>
+            <h2>${escapeHtml(t.api.title)}</h2>
+            <p>${escapeHtml(t.api.desc)}</p>
+          </div>
+          <div class="api-banner-actions">
+            <a class="btn btn-primary" href="./api.html">${escapeHtml(t.api.cta)} <span class="arrow">→</span></a>
+            <a class="btn" href="./api.html#categories">${escapeHtml(t.api.secondary)}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section section-alt" id="examples">
       <div class="container">
         <div class="section-head">
@@ -630,37 +805,13 @@ function buildPage(t, localeKey, codeSet) {
       </div>
     </section>
 
-    <section class="section" id="screenshots">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">${escapeHtml(t.screenshots.eyebrow)}</div>
-          <h2>${escapeHtml(t.screenshots.title)}</h2>
-          <p class="section-desc">${escapeHtml(t.screenshots.desc)}</p>
-        </div>
-        <div class="screenshots-grid">
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-light.png" alt="${escapeHtml(t.screenshots.light)}" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">${escapeHtml(t.screenshots.light)}</div>
-            <div class="shot-sub">${escapeHtml(t.screenshots.sub)}</div>
-          </div>
-          <div class="shot-card">
-            <div class="phone">
-              <div class="phone-screen"><img src="./images/mobile-dark.png" alt="${escapeHtml(t.screenshots.dark)}" loading="lazy" width="780" height="1688"></div>
-            </div>
-            <div class="shot-caption">${escapeHtml(t.screenshots.dark)}</div>
-            <div class="shot-sub">${escapeHtml(t.screenshots.sub)}</div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>© ${new Date().getFullYear()} Magic Tools MCP · ${escapeHtml(t.footer.license)} · ${escapeHtml(t.footer.built)}</div>
       <div class="footer-links">
+        <a href="./api.html">${escapeHtml(t.nav.api)}</a>
         <a href="${REPO}/blob/main/README.md" target="_blank" rel="noopener">${escapeHtml(t.footer.readme)}</a>
         <a href="${REPO}/tree/main/examples" target="_blank" rel="noopener">${escapeHtml(t.footer.examples)}</a>
         <a href="${REPO}" target="_blank" rel="noopener">GitHub</a>

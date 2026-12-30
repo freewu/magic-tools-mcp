@@ -74,8 +74,9 @@ dev:
 start:
     {{npm}} start
 
-# 重新生成 docs/ 多语言介绍官网页面
+# 重新生成 docs/ 多语言介绍官网与完整 API 接口文档
 website-build:
+    {{npx}} tsx scripts/build-api-docs.ts
     node scripts/build-website.mjs
 
 # 本地预览 docs/ 介绍官网（用法：just website，或 just website 8080）
